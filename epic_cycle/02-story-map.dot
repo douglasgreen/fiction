@@ -2,15 +2,21 @@ digraph StoryMap {
     // The Epic Cycle Trilogy — story map.
     // P01 (Pass 1): Epic Cycle spine from the six fragments in
     // epic_cycle/markdown/hesiod-homeric-hymns-and-homerica.md (lines 2260–2438).
+    // P02 (Pass 2): The Iliad, Books I–XXIV, from epic_cycle/markdown/the-iliad.md
+    // (trans. Samuel Butler, lines 38–2358).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
-    // Durations are "unstated" unless the source supplies one. The only supplied duration
-    // ("3 days Sparta -> Ilium", Cypria Fr.10) is superseded for chronology by C-004.
+    // Durations are "unstated" unless the source supplies one. The supplied durations are:
+    // - "3 days Sparta -> Ilium", Cypria Fr.10: SUPERSEDED for chronology by C-004;
+    // - "in three days I shall be in Phthia", Iliad IX line 900: Achilles's stated estimate
+    //   if Neptune grants a fair passage (edge achaean_camp -> phthia).
     // Rulings propagated: C-001 (Astyanax: Odysseus, hurled from city wall; provisional P05),
     // C-002 (Priam killed at altar of Zeus Herceius by Neoptolemus; provisional P05),
     // C-003 (Telegonus is son of Circe), C-004 (storm/Sidon, not 3-day direct voyage).
     // Sack events occur at the `troy` node (wooden horse, Laocoon, Sinon, Priam, Cassandra,
     // Polyxena, Astyanax, Andromache, Helen, Aethra).
+    // Iliad 38-node place set: P01's 27 nodes plus achaean_camp, chryse, olympus, lycia,
+    // phthia, pylos, thebe_placia, salamis, thrace.
     rankdir=LR;
     node [shape=box, style=rounded, fontname="Helvetica"];
     edge [fontname="Helvetica", fontsize=9];
@@ -49,6 +55,17 @@ digraph StoryMap {
     elis [label="Elis"];
     thesprotis [label="Thesprotis"];
     circe_island [label="Circe's island"];
+
+    // ---------- PLACES: The Iliad (P02) ----------
+    achaean_camp [label="Achaean camp and ships"];
+    chryse [label="Chryse"];
+    olympus [label="Mount Olympus"];
+    lycia [label="Lycia"];
+    phthia [label="Phthia"];
+    pylos [label="Pylos"];
+    thebe_placia [label="Thebe under Mt. Placus (Hypoplacian Thebes)"];
+    salamis [label="Salamis"];
+    thrace [label="Thrace"];
 
     // ---------- EDGES: pre-war and Cypria ----------
     aphidna -> athens [
@@ -203,5 +220,77 @@ digraph StoryMap {
     ithaca -> circe_island [
         label="Telegonus transports Odysseus's body with Penelope and Telemachus\nto his mother's island (Circe's); Circe makes them immortal;\nTelegonus marries Penelope, Telemachus Circe (Telegony Fr.1; C-003)",
         mode="ship", time="unstated"
+    ];
+
+    // ---------- EDGES: The Iliad (P02) ----------
+    achaean_camp -> chryse [
+        label="Odysseus sails from the Achaean ships with Chryseis, twenty oarsmen,\nand a hecatomb to restore her to Chryses and propitiate Apollo\n(Iliad I, lines 94–120)",
+        mode="ship", time="unstated"
+    ];
+    chryse -> achaean_camp [
+        label="After the sacrifice and feast, Apollo sends a fair wind and the ship\nreturns to the Achaean host (Iliad I, lines 114–120)",
+        mode="ship", time="unstated"
+    ];
+    achaean_camp -> thebe_placia [
+        label="Achilles sacks Thebe, city of Eetion under Mt. Placus; the spoil is shared\nand Chryseis is awarded to Agamemnon (Iliad I, line 106; VI, line 686)",
+        mode="unspecified", time="unstated",
+        note="route not stated; Chryseis's reason for being there is not stated (Q-004)"
+    ];
+    phthia -> troy [
+        label="Achilles brings the Myrmidons of Phthia and Hellas to Troy in fifty ships\n(Iliad II, lines 258–278); route and duration not stated",
+        mode="ship", time="unstated",
+        note="pre-war voyage"
+    ];
+    achaean_camp -> phthia [
+        label="Achilles threatens to sail home: 'if great Neptune vouchsafes me a fair passage,\nin three days I shall be in Phthia' (Iliad IX, line 900)",
+        mode="ship", time="3 days",
+        note="Achilles's stated estimate; not an inferred duration"
+    ];
+    salamis -> troy [
+        label="Ajax son of Telamon brings twelve ships from Salamis\n(Iliad II, lines 230, 278); route and duration not stated",
+        mode="ship", time="unstated",
+        note="pre-war voyage"
+    ];
+    pylos -> troy [
+        label="Nestor brings ninety ships from Pylos (Iliad II, line 238);\nroute and duration not stated",
+        mode="ship", time="unstated",
+        note="pre-war voyage"
+    ];
+    thrace -> troy [
+        label="Rhesus son of Eioneus, king of the Thracians, comes newly to Troy with\nhis white horses and golden armour; he is killed in the night raid\n(Iliad X, lines 1008–1016); route and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    lycia -> troy [
+        label="Sarpedon and Glaucus lead the Lycians from distant Lycia to aid Troy\n(Iliad II, line 318; XII, line 1174); route and duration not stated",
+        mode="ship", time="unstated",
+        note="pre-war voyage"
+    ];
+    troy -> lycia [
+        label="Apollo carries Sarpedon's body; Death and Sleep set him down in the rich\nland of Lycia, where his kinsmen bury him (Iliad XVI, lines 1586–1588)",
+        mode="divine", time="unstated"
+    ];
+    achaean_camp -> troy [
+        label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
+        mode="foot", time="unstated"
+    ];
+    troy -> achaean_camp [
+        label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
+        mode="foot", time="unstated"
+    ];
+    troy -> achaean_camp [
+        label="Priam, guided by Hermes, drives from Troy to Achilles's hut by night\nto ransom Hector's body (Iliad XXIV, lines 2284–2334)",
+        mode="chariot", time="unstated"
+    ];
+    achaean_camp -> troy [
+        label="Priam returns with Hector's body at dawn; Cassandra sees him first from Pergamus\n(Iliad XXIV, lines 2342–2358)",
+        mode="chariot", time="unstated"
+    ];
+    olympus -> mount_ida [
+        label="Zeus seats himself on Mount Ida (Gargarus) to watch the battle; Hera comes to\nhim there and lulls him to sleep (Iliad VIII, line 784; XIV, lines 1352–1364; XV)",
+        mode="divine", time="unstated"
+    ];
+    olympus -> achaean_camp [
+        label="Hephaestus makes new armour for Achilles on Olympus; Thetis brings it to him at\ndawn (Iliad XVIII, lines 1776–1814; XIX, lines 1820–1826)",
+        mode="divine", time="unstated"
     ];
 }
