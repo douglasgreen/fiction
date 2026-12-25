@@ -1,0 +1,10 @@
+digraph StoryMap {
+    // The Epic Cycle Trilogy — story map.
+    // Pass 0 (P00): shell only. No timeline events are confirmed yet.
+    // Nodes and edges are added only for events confirmed in 01-story-bible.md.
+    rankdir=LR;
+    node [shape=box, style=rounded, fontname="Helvetica"];
+    edge [fontname="Helvetica", fontsize=9];
+
+    // Nodes and edges: added from Pass 1 (P01) onward.
+}
