@@ -1,10 +1,207 @@
 digraph StoryMap {
     // The Epic Cycle Trilogy — story map.
-    // Pass 0 (P00): shell only. No timeline events are confirmed yet.
-    // Nodes and edges are added only for events confirmed in 01-story-bible.md.
+    // P01 (Pass 1): Epic Cycle spine from the six fragments in
+    // epic_cycle/markdown/hesiod-homeric-hymns-and-homerica.md (lines 2260–2438).
+    // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
+    // Nodes = places; edges = routes/movements stated in the source.
+    // Durations are "unstated" unless the source supplies one. The only supplied duration
+    // ("3 days Sparta -> Ilium", Cypria Fr.10) is superseded for chronology by C-004.
+    // Rulings propagated: C-001 (Astyanax: Odysseus, hurled from city wall; provisional P05),
+    // C-002 (Priam killed at altar of Zeus Herceius by Neoptolemus; provisional P05),
+    // C-003 (Telegonus is son of Circe), C-004 (storm/Sidon, not 3-day direct voyage).
+    // Sack events occur at the `troy` node (wooden horse, Laocoon, Sinon, Priam, Cassandra,
+    // Polyxena, Astyanax, Andromache, Helen, Aethra).
     rankdir=LR;
     node [shape=box, style=rounded, fontname="Helvetica"];
     edge [fontname="Helvetica", fontsize=9];
 
-    // Nodes and edges: added from Pass 1 (P01) onward.
+    // ---------- PLACES: pre-war and Cypria ----------
+    mount_ida [label="Mount Ida"];
+    aphidna [label="Aphidna"];
+    athens [label="Athens"];
+    sparta [label="Sparta / Lacedaemon"];
+    crete [label="Crete"];
+    sidon [label="Sidon"];
+    troy [label="Ilium / Troy"];
+    aulis [label="Aulis"];
+    teuthrania [label="Teuthrania (Mysia)"];
+    argos [label="Argos"];
+    scyros [label="Scyros"];
+    tenedos [label="Tenedos"];
+    lemnos [label="Lemnos"];
+    lyrnessus [label="Lyrnessus"];
+    pedasus [label="Pedasus"];
+
+    // ---------- PLACES: Aethiopis, Little Iliad, Sack of Ilium ----------
+    lesbos [label="Lesbos"];
+    white_island [label="White Island"];
+
+    // ---------- PLACES: Returns ----------
+    capherides [label="Capherides rocks"];
+    colophon [label="Colophon"];
+    maronea [label="Maronea (Thrace)"];
+    molossi [label="Molossi"];
+    egypt [label="Egypt"];
+    mycenae [label="Mycenae"];
+
+    // ---------- PLACES: Telegony ----------
+    ithaca [label="Ithaca"];
+    elis [label="Elis"];
+    thesprotis [label="Thesprotis"];
+    circe_island [label="Circe's island"];
+
+    // ---------- EDGES: pre-war and Cypria ----------
+    aphidna -> athens [
+        label="Pre-war: Dioscuri sack Athens after failing to find Theseus\n(Cypria Fr.11)",
+        mode="unspecified", time="unstated",
+        note="Castor wounded at Aphidna by Aphidnus; backstory"
+    ];
+    mount_ida -> sparta [
+        label="Alexandrus sails to Lacedaemon after the Judgment\n(Cypria Fr.1); route/duration not stated",
+        mode="ship", time="unstated"
+    ];
+    sparta -> crete [
+        label="Menelaus sails to Crete, ordering Helen to furnish the guests\n(Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    crete -> sparta [
+        label="Iris brings news; Menelaus returns and plans the expedition\n(Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    sparta -> sidon [
+        label="Alexandrus + Helen sail by night with treasures;\nHera raises storm; carried to Sidon (Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    sidon -> troy [
+        label="Alexandrus takes Sidon, then sails to Troy and marries Helen\n(Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    sparta -> troy [
+        label="SUPERSEDED for chronology (C-004): Cypria Fr.10 says\n3 days Sparta -> Ilium with favourable wind and calm sea",
+        style="dashed", color="gray", fontcolor="gray",
+        mode="ship", time="3 days",
+        note="superseded by Fr.1 sequence (storm -> Sidon -> Troy)"
+    ];
+    sparta -> aulis [
+        label="Leaders gathered over Hellas; all meet at Aulis and sacrifice\n(Cypria Fr.1)",
+        mode="unspecified", time="unstated"
+    ];
+    aulis -> teuthrania [
+        label="First expedition sails and sacks Teuthrania, mistaking it for Ilium\n(Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    teuthrania -> argos [
+        label="Telephus, wounded by Achilles, led by oracle to Argos;\nhealed by Achilles (Cypria Fr.1)",
+        mode="unspecified", time="unstated"
+    ];
+    teuthrania -> scyros [
+        label="Storm from Mysia scatters fleet; Achilles puts in at Scyros\nand marries Deidameia (Cypria Fr.1; Little Iliad Fr.5)",
+        mode="ship", time="unstated"
+    ];
+    scyros -> aulis [
+        label="Second muster at Aulis; Iphigeneia fetched and taken by Artemis\nto the Tauri (Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    aulis -> tenedos [
+        label="Achaeans sail to Tenedos; Philoctetes bitten by a snake\n(Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    tenedos -> lemnos [
+        label="Philoctetes left behind in Lemnos because of the stench\n(Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    tenedos -> troy [
+        label="Attempt to land at Ilium; Protesilaus killed by Hector;\nAchilles kills Cycnus; siege begins (Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    troy -> lyrnessus [
+        label="Achilles sacks Lyrnessus (with Pedasus and neighbouring cities);\nspoils taken (Briseis awarded; her city not named) (Cypria Fr.1)",
+        mode="unspecified", time="unstated", note="route not stated"
+    ];
+    troy -> pedasus [
+        label="Achilles sacks Pedasus (Cypria Fr.1)",
+        mode="unspecified", time="unstated", note="route not stated"
+    ];
+    troy -> lemnos [
+        label="Patroclus carries Lycaon to Lemnos and sells him as a slave\n(Cypria Fr.1)",
+        mode="ship", time="unstated"
+    ];
+
+    // ---------- EDGES: Aethiopis, Little Iliad, Sack of Ilium ----------
+    troy -> lesbos [
+        label="After killing Thersites, Achilles sails to Lesbos;\nsacrifices to Apollo, Artemis, Leto; purified by Odysseus\n(Aethiopis Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    lesbos -> troy [
+        label="Achilles returns to the war at Troy\n(return route not stated) (Aethiopis Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    lemnos -> troy [
+        label="Diomede brings Philoctetes from Lemnos; Machaon heals him;\nhe kills Alexandrus (Little Iliad Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    scyros -> troy [
+        label="Odysseus brings Neoptolemus from Scyros and gives him\nAchilles' arms; ghost of Achilles appears (Little Iliad Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    troy -> white_island [
+        label="Thetis catches Achilles from the pyre and transports him\nto the White Island (Aethiopis Fr.1)",
+        mode="divine", time="unstated"
+    ];
+    troy -> mount_ida [
+        label="Followers of Aeneas withdraw to Ida after the Laocoon portent\n(Sack of Ilium Fr.1)",
+        mode="foot", time="unstated"
+    ];
+    troy -> capherides [
+        label="Greeks sail from Troy; storm at the rocks called Capherides;\nend of Locrian Aias (Returns Fr.1; cf. Sack of Ilium Fr.1)",
+        mode="ship", time="unstated"
+    ];
+
+    // ---------- EDGES: Returns ----------
+    troy -> colophon [
+        label="Calchas, Leontes, Polypoetes go by land to Colophon and\nbury Teiresias who died there (Returns Fr.1)",
+        mode="foot", time="unstated"
+    ];
+    troy -> egypt [
+        label="Menelaus reaches Egypt with five ships; the rest destroyed\non the high seas (Returns Fr.1)",
+        mode="ship", time="unstated", note="five ships"
+    ];
+    egypt -> sparta [
+        label="Menelaus finally returns home (Returns Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    troy -> maronea [
+        label="Neoptolemus, warned by Thetis, journeys overland into Thrace\nand meets Odysseus at Maronea (Returns Fr.1)",
+        mode="foot", time="unstated"
+    ];
+    maronea -> molossi [
+        label="Neoptolemus buries Phoenix on the way and is recognized by\nPeleus on reaching the Molossi (Returns Fr.1)",
+        mode="foot", time="unstated"
+    ];
+    troy -> mycenae [
+        label="Agamemnon returns; murdered by Aegisthus and Clytemnestra;\nvengeance of Orestes and Pylades (Returns Fr.1)",
+        mode="ship", time="unstated"
+    ];
+
+    // ---------- EDGES: Telegony ----------
+    ithaca -> elis [
+        label="Odysseus sails to Elis to inspect his herds;\nentertained by Polyxenus (Telegony Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    elis -> ithaca [
+        label="Odysseus sails back to Ithaca and performs sacrifices\nordered by Teiresias (Telegony Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    ithaca -> thesprotis [
+        label="Odysseus goes to Thesprotis and marries Callidice,\nqueen of the Thesprotians (Telegony Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    thesprotis -> ithaca [
+        label="After Callidice's death Polypoetes son of Odysseus succeeds;\nOdysseus returns to Ithaca (Telegony Fr.1)",
+        mode="ship", time="unstated"
+    ];
+    ithaca -> circe_island [
+        label="Telegonus transports Odysseus's body with Penelope and Telemachus\nto his mother's island (Circe's); Circe makes them immortal;\nTelegonus marries Penelope, Telemachus Circe (Telegony Fr.1; C-003)",
+        mode="ship", time="unstated"
+    ];
 }
