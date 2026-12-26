@@ -18,6 +18,8 @@ digraph StoryMap {
     // (trans. Gilbert Murray, lines 92–2531).
     // P09 (Pass 9): Euripides's Hecuba only, from epic_cycle/markdown/hecuba-and-other-plays.md
     // (trans. Michael Wodhull, lines 143–2058).
+    // P10 (Pass 10): Homer's Odyssey, Books I–XXIV, from epic_cycle/markdown/the-odyssey.md
+    // (trans. Samuel Butler, lines 113–2262).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -96,9 +98,20 @@ digraph StoryMap {
     // Polyxena, Astyanax, Andromache, Helen, Aethra). In Hecuba, the post-sack Greek camp,
     // Polyxena's sacrifice report, Polydore's murder, and Hecuba's revenge occur at the Thracian
     // Chersonesus (`thrace`), reached from `troy`.
-    // Place set after P09: 37 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
-    // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis);
-    // P04, P05, P06, P07, P08, and P09 add no new node. P05 adds 4 edges (achaean_camp -> scyros,
+    // P10 rulings/notes: C-033 (Odyssey XVI line 1469: Telemachus is the only son of
+    // Penelope and Odysseus; Telegony Fr. 2's Acusilaus is a variant only), C-034
+    // (Odyssey IV line 339: Helen had no more children after Hermione; Cypria Fr. 9's
+    // Pleisthenes is a variant only). Q-008 resolved by C-033; Q-010 confirmed by
+    // Odyssey XI line 1045 (Leda bore Castor and Pollux; they die and live every other
+    // day); Q-018 confirmed by Odyssey I, III, IV, XI, XXIV (Aegisthus and Clytemnestra
+    // kill Agamemnon; Clytemnestra kills Cassandra; Orestes avenges him). C-003, C-004,
+    // C-005, C-009, and C-019 receive P10 evidence. Telegonus and Acusilaus are not named
+    // in the Odyssey.
+    // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
+    // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
+    // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
+    // sirens, scylla_charybdis, thrinacia, ogygia, scheria); P04, P05, P06, P07, P08,
+    // and P09 add no new node. P05 adds 4 edges (achaean_camp -> scyros,
     // achaean_camp -> lemnos, troy -> tenedos, tenedos -> troy) and updates
     // troy -> capherides, scyros -> troy, lemnos -> troy. P06, P07, and P08 add no edge:
     // Ajax is staged at achaean_camp and a lonely place beyond Rhoeteum; Philoctetes is
@@ -106,7 +119,14 @@ digraph StoryMap {
     // walls and huts of troy and by the Greek ships (achaean_camp), and no journey between
     // place nodes is staged. P09 adds 1 edge: troy -> thrace, for the stated post-sack move
     // of the fleet and Hecuba to the Greek anchorage in the Thracian Chersonesus (Hecuba
-    // lines 199–206); it stages no further journey between map nodes.
+    // lines 199–206); it stages no further journey between map nodes. P10 adds 11 nodes and
+    // 21 edges covering Odysseus's wanderings and return and Telemachus's voyage. The
+    // Odyssey's stated durations are recorded on the edges (20 days Ogygia -> Scheria;
+    // 9 days Ismarus -> Lotus-eaters; 6 days Aeolus -> Laestrygonians; 9 days Thrinacia ->
+    // Ogygia; one night Ithaca -> Pylos; two days Pylos -> Sparta and Sparta -> Pylos;
+    // overnight Scheria -> Ithaca). Odysseus sights Ithaca on the tenth day from Aeolus but
+    // is blown back before landing (Odyssey X lines 901–909), so no aeolus -> ithaca edge is
+    // added. Telemachus's ship passes Pheae and Elis without landing (XV line 1397).
     rankdir=LR;
     node [shape=box, style=rounded, fontname="Helvetica"];
     edge [fontname="Helvetica", fontsize=9];
@@ -145,7 +165,7 @@ digraph StoryMap {
     ithaca [label="Ithaca"];
     elis [label="Elis"];
     thesprotis [label="Thesprotis"];
-    circe_island [label="Circe's island"];
+    circe_island [label="Aeaea / Circe's island"];
 
     // ---------- PLACES: The Iliad (P02) ----------
     achaean_camp [label="Achaean camp and ships"];
@@ -157,6 +177,19 @@ digraph StoryMap {
     thebe_placia [label="Thebe under Mt. Placus (Hypoplacian Thebes)"];
     salamis [label="Salamis"];
     thrace [label="Thrace / Thracian Chersonesus"];
+
+    // ---------- PLACES: The Odyssey (P10) ----------
+    ismarus [label="Ismarus (Cicones)"];
+    lotus_eaters [label="Land of the Lotus-eaters"];
+    cyclopes [label="Land of the Cyclopes"];
+    aeolus [label="Aeolian island (Aeolus)"];
+    laestrygonians [label="Telepylus (Laestrygonians)"];
+    underworld [label="House of Hades (Underworld)"];
+    sirens [label="Island of the Sirens"];
+    scylla_charybdis [label="Scylla and Charybdis"];
+    thrinacia [label="Thrinacia (Island of the Sun)"];
+    ogygia [label="Ogygia (Calypso's island)"];
+    scheria [label="Scheria (Phaeacians)"];
 
     // ---------- EDGES: pre-war and Cypria ----------
     aphidna -> athens [
@@ -279,11 +312,11 @@ digraph StoryMap {
         mode="foot", time="unstated"
     ];
     troy -> egypt [
-        label="Menelaus reaches Egypt with five ships; the rest destroyed\non the high seas (Returns Fr.1)",
-        mode="ship", time="unstated", note="five ships"
+        label="Menelaus reaches Egypt with five ships; the rest destroyed\non the high seas (Returns Fr.1). P10 (Odyssey III–IV):\nstorm at Malea drives half the fleet to Crete (wrecked) and\nfive ships to Egypt; Menelaus wanders nearly eight years,\nis becalmed twenty days on Pharos, consults Proteus, and\nreturns to Egypt to sacrifice.",
+        mode="ship", time="unstated", note="five ships; Odyssey III line 305, IV lines 355–433 (Menelaus's account of nearly eight years)"
     ];
     egypt -> sparta [
-        label="Menelaus finally returns home (Returns Fr.1)",
+        label="Menelaus finally returns home (Returns Fr.1).\nP10 (Odyssey IV lines 417–433): after offering hecatombs\nin Egypt and raising a barrow to Agamemnon, he gets a\nquick passage home to Sparta.",
         mode="ship", time="unstated"
     ];
     troy -> maronea [
@@ -424,5 +457,92 @@ digraph StoryMap {
         label="Fleet and captives leave Troy for the Thracian Chersonesus;\nHecuba has been there three dawns when the play opens\n(Hecuba lines 199–206); Greeks anchored off Thrace await wind",
         mode="ship", time="unstated",
         note="No travel duration stated; 'thrice' is elapsed mornings since Hecuba came from Troy. Hecuba's placement under Agamemnon is a Tier 3 variant under C-032."
+    ];
+
+    // ---------- EDGES: The Odyssey (P10) ----------
+    troy -> ismarus [
+        label="Odysseus sails from Troy to Ismarus, city of the Cicones,\nand sacks it (Odyssey IX, lines 807–809); route and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    ismarus -> lotus_eaters [
+        label="After the Ciconian counterattack and a North-wind storm,\nfoul winds drive them nine days; on the tenth day they reach\nthe land of the Lotus-eaters (Odyssey IX, lines 809–813)",
+        mode="ship", time="9 days",
+        note="Six days and nights of rowing are stated (X line 911); they had sighted Ithaca on the tenth day from Aeolus before the bag was opened (X line 901) but did not land"
+    ];
+    lotus_eaters -> cyclopes [
+        label="They sail from the Lotus-eaters to the land of the Cyclopes\n(Odyssey IX, lines 813–815); route and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    cyclopes -> aeolus [
+        label="They sail to the Aeolian island of Aeolus (Odyssey X, line 897);\nroute and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    aeolus -> laestrygonians [
+        label="After the opened wind-bag blows them back to Aeolus and he\nrejects them, six days and nights of rowing bring them on the\nseventh to Telepylus, city of the Laestrygonians\n(Odyssey X, lines 909–911); they sighted Ithaca on the tenth\nday from Aeolus but did not land (X, line 901)",
+        mode="ship", time="6 days"
+    ];
+    laestrygonians -> circe_island [
+        label="Odysseus alone escapes with his ship to the Aeaean island\nof Circe (Odyssey X, lines 911–919); route and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    circe_island -> underworld [
+        label="After a year with Circe, Odysseus sails with a fair wind across\nOceanus to the house of Hades to consult Teiresias\n(Odyssey X, lines 977–981; XI, lines 999–1001);\nroute and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    underworld -> circe_island [
+        label="Odysseus rows back down Oceanus to the Aeaean island of Circe\n(Odyssey XI, line 1105; XII, line 1111); route and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    circe_island -> sirens [
+        label="After burying Elpenor, Odysseus sails with Circe's fair wind to\nthe island of the two Sirens (Odyssey XII, lines 1113–1137);\nroute and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    sirens -> scylla_charybdis [
+        label="Passing the Sirens, they row through the Wanderers into the\nstrait of Scylla and Charybdis (Odyssey XII, lines 1141–1151);\nduration not stated",
+        mode="ship", time="unstated"
+    ];
+    scylla_charybdis -> thrinacia [
+        label="After Scylla takes six men, they reach Thrinacia, island of the Sun\n(Odyssey XII, lines 1149–1151); route and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    thrinacia -> ogygia [
+        label="After the men kill the Sun's cattle, Zeus wrecks the ship with\nlightning; Odysseus is carried nine days and on the tenth night\nreaches Ogygia, Calypso's island (Odyssey XII, lines 1179–1187);\nhe stays with Calypso seven years (VII, line 681)",
+        mode="wreckage", time="9 days"
+    ];
+    ogygia -> scheria [
+        label="Calypso sends Odysseus from Ogygia on a raft; he sails\nseventeen days, sights the Phaeacian coast on the eighteenth,\nis wrecked by Poseidon, and swims two days and nights to\nthe shore of Scheria on the twentieth day\n(Odyssey V, lines 511, 543–573; VI, line 607; VII, line 681)",
+        mode="raft, then swimming", time="20 days"
+    ];
+    scheria -> ithaca [
+        label="Alcinous and the Phaeacians send Odysseus in a ship to Ithaca;\nhe sleeps through the overnight voyage and is landed on the shore\nof Ithaca (Odyssey XIII, lines 1207–1215)",
+        mode="ship", time="overnight"
+    ];
+    ithaca -> pylos [
+        label="Telemachus sails from Ithaca at night with twenty men and Athena as\nMentor, and reaches Pylos at dawn (Odyssey II, lines 249–253;\nIII, line 259)",
+        mode="ship", time="1 night"
+    ];
+    pylos -> sparta [
+        label="Telemachus and Pisistratus drive by chariot from Pylos to Pherae,\nsleep there, and reach Lacedaemon the next day\n(Odyssey III, lines 329–339; XV, line 1377)",
+        mode="chariot", time="2 days"
+    ];
+    sparta -> pylos [
+        label="Telemachus and Pisistratus drive from Sparta to Pherae, sleep there,\nand reach Pylos the next day (Odyssey XV, lines 1351–1381)",
+        mode="chariot", time="2 days"
+    ];
+    pylos -> ithaca [
+        label="Telemachus sails from Pylos with Theoclymenus, passes Crouni and\nChalcis, Pheae and Elis, and reaches Ithaca (Odyssey XV, lines 1395–1427);\nexact duration not stated",
+        mode="ship", time="unstated"
+    ];
+    troy -> pylos [
+        label="Nestor and his crews sail from Troy via Tenedos, Lesbos, Euboea,\nand Geraestus; Nestor reaches Pylos safely (Odyssey III, lines 285–289)",
+        mode="ship", time="unstated"
+    ];
+    troy -> argos [
+        label="Diomedes and his crews sail with Nestor; four days after Geraestus\nDiomedes's ships are at Argos (Odyssey III, lines 287–289)",
+        mode="ship", time="unstated"
+    ];
+    troy -> crete [
+        label="Idomeneus and all his surviving followers reach Crete safely\n(Odyssey III, line 289)",
+        mode="ship", time="unstated"
     ];
 }
