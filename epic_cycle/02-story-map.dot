@@ -8,6 +8,8 @@ digraph StoryMap {
     // (trans. Theodore Alois Buckley, lines 6709–7575).
     // P04 (Pass 4): Rhesus only, from epic_cycle/markdown/the-rhesus-of-euripides.md
     // (trans. Gilbert Murray, lines 111–2005).
+    // P05 (Pass 5): The Fall of Troy, Books I–XIV, from epic_cycle/markdown/the-fall-of-troy.md
+    // (trans. A. S. Way, lines 88–10604).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -15,8 +17,10 @@ digraph StoryMap {
     // - "in three days I shall be in Phthia", Iliad IX line 900: Achilles's stated estimate
     //   if Neptune grants a fair passage (edge achaean_camp -> phthia).
     // P03 (Iphigenia in Aulis) supplies no travel duration; its two new edges are time="unstated".
-    // Rulings propagated: C-001 (Astyanax: Odysseus, hurled from city wall; provisional P05),
-    // C-002 (Priam killed at altar of Zeus Herceius by Neoptolemus; provisional P05),
+    // P05 (The Fall of Troy) supplies no travel duration. Its stated spans are three days to build
+    // the Wooden Horse (FT12-04) and a two-day burial truce (FT07-03); all P05 edges are time="unstated".
+    // Rulings propagated: C-001 (Astyanax: Odysseus, hurled from city wall; confirmed P05),
+    // C-002 (Priam killed at altar of Zeus Herceius by Neoptolemus; confirmed P05),
     // C-003 (Telegonus is son of Circe), C-004 (storm/Sidon, not 3-day direct voyage),
     // C-005 (Helen's mother: Cypria's Nemesis controls over Iphigenia in Aulis's Leda),
     // C-006 (Iliad Catalogue of Ships controls over Iphigenia in Aulis Chorus catalogue),
@@ -27,11 +31,22 @@ digraph StoryMap {
     // C-010 (Iliad X's tamarisk/offering for Dolon's spoils controls over Rhesus's wolf-skin in
     //   Hector's tent), C-011 (Iliad X's orderly Thracian camp controls over Rhesus's unguarded camp),
     // C-012 (Iliad X's Diomedes as Rhesus's killer controls over the Rhesus Muse's attribution to Odysseus).
+    // P05 rulings: C-013 (Achilles killed by Paris and Apollo, not Apollo alone);
+    // C-014 (Aias buried simply in a coffin, not full pyre/barrow); C-015 (Little Iliad order:
+    // Philoctetes fetched and healed by Machaon before Eurypylus arrives; Podaleirius's healing is
+    // a Tier 2 variant); C-016 (Philoctetes kills Alexandrus in single combat, Menelaus outrages the
+    // body, Trojans bury it; Oenone's pyre is a Tier 2 variant); C-017 (serpents kill Laocoon and
+    // one son, not blind Laocoon with both sons dead); C-018 (Eos obtains immortality for Memnon);
+    // C-019 (Thetis takes Achilles from the pyre to the White Island; Euxine island = White Island);
+    // C-020 (Neoptolemus puts Aeneas aboard his ships as a prize, not the Tiber escape);
+    // C-021 (Hector, not Cycnus, killed Protesilaus).
     // Sack events occur at the `troy` node (wooden horse, Laocoon, Sinon, Priam, Cassandra,
     // Polyxena, Astyanax, Andromache, Helen, Aethra).
-    // Place set after P04: 37 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
+    // Place set after P05: 37 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis);
-    // P04 adds no new node.
+    // P04 and P05 add no new node. P05 adds 4 edges (achaean_camp -> scyros,
+    // achaean_camp -> lemnos, troy -> tenedos, tenedos -> troy) and updates
+    // troy -> capherides, scyros -> troy, lemnos -> troy.
     rankdir=LR;
     node [shape=box, style=rounded, fontname="Helvetica"];
     edge [fontname="Helvetica", fontsize=9];
@@ -178,11 +193,11 @@ digraph StoryMap {
         mode="ship", time="unstated"
     ];
     lemnos -> troy [
-        label="Diomede brings Philoctetes from Lemnos; Machaon heals him;\nhe kills Alexandrus (Little Iliad Fr.1)",
+        label="Diomede brings Philoctetes from Lemnos; Machaon heals him;\nhe kills Alexandrus (Little Iliad Fr.1). P05: Diomedes and Odysseus\nfetch Philoctetes in Fall of Troy IX, and Podaleirius heals him\n(non-canon healer under C-015)",
         mode="ship", time="unstated"
     ];
     scyros -> troy [
-        label="Odysseus brings Neoptolemus from Scyros and gives him\nAchilles' arms; ghost of Achilles appears (Little Iliad Fr.1)",
+        label="Odysseus brings Neoptolemus from Scyros and gives him\nAchilles' arms; ghost of Achilles appears (Little Iliad Fr.1).\nP05: Odysseus and Diomedes bring Neoptolemus in Fall of Troy\nVI–VII; he wears his father's arms and kills Eurypylus (FT08)",
         mode="ship", time="unstated"
     ];
     troy -> white_island [
@@ -194,7 +209,7 @@ digraph StoryMap {
         mode="foot", time="unstated"
     ];
     troy -> capherides [
-        label="Greeks sail from Troy; storm at the rocks called Capherides;\nend of Locrian Aias (Returns Fr.1; cf. Sack of Ilium Fr.1)",
+        label="Greeks sail from Troy; storm at the rocks called Capherides;\nend of Locrian Aias (Returns Fr.1; cf. Sack of Ilium Fr.1).\nP05 (Fall of Troy XIV): Athena, avenging Cassandra, releases the winds\nthrough Aeolus; Poseidon aids; Aias son of Oileus is crushed by the\nGyraean Rock; Nauplius's false beacon lures the fleet (FT14-10–FT14-12)",
         mode="ship", time="unstated"
     ];
 
@@ -326,5 +341,22 @@ digraph StoryMap {
     troy -> achaean_camp [
         label="Diomedes and Odysseus escape the Thracians by giving the watchword 'Phoebus'\nand drive Rhesus's horses back to the Achaean ships (Rhesus, Murray lines\n1413–1513; Iliad X, lines 1020–1030); route and duration not stated",
         mode="horses", time="unstated"
+    ];
+    // ---------- EDGES: The Fall of Troy (P05) ----------
+    achaean_camp -> scyros [
+        label="Odysseus and Diomedes sail from the Achaean ships to Scyros to bring\nAchilles' son Neoptolemus; he returns with them and is given Achilles' arms\n(Fall of Troy VI–VII, lines 4678–4731, 5551–5617; Little Iliad Fr.1);\nroute and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    achaean_camp -> lemnos [
+        label="Diomedes and Odysseus sail from the Achaean ships to Lemnos and bring back\nPhiloctetes; he is healed at the ships (Fall of Troy IX, lines 7147–7280;\nLittle Iliad Fr.1); route and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    troy -> tenedos [
+        label="The Achaeans hide their best men in the Wooden Horse, burn their tents, and\nthe main body sails to Tenedos under Nestor and Agamemnon (Fall of Troy XII,\nlines 8913–8926; Little Iliad Fr.1); route and duration not stated",
+        mode="ship", time="unstated"
+    ];
+    tenedos -> troy [
+        label="After Sinon's torch signal, the Greek fleet sails from Tenedos and storms\nTroy (Fall of Troy XIII, lines 9220–9279; Sack of Ilium Fr.1);\nroute and duration not stated",
+        mode="ship", time="unstated"
     ];
 }
