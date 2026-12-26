@@ -20,6 +20,8 @@ digraph StoryMap {
     // (trans. Michael Wodhull, lines 143–2058).
     // P10 (Pass 10): Homer's Odyssey, Books I–XXIV, from epic_cycle/markdown/the-odyssey.md
     // (trans. Samuel Butler, lines 113–2262).
+    // P11 (Pass 11): Aeschylus's Oresteia — Agamemnon, The Libation-Bearers, and The Furies —
+    // from epic_cycle/markdown/the-house-of-atreus.md (trans. E. D. A. Morshead, lines 28–5818).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -107,6 +109,19 @@ digraph StoryMap {
     // kill Agamemnon; Clytemnestra kills Cassandra; Orestes avenges him). C-003, C-004,
     // C-005, C-009, and C-019 receive P10 evidence. Telegonus and Acusilaus are not named
     // in the Odyssey.
+    // P11 rulings/notes: C-035 (Agamemnon's murder: Odyssey I/III/IV/XI/XXIV report Aegisthus's
+    // banquet/ambush and joint killing; Agamemnon and Libation-Bearers stage Clytemnestra's
+    // robe/bath killing with Aegisthus as planner; ruled joint agency, with Clytemnestra's
+    // fatal blows and Aegisthus's plotting reconciled). Q-018 is confirmed (Clytemnestra kills
+    // Agamemnon and Cassandra; Aegisthus is co-conspirator). Q-006 remains Deferred to P15
+    // (Agamemnon presents Iphigenia as sacrificed, a Tier 2 variant; Tier 1 CYP-28 controls).
+    // Q-020 resolves Orestes's route (Phocis upbringing; return associated with Athens;
+    // Delphi purification; Athens trial). Q-021 defers purification-vs-Tauris to P15.
+    // Place set after P11: 49 nodes = P10's 48 + P11's 1 (delphi); P11 adds 3 edges
+    // (mycenae -> delphi, delphi -> athens, athens -> mycenae) and updates troy -> mycenae.
+    // The Oresteia stages Agamemnon's return/murder and Orestes's return at mycenae,
+    // Orestes's purification and refuge at delphi, and the trial and Furies' cult at athens.
+    //
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -160,6 +175,7 @@ digraph StoryMap {
     molossi [label="Molossi"];
     egypt [label="Egypt"];
     mycenae [label="Mycenae"];
+    delphi [label="Delphi / Pytho (sanctuary of Apollo)"];
 
     // ---------- PLACES: Telegony ----------
     ithaca [label="Ithaca"];
@@ -328,8 +344,24 @@ digraph StoryMap {
         mode="foot", time="unstated"
     ];
     troy -> mycenae [
-        label="Agamemnon returns; murdered by Aegisthus and Clytemnestra;\nvengeance of Orestes and Pylades (Returns Fr.1)",
-        mode="ship", time="unstated"
+        label="Agamemnon returns from Troy with Cassandra; murdered by Clytemnestra in the bath, trapped in a robe, with Aegisthus as co-conspirator (Returns Fr.1; Agamemnon lines 28–2548; Libation-Bearers lines 2550–4230; C-035); Orestes later returns from exile and avenges him",
+        mode="ship", time="unstated",
+        note="Oresteia stages the palace at Mycenae; speeches call the realm Argos. Odyssey reports Aegisthus's banquet/ambush; C-035 reconciles them as joint agency."
+    ];
+
+    // ---------- EDGES: The Oresteia (P11) ----------
+    mycenae -> delphi [
+        label="After killing Aegisthus and Clytemnestra, Orestes sees the Furies and flees to Apollo's shrine at Delphi as a suppliant (Libation-Bearers lines 4142–4230; Furies lines 4298–4383)",
+        mode="foot", time="unstated"
+    ];
+    delphi -> athens [
+        label="Apollo cleanses Orestes at Delphi, drives the Furies out, and sends him to Athena's shrine at Athens; Athena establishes the Areopagus court (Furies lines 4339–4383, 4604–4694, 5278–5402)",
+        mode="foot", time="unstated"
+    ];
+    athens -> mycenae [
+        label="Odyssey III line 305: Orestes comes from Athens in the eighth year, kills Aegisthus, and buries Clytemnestra and Aegisthus (OD03-07). Oresteia: after Athena's court acquits him, Orestes returns to his father's house in Argos/Mycenae, vowing that no Argive chieftain will attack Athens (Furies lines 5400–5433)",
+        mode="foot", time="unstated",
+        note="Two source-stated movements over the same route: the Odyssey's pre-vengeance return from Athens and the Oresteia's post-trial return. Exact itineraries and durations are unstated; the stage setting is Mycenae, though the speeches call the realm Argos."
     ];
 
     // ---------- EDGES: Telegony ----------
