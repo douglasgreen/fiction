@@ -26,6 +26,8 @@ digraph StoryMap {
     // (trans. Lewis Campbell, lines 5871–7927).
     // P13 (Pass 13): Euripides's Electra, from epic_cycle/markdown/the-electra-of-euripides.md
     // (trans. Gilbert Murray, lines 72–3003).
+    // P14 (Pass 14): Euripides's Orestes only, from epic_cycle/markdown/the-tragedies-of-euripides-volume-i.md
+    // (trans. Theodore Alois Buckley, lines 793–1913).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -156,6 +158,23 @@ digraph StoryMap {
     // only in royal titles; athens only in Castor's forecast; sparta only as the Tanaos
     // direction; egypt only in the non-canon Helen-wraith claim. No argos -> athens shortcut
     // is added, because Tier 2 routes Orestes via delphi and no travel is staged here.
+    // P14 rulings/notes: C-042 (Orestes's sequence after the matricide: Tier 2 Oresteia's
+    // Delphi purification -> Athens trial -> return to Mycenae/Argos controls over Orestes's
+    // sixth-day Argos assembly/death vote, attack on Helen, seizure of Hermione, and
+    // Parrhasian year before Athens; Tier 3 variants only). C-043 (Helen: Tier 1 Odyssey's
+    // mortal Helen returning to Sparta with Menelaus controls over Orestes's translation to
+    // heaven as an immortal goddess with Castor and Polydeuces; Tier 3 variant only).
+    // C-044 (Hermione: Tier 1 Odyssey's betrothal to Neoptolemus controls over Orestes's
+    // marriage to Hermione and Neoptolemus's Delphic death; Tier 3 variants only).
+    // C-005, C-035, C-036, C-038, C-040, and C-041 receive P14 evidence; Q-006, Q-016, Q-020, and
+    // Q-021 receive P14 evidence; Q-006 and Q-021 remain Deferred to P15.
+    // Place set after P14: still 49 nodes and 85 edges. P14 adds no node and no edge:
+    // Euripides's Orestes is staged entirely at argos (Agamemnon's palace, assembly eminence,
+    // battlements). mycenae is not an active node (only "Mycenian virgins" at argos);
+    // athens and delphi appear only in Apollo's prophecy/epithets; sparta and troy are
+    // named in speeches. Nauplia, Phocis, and the Parrhasian plain are off-map. No
+    // argos -> athens or argos -> parrhasia shortcut is added; the canonical route remains
+    // the Oresteia's mycenae -> delphi -> athens.
     //
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
