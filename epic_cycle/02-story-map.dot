@@ -22,6 +22,8 @@ digraph StoryMap {
     // (trans. Samuel Butler, lines 113–2262).
     // P11 (Pass 11): Aeschylus's Oresteia — Agamemnon, The Libation-Bearers, and The Furies —
     // from epic_cycle/markdown/the-house-of-atreus.md (trans. E. D. A. Morshead, lines 28–5818).
+    // P12 (Pass 12): Sophocles's Electra only, from epic_cycle/markdown/the-seven-plays-of-sophocles.md
+    // (trans. Lewis Campbell, lines 5871–7927).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -121,6 +123,19 @@ digraph StoryMap {
     // (mycenae -> delphi, delphi -> athens, athens -> mycenae) and updates troy -> mycenae.
     // The Oresteia stages Agamemnon's return/murder and Orestes's return at mycenae,
     // Orestes's purification and refuge at delphi, and the trial and Furies' cult at athens.
+    // P12 rulings/notes: C-036 (order of the killings: The Libation-Bearers stages Aegisthus
+    // killed first, then Clytemnestra; Sophocles's Electra stages Clytemnestra first while
+    // Aegisthus is away, then Aegisthus; Tier 2 Oresteia order is canonical and Sophocles's
+    // reversal is a Tier 3 variant). C-037 (Orestes first reveals himself to Electra at
+    // Agamemnon's tomb in the Oresteia; Sophocles stages the first recognition at the
+    // palace with the urn and signet, a Tier 3 variant only). Q-022 (Clytemnestra's serpent dream in the Oresteia and
+    // sceptre dream in Sophocles are both retained as two dreams of the same night).
+    // Q-023 (Erinyes called "Daughters of Heaven" in Sophocles; Tier 2 parentage as daughters
+    // of Night stands). Q-006 and Q-020 receive P12 evidence.
+    // Place set after P12: still 49 nodes and 85 edges. P12 adds no node and no edge:
+    // Sophocles's Electra is staged at mycenae before the palace of the Pelopidae; Phocis,
+    // Crisa, and the Pythian shrine are off-map or mentioned only, and no journey between map
+    // nodes is staged. The killings occur at mycenae.
     //
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
