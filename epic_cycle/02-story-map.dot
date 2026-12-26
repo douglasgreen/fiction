@@ -24,6 +24,8 @@ digraph StoryMap {
     // from epic_cycle/markdown/the-house-of-atreus.md (trans. E. D. A. Morshead, lines 28–5818).
     // P12 (Pass 12): Sophocles's Electra only, from epic_cycle/markdown/the-seven-plays-of-sophocles.md
     // (trans. Lewis Campbell, lines 5871–7927).
+    // P13 (Pass 13): Euripides's Electra, from epic_cycle/markdown/the-electra-of-euripides.md
+    // (trans. Gilbert Murray, lines 72–3003).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -136,6 +138,24 @@ digraph StoryMap {
     // Sophocles's Electra is staged at mycenae before the palace of the Pelopidae; Phocis,
     // Crisa, and the Pythian shrine are off-map or mentioned only, and no journey between map
     // nodes is staged. The killings occur at mycenae.
+    // P13 rulings/notes: C-038 (Electra's household: Oresteia's palace at mycenae, unmarried,
+    // controls over Euripides's peasant husband and mountain hut in the mountains of argos;
+    // Tier 3 variant only; the later Pylades marriage is retained as Tier 3 expansion).
+    // C-039 (place of the killings: Oresteia's palace at mycenae, both killings, controls over
+    // Euripides's killing of Aegisthus at the Nymphs' sacrifice in the pastures and of
+    // Clytemnestra in Electra's hut; Tier 3 variant only). C-040 (Orestes after the trial:
+    // Oresteia's return to his father's house controls over Euripides's Arcadian "Orestes Town";
+    // Tier 3 variant only). C-041 (Helen: Tier 1 Cypria and Iliad's real Helen at Troy control
+    // over Euripides's Helen in Egypt and wraith at Troy; Tier 3 variant only).
+    // C-035, C-036 (order corroborated), and C-037 (hut-and-scar recognition is another Tier 3
+    // variant) receive P13 evidence. Q-006, Q-020, and Q-021 receive P13 evidence; Q-006 and
+    // Q-021 remain Deferred to P15.
+    // Place set after P13: still 49 nodes and 85 edges. P13 adds no node and no edge:
+    // Euripides's Electra is staged in the mountains of argos at Electra's hut (active node
+    // argos), with Aegisthus killed at his Nymphs' sacrifice in the pastures. mycenae is named
+    // only in royal titles; athens only in Castor's forecast; sparta only as the Tanaos
+    // direction; egypt only in the non-canon Helen-wraith claim. No argos -> athens shortcut
+    // is added, because Tier 2 routes Orestes via delphi and no travel is staged here.
     //
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
