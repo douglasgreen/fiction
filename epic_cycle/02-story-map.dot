@@ -14,6 +14,8 @@ digraph StoryMap {
     // (trans. Lewis Campbell, lines 1916–3728).
     // P07 (Pass 7): Philoctetes only, from epic_cycle/markdown/the-seven-plays-of-sophocles.md
     // (trans. Lewis Campbell, lines 9605–11621).
+    // P08 (Pass 8): Euripides's Trojan Women only, from epic_cycle/markdown/the-trojan-women.md
+    // (trans. Gilbert Murray, lines 92–2531).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -26,6 +28,10 @@ digraph StoryMap {
     // P07 (Sophocles's Philoctetes) stages no travel between map nodes; its only stated voyage is
     // Neoptolemus's Tier 3 report "One day had I sailed, and on the second came / To sad Sigeum"
     // (lines 10092–10093). The canonical scyros -> troy edge remains time="unstated".
+    // P08 (Euripides's Trojan Women) stages no travel between map nodes; the stage direction sets
+    // the action "a few days after the battle" (line 124), and the play runs from dawn to darkness
+    // (lines 320–2531). Poseidon and Athena's prologue forecasts the storm at Caphereus already
+    // recorded on the troy -> capherides edge.
     // Rulings propagated: C-001 (Astyanax: Odysseus, hurled from city wall; confirmed P05),
     // C-002 (Priam killed at altar of Zeus Herceius by Neoptolemus; confirmed P05),
     // C-003 (Telegonus is son of Circe), C-004 (storm/Sidon, not 3-day direct voyage),
@@ -61,15 +67,27 @@ digraph StoryMap {
     // C-027 (Thersites already slain by Achilles per Aethiopis). Q-013 (the "uninhabited" line
     // describes the desert shore, not all Lemnos); Q-014 (Heracles's epiphany accepted as Tier 3
     // expansion); Q-015 (Odysseus and Diomedes fetched Neoptolemus per Fall of Troy, not Phoenix).
+    // P08 rulings: C-028 (Polyxena is sacrificed at Achilles's tomb after the burning of Troy per
+    // Sack of Ilium Fr. 1; her pre-play death in Trojan Women is a Tier 3 variant). C-029 (Tier 1
+    // Sack of Ilium order: burning -> Polyxena -> Astyanax -> Andromache -> spoils; Trojan Women
+    // is a competing Tier 3 version and Fall of Troy's order is a Tier 2 variant where it
+    // conflicts). C-001 and C-002 receive P08 evidence (Odysseus's counsel prevails and Astyanax
+    // is hurled from the wall; Priam lies unburied on the altar-stair). Q-016 (Menelaus's threat
+    // against Helen is not carried out; FT14-04 reconciliation and RET-10 return remain canon);
+    // Q-017 (Trojan Women is not sequential to Fall of Troy; Hecuba deferred to P09); Q-018
+    // (Cassandra's "I shall kill him" is prophecy and bridal imagery; RET-09 has Aegisthus and
+    // Clytemnestra kill Agamemnon).
     // Sack events occur at the `troy` node (wooden horse, Laocoon, Sinon, Priam, Cassandra,
     // Polyxena, Astyanax, Andromache, Helen, Aethra).
-    // Place set after P07: 37 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
+    // Place set after P08: 37 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis);
-    // P04, P05, P06, and P07 add no new node. P05 adds 4 edges (achaean_camp -> scyros,
+    // P04, P05, P06, P07, and P08 add no new node. P05 adds 4 edges (achaean_camp -> scyros,
     // achaean_camp -> lemnos, troy -> tenedos, tenedos -> troy) and updates
-    // troy -> capherides, scyros -> troy, lemnos -> troy. P06 and P07 add no edge:
+    // troy -> capherides, scyros -> troy, lemnos -> troy. P06, P07, and P08 add no edge:
     // Ajax is staged at achaean_camp and a lonely place beyond Rhoeteum; Philoctetes is
-    // staged on the desert shore of lemnos, and no journey between place nodes is staged.
+    // staged on the desert shore of lemnos; Euripides's Trojan Women is staged before the
+    // walls and huts of troy and by the Greek ships (achaean_camp), and no journey between
+    // place nodes is staged.
     rankdir=LR;
     node [shape=box, style=rounded, fontname="Helvetica"];
     edge [fontname="Helvetica", fontsize=9];
@@ -232,7 +250,7 @@ digraph StoryMap {
         mode="foot", time="unstated"
     ];
     troy -> capherides [
-        label="Greeks sail from Troy; storm at the rocks called Capherides;\nend of Locrian Aias (Returns Fr.1; cf. Sack of Ilium Fr.1).\nP05 (Fall of Troy XIV): Athena, avenging Cassandra, releases the winds\nthrough Aeolus; Poseidon aids; Aias son of Oileus is crushed by the\nGyraean Rock; Nauplius's false beacon lures the fleet (FT14-10–FT14-12)",
+        label="Greeks sail from Troy; storm at the rocks called Capherides;\nend of Locrian Aias (Returns Fr.1; cf. Sack of Ilium Fr.1).\nP05 (Fall of Troy XIV): Athena, avenging Cassandra, releases the winds\nthrough Aeolus; Poseidon aids; Aias son of Oileus is crushed by the\nGyraean Rock; Nauplius's false beacon lures the fleet (FT14-10–FT14-12).\nP08 (Trojan Women prologue): Poseidon and Athena plan the storm;\nPoseidon shall stir the Aegean and storm-driven Caphereus with drowned\nmen's bones (lines 289–310); route and duration still unstated",
         mode="ship", time="unstated"
     ];
 
