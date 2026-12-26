@@ -16,6 +16,8 @@ digraph StoryMap {
     // (trans. Lewis Campbell, lines 9605–11621).
     // P08 (Pass 8): Euripides's Trojan Women only, from epic_cycle/markdown/the-trojan-women.md
     // (trans. Gilbert Murray, lines 92–2531).
+    // P09 (Pass 9): Euripides's Hecuba only, from epic_cycle/markdown/hecuba-and-other-plays.md
+    // (trans. Michael Wodhull, lines 143–2058).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -32,6 +34,10 @@ digraph StoryMap {
     // the action "a few days after the battle" (line 124), and the play runs from dawn to darkness
     // (lines 320–2531). Poseidon and Athena's prologue forecasts the storm at Caphereus already
     // recorded on the troy -> capherides edge.
+    // P09 (Euripides's Hecuba) supplies no travel duration. Its stated span is "The morning dawn,
+    // to Chersonesus land, / Since my unhappy mother came from Troy" three times (lines 199–201),
+    // elapsed mornings since arrival, not a voyage duration; the fleet is held by wind
+    // (lines 1423–1427, 2048–2054).
     // Rulings propagated: C-001 (Astyanax: Odysseus, hurled from city wall; confirmed P05),
     // C-002 (Priam killed at altar of Zeus Herceius by Neoptolemus; confirmed P05),
     // C-003 (Telegonus is son of Circe), C-004 (storm/Sidon, not 3-day direct voyage),
@@ -77,17 +83,30 @@ digraph StoryMap {
     // Q-017 (Trojan Women is not sequential to Fall of Troy; Hecuba deferred to P09); Q-018
     // (Cassandra's "I shall kill him" is prophecy and bridal imagery; RET-09 has Aegisthus and
     // Clytemnestra kill Agamemnon).
+    // P09 rulings: C-030 (Fall of Troy FT14-08's hound-then-stone and stone carried across the
+    // Hellespont controls over Hecuba's prophecy of climbing the mast, becoming a dog, drowning,
+    // and a tomb); C-031 (Fall of Troy FT14-07's burial by Antenor at Troy controls over
+    // Hecuba's request/Agamemnon's order for joint burial with Polydore in the Thracian
+    // Chersonesus); C-032 (Hecuba is dragged away by Odysseus and allotted to him per FT14-01
+    // and Trojan Women, not held under Agamemnon's authority as in Hecuba). C-002, C-013, C-028, and C-029
+    // receive P09 evidence; Q-017 is completed for Hecuba (competing dramatic version); P09
+    // evidence is added to Q-018; Q-019 resolves that Hecuba's Polydore (son of Hecuba) is
+    // distinct from Homer's Polydorus (son of Laothoe, killed by Achilles in IL20-06).
     // Sack events occur at the `troy` node (wooden horse, Laocoon, Sinon, Priam, Cassandra,
-    // Polyxena, Astyanax, Andromache, Helen, Aethra).
-    // Place set after P08: 37 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
+    // Polyxena, Astyanax, Andromache, Helen, Aethra). In Hecuba, the post-sack Greek camp,
+    // Polyxena's sacrifice report, Polydore's murder, and Hecuba's revenge occur at the Thracian
+    // Chersonesus (`thrace`), reached from `troy`.
+    // Place set after P09: 37 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis);
-    // P04, P05, P06, P07, and P08 add no new node. P05 adds 4 edges (achaean_camp -> scyros,
+    // P04, P05, P06, P07, P08, and P09 add no new node. P05 adds 4 edges (achaean_camp -> scyros,
     // achaean_camp -> lemnos, troy -> tenedos, tenedos -> troy) and updates
     // troy -> capherides, scyros -> troy, lemnos -> troy. P06, P07, and P08 add no edge:
     // Ajax is staged at achaean_camp and a lonely place beyond Rhoeteum; Philoctetes is
     // staged on the desert shore of lemnos; Euripides's Trojan Women is staged before the
     // walls and huts of troy and by the Greek ships (achaean_camp), and no journey between
-    // place nodes is staged.
+    // place nodes is staged. P09 adds 1 edge: troy -> thrace, for the stated post-sack move
+    // of the fleet and Hecuba to the Greek anchorage in the Thracian Chersonesus (Hecuba
+    // lines 199–206); it stages no further journey between map nodes.
     rankdir=LR;
     node [shape=box, style=rounded, fontname="Helvetica"];
     edge [fontname="Helvetica", fontsize=9];
@@ -137,7 +156,7 @@ digraph StoryMap {
     pylos [label="Pylos"];
     thebe_placia [label="Thebe under Mt. Placus (Hypoplacian Thebes)"];
     salamis [label="Salamis"];
-    thrace [label="Thrace"];
+    thrace [label="Thrace / Thracian Chersonesus"];
 
     // ---------- EDGES: pre-war and Cypria ----------
     aphidna -> athens [
@@ -399,5 +418,11 @@ digraph StoryMap {
     tenedos -> troy [
         label="After Sinon's torch signal, the Greek fleet sails from Tenedos and storms\nTroy (Fall of Troy XIII, lines 9220–9279; Sack of Ilium Fr.1);\nroute and duration not stated",
         mode="ship", time="unstated"
+    ];
+    // ---------- EDGES: The Hecuba (P09) ----------
+    troy -> thrace [
+        label="Fleet and captives leave Troy for the Thracian Chersonesus;\nHecuba has been there three dawns when the play opens\n(Hecuba lines 199–206); Greeks anchored off Thrace await wind",
+        mode="ship", time="unstated",
+        note="No travel duration stated; 'thrice' is elapsed mornings since Hecuba came from Troy. Hecuba's placement under Agamemnon is a Tier 3 variant under C-032."
     ];
 }
