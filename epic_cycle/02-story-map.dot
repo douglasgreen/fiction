@@ -28,6 +28,8 @@ digraph StoryMap {
     // (trans. Gilbert Murray, lines 72–3003).
     // P14 (Pass 14): Euripides's Orestes only, from epic_cycle/markdown/the-tragedies-of-euripides-volume-i.md
     // (trans. Theodore Alois Buckley, lines 793–1913).
+    // P15 (Pass 15): Euripides's Iphigenia in Tauris, from epic_cycle/markdown/the-iphigenia-in-tauris.md
+    // (trans. Gilbert Murray, lines 56–2673).
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
@@ -175,6 +177,21 @@ digraph StoryMap {
     // named in speeches. Nauplia, Phocis, and the Parrhasian plain are off-map. No
     // argos -> athens or argos -> parrhasia shortcut is added; the canonical route remains
     // the Oresteia's mycenae -> delphi -> athens.
+    // P15 rulings/notes: C-045 (Iphigenia's immortality: Tier 1 Cypria Fr. 1 CYP-28 controls over
+    // Iphigenia in Tauris's statement that Athena makes her Key-bearer at Brauron "There shalt thou
+    // live and die, And there have burial" lines 2615–2620; Tier 3 variant only). Q-006 resolved:
+    // Iphigenia survives Aulis and is distinct from Iphianassa (CYP-28, CYP-29). Q-021 resolved:
+    // Oresteia's Delphi purification and Athens trial remain canonical; Iphigenia in Tauris follows
+    // as Tier 3 expansion: Orestes, still pursued by Furies who did not accept the verdict, goes
+    // from Athens to Phoebus's house at Delphi, receives the oracle to take Artemis's heaven-fallen
+    // image from Tauris to Attic soil, is recognized by Iphigenia, and escapes with her and the
+    // image; Athena stops Thoas and commands the image set at Halae (Attica), assigning Iphigenia
+    // to Brauron. Q-024 resolved: Tier 1 Cypria's boast over the stag (CYP-26) controls over IT's
+    // prior vow (lines 81–89). The "cleansing" Iphigenia tells Thoas she will perform is a stratagem.
+    // Place set after P15: 50 nodes and 88 edges. P15 adds 1 node (tauris) and 3 edges:
+    // athens -> delphi, delphi -> tauris, tauris -> athens. Halae and Brauron are Attic sites
+    // recorded under the athens gazetteer entry, not separate route nodes. No argos -> tauris
+    // shortcut is added; "sailed from Argolis" (line 154) is recorded in labels/gazetteer only.
     //
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
@@ -230,6 +247,7 @@ digraph StoryMap {
     egypt [label="Egypt"];
     mycenae [label="Mycenae"];
     delphi [label="Delphi / Pytho (sanctuary of Apollo)"];
+    tauris [label="Tauris (land of the Tauri, beyond the Symplegades)"];
 
     // ---------- PLACES: Telegony ----------
     ithaca [label="Ithaca"];
@@ -403,7 +421,7 @@ digraph StoryMap {
         note="Oresteia stages the palace at Mycenae; speeches call the realm Argos. Odyssey reports Aegisthus's banquet/ambush; C-035 reconciles them as joint agency."
     ];
 
-    // ---------- EDGES: The Oresteia (P11) ----------
+    // ---------- EDGES: The Oresteia (P11) and Iphigenia in Tauris (P15) ----------
     mycenae -> delphi [
         label="After killing Aegisthus and Clytemnestra, Orestes sees the Furies and flees to Apollo's shrine at Delphi as a suppliant (Libation-Bearers lines 4142–4230; Furies lines 4298–4383)",
         mode="foot", time="unstated"
@@ -416,6 +434,21 @@ digraph StoryMap {
         label="Odyssey III line 305: Orestes comes from Athens in the eighth year, kills Aegisthus, and buries Clytemnestra and Aegisthus (OD03-07). Oresteia: after Athena's court acquits him, Orestes returns to his father's house in Argos/Mycenae, vowing that no Argive chieftain will attack Athens (Furies lines 5400–5433)",
         mode="foot", time="unstated",
         note="Two source-stated movements over the same route: the Odyssey's pre-vengeance return from Athens and the Oresteia's post-trial return. Exact itineraries and durations are unstated; the stage setting is Mycenae, though the speeches call the realm Argos."
+    ];
+    athens -> delphi [
+        label="P15 (Tier 3 expansion, Q-021): after the Areopagus trial and acquittal, some Furies\ndo not accept the verdict and still pursue Orestes; he creeps to Phoebus's house\nat Delphi for an oracle (Iphigenia in Tauris lines 1628–1673);\nroute and duration not stated",
+        mode="foot", time="unstated",
+        note="The Oresteia's Delphi purification and Athens trial remain canonical (C-042/Q-021); this is a later visit after the trial, not a replacement."
+    ];
+    delphi -> tauris [
+        label="P15 (Tier 3 expansion, Q-021): Apollo's oracle at Delphi commands Orestes to seize\nthe heaven-fallen image of Artemis at the Taurian citadel and establish it on\nAttic soil; with Pylades he sails from Argolis and reaches Tauris\n(Iphigenia in Tauris lines 150–191, 1669–1679); route and duration not stated",
+        mode="ship", time="unstated",
+        note="Orestes says they sailed from Argolis (line 154); the oracle that sends them is at Phoebus's house/Delphi (lines 1669–1673)."
+    ];
+    tauris -> athens [
+        label="P15 (Tier 3 expansion, Q-021): Iphigenia pretends Orestes and the image need sea-purification,\ncarries out the image, and escapes with Orestes and Pylades in a fifty-oared Argive ship;\nAthena stops Thoas, commands the image be established at Halae in Attica,\nand sends north winds to bear them to Athens\n(Iphigenia in Tauris lines 2262–2657); route and duration not stated",
+        mode="ship", time="unstated",
+        note="Q-021 resolved; C-045 keeps CYP-28 immortality over IT's statement that Iphigenia will die and be buried at Brauron."
     ];
 
     // ---------- EDGES: Telegony ----------
