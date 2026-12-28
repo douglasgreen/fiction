@@ -211,6 +211,10 @@ digraph StoryMap {
     // says Hellespont where Murray's base text (lines 925–927) has the Pontus mouth and
     // Bithynia; base text controls, so the thrace -> troy label is unchanged.
     //
+    // R3 (2026-12-28): 50 nodes and 89 edges. Adds the missing pre-war divine-transport edge
+    // aulis -> tauris for Artemis's rescue of Iphigeneia (CYP-28; IT01-01–IT01-04; T15.14),
+    // and records the R3 entity/timeline/map audit. The 88-edge count in earlier pass comments
+    // is the historical count at those passes.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -354,8 +358,13 @@ digraph StoryMap {
         mode="ship", time="unstated"
     ];
     scyros -> aulis [
-        label="Second muster at Aulis; Iphigeneia fetched and taken by Artemis\nto the Tauri (Cypria Fr.1)",
+        label="Second muster at Aulis after the storm from Mysia\n(Cypria Fr.1)",
         mode="ship", time="unstated"
+    ];
+    aulis -> tauris [
+        label="Artemis snatches Iphigeneia from the altar at Aulis, makes her immortal,\nand sets her among the Tauri as her priestess; a stag is left in her place\n(Cypria Fr.1; Iphigenia in Tauris lines 96–103); route and duration not stated",
+        mode="divine", time="unstated",
+        note="CYP-28; C-045 keeps CYP-28's immortality; Q-006 resolves Iphigeneia distinct from Iphianassa"
     ];
     aulis -> tenedos [
         label="Achaeans sail to Tenedos; Philoctetes bitten by a snake\n(Cypria Fr.1)",
