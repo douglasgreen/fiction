@@ -215,6 +215,9 @@ digraph StoryMap {
     // aulis -> tauris for Artemis's rescue of Iphigeneia (CYP-28; IT01-01–IT01-04; T15.14),
     // and records the R3 entity/timeline/map audit. The 88-edge count in earlier pass comments
     // is the historical count at those passes.
+    // R4 (2026-12-28): final charter/watchlist and story-order read-through. No node or edge
+    // changed; 50 nodes / 89 directed edges, one connected component, no isolated nodes.
+    // Frozen with Story Bible v1.0. Validate with: dot -Tsvg 02-story-map.dot -o /tmp/epic_cycle-map.svg
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
