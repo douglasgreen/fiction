@@ -77,7 +77,7 @@ Result: exit 0; 50 DOT nodes match the 50 Node Gazetteer entries; 88 directed ed
 
 ## Step 7 — Propagation
 
-- Source Ledger intro and Tier 5 Reference-Only Quarantine register `S17-01`–`S17-11`; Style Sheet alias/duration notes; Contradiction Watchpoints P17 note; Story Map current state and `02-story-map.dot` header comment; Drift Log; Pass Log; working version `v0.17`.
+- Source Ledger intro and Tier 5 Reference-Only Quarantine register `S17-01`–`S17-11`; Style Sheet alias/duration notes (R1 relocated the reference-only aliases into this quarantine register; durations are recorded in S17-11); Contradiction Watchpoints P17 note; Story Map current state and `02-story-map.dot` header comment; Drift Log; Pass Log; working version `v0.17`.
 - No change to any canonical Source Ledger row, `C`/`Q`/`G` register entry, Characters, Divine actors, Node Gazetteer, Objects and Custody, Factions and Institutions, Material Culture and Communication, World Rules, Master Timeline, or `02-story-map.dot` nodes/edges.
 
 ## Step 8 — Closeout
