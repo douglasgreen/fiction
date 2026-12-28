@@ -35,6 +35,10 @@ digraph StoryMap {
     // Iphigenia in Tauris (the-tragedies-of-euripides-volume-i.md). No new node, edge,
     // route, or duration: the designated base texts control and every witness agrees with
     // its base text on places and movement. See notes/source-passes/P16*.md.
+    // P17 (Pass 17): Tier 5 reference-only inspection of Seneca's The Daughters of Troy
+    // (two-tragedies-of-seneca.md, lines 1458–2952). No new node, edge, route, or duration:
+    // the play is set at troy, with the Greek ships and camp offstage. Reference-only matter
+    // is quarantined in notes/source-passes/P17-daughters-of-troy.md and never supplies plot canon.
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
