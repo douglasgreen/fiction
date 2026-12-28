@@ -39,6 +39,11 @@ digraph StoryMap {
     // (two-tragedies-of-seneca.md, lines 1458–2952). No new node, edge, route, or duration:
     // the play is set at troy, with the Greek ships and camp offstage. Reference-only matter
     // is quarantined in notes/source-passes/P17-daughters-of-troy.md and never supplies plot canon.
+    // P18 (Pass 18): Tier 5 reference-only inspection of Virgil's Aeneid, Books I–XII
+    // (the-aeneid.md, lines 1–14325, trans. John Dryden). No new node, edge, route, or duration:
+    // its places are either already represented or off-map, and its post-sack continuation is
+    // non-canon. Reference-only matter is quarantined in notes/source-passes/P18-the-aeneid.md
+    // and never supplies plot canon.
     // Every node below has a Node Gazetteer entry in epic_cycle/01-story-bible.md.
     // Nodes = places; edges = routes/movements stated in the source.
     // Durations are "unstated" unless the source supplies one. The supplied durations are:
