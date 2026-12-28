@@ -218,6 +218,10 @@ digraph StoryMap {
     // R4 (2026-12-28): final charter/watchlist and story-order read-through. No node or edge
     // changed; 50 nodes / 89 directed edges, one connected component, no isolated nodes.
     // Frozen with Story Bible v1.0. Validate with: dot -Tsvg 02-story-map.dot -o /tmp/epic_cycle-map.svg
+    // R5 (2026-12-28, Step 3 Book 1 outline): added 2 edges for routes implied by the sources but
+    // missing from the graph: phthia -> aulis (Achilles brings the Myrmidons to Aulis) and
+    // lyrnessus -> achaean_camp (spoils and Briseis brought back to the camp). The pre-outline
+    // count was 50 nodes / 89 edges; the current count is 50 nodes / 91 directed edges.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -340,6 +344,11 @@ digraph StoryMap {
         label="Leaders gathered over Hellas; all meet at Aulis and sacrifice\n(Cypria Fr.1)",
         mode="unspecified", time="unstated"
     ];
+    phthia -> aulis [
+        label="Achilles brings the Myrmidons of Phthia to the muster at Aulis\n(Iliad II, lines 258–278; Iphigenia in Aulis lines 6763, 7117–7119);\nroute and duration not stated",
+        mode="ship", time="unstated",
+        note="R5 (Step 3, Book 1 outline): route implied by Achilles's presence with fifty Myrmidon ships at Aulis; added for graph integrity"
+    ];
     chalkis -> aulis [
         label="Chorus of Chalcian maidens sails through the Euripus from Chalcis to Aulis\nto see the Greek army and ships (Iphigenia in Aulis line 6793);\nroute and duration not stated",
         mode="ship", time="unstated"
@@ -382,8 +391,13 @@ digraph StoryMap {
         mode="ship", time="unstated"
     ];
     troy -> lyrnessus [
-        label="Achilles sacks Lyrnessus (with Pedasus and neighbouring cities);\nspoils taken (Briseis awarded; her city not named) (Cypria Fr.1)",
-        mode="unspecified", time="unstated", note="route not stated"
+        label="Achilles sacks Lyrnessus (with Pedasus and neighbouring cities);\nspoils taken (Briseis awarded) (Cypria Fr.1; Iliad XIX, line 1860)",
+        mode="unspecified", time="unstated", note="route not stated; the Cypria does not name Briseis's city; Iliad XIX names Lyrnessus (IL19-06)"
+    ];
+    lyrnessus -> achaean_camp [
+        label="Achilles returns from the sack of Lyrnessus with the spoils and Briseis\n(Cypria Fr.1: spoils taken, Briseis awarded; Iliad XIX, line 1860);\nroute and duration not stated",
+        mode="unspecified", time="unstated",
+        note="R5 (Step 3, Book 1 outline): return route implied by the division of spoils in the camp; added for graph integrity"
     ];
     troy -> pedasus [
         label="Achilles sacks Pedasus (Cypria Fr.1)",
