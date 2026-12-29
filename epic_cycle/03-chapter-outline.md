@@ -106,7 +106,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | Ch. | POV | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | 1 | Helen | Pre-war Y0, Day 1–3 | `sparta` | 3,000 | Menelaus sails; Helen left as hostess to Alexandrus | Setup: SP-01 |
-| 2 | Helen | Pre-war Y0, night → Troy | `sparta` → `sidon` → `troy` | 3,000 | Storm, Sidon, marriage at Troy; ten pre-war years begin | Setup: SP-01 |
+| 2 | Helen | Pre-war Y0, night → Troy; coda through Y10 | `sparta` → `sidon` → `troy` | 3,000 | Storm, Sidon, marriage at Troy; ten pre-war years begin | Setup: SP-01 |
 | 3 | Achilles | Pre-war Y1–10 | `phthia` → `aulis` → `teuthrania` → `scyros` | 3,100 | Teuthrania mistaken for Ilium; storm; Achilles marries Deidameia | Setup: SP-07 |
 | 4 | Achilles | Pre-war Y10, second Aulis | `scyros` → `aulis` | 3,000 | Achilles learns the "marriage" is a snare for Iphigeneia | Setup: SP-03 |
 | 5 | Achilles | Pre-war Y10, afternoon–evening | `aulis` | 3,000 | Iphigeneia vanishes; a stag lies on the altar; the fleet is released | Payoff: SP-03 |
@@ -162,7 +162,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 #### Chapter 2 — The Storm and the Bride
 
 - **Target words:** 3,000
-- **Timeline stamp:** Pre-war, Year 0 — night of departure → arrival at Troy (days unstated; C-004 supersedes the three-day voyage of CYP-14).
+- **Timeline stamp:** Pre-war, Year 0 — night of departure → arrival at Troy (days unstated; C-004 supersedes the three-day voyage of CYP-14); brief coda through the pre-war decade.
 - **POV character:** Helen
 - **Graph route:** `sparta` → [ship, night, Hera's storm, time unstated] → `sidon` → [ship, time unstated] → `troy` *(total: unstated)*
 - **Chapter objective:** Helen wants to go with Alexandrus and to believe it is a goddess's will rather than her own; after the storm she wants to reach Troy alive.
@@ -171,11 +171,12 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   2. Hera stirs a storm; the ship is driven to Sidon (CYP-13; C-004). Alexandrus takes Sidon. Sidonian robes and women come aboard (IL06-05). Helen sees the city taken.
   3. From Sidon they sail to Troy; Alexandrus celebrates his marriage with Helen (CYP-13). Priam and Hecuba receive her; Cassandra prophesies what will happen afterwards and is not believed (CYP-09; kept brief).
   4. Helen's first nights in Troy: the walls Poseidon built for Laomedon while Apollo herded his cattle (IL21-06), the palace of Priam, the household, and the years before the Greeks come.
-  5. Brief transition: ten years pass between her leaving Sparta and the Greek arrival (Q-009); news of the Dioscuri (T09; CYP-15–CYP-17) and of the Greek muster reaches Troy only as report.
+  5. Brief transition: ten years pass between her leaving Sparta and the Greek arrival (Q-009); news of the cattle quarrel involving the Dioscuri (T09; CYP-15–CYP-17) and of the Greek muster reaches Helen only as report. She does not learn either brother's fate (IL03-05; Q-010).
 - **Chapter turn / outcome:** Helen is married at Troy; the war is still only prophecy; she becomes a Trojan for ten years before the Greeks arrive.
-- **Continuity & rule links:** C-004, C-005, C-034, C-041, C-043; W-001, W-002; CYP-12–CYP-17, IL06-05, IL21-06; `sparta`, `sidon`, `troy`, `crete`.
+- **Continuity & rule links:** C-004, C-005, C-034, C-041, C-043; Q-009, Q-010; W-001, W-002, W-010; CYP-12–CYP-17, IL06-05, IL21-06; `sparta`, `sidon`, `troy`, `crete`. Hermione stays in Sparta; Helen takes the blue wool and gold pin from Ch. 1 to Troy.
 - **Setups / payoffs:** SP-01.
-- **Canon basis / invented:** T08–T09; CYP-09, CYP-12–CYP-17; IL06-05. `Invented (Gap)`: the sensory form of Aphrodite's compulsion, the taking of Sidon on stage, dialogue, and the ten-year transition.
+- **Canon basis / invented:** T08–T09; CYP-09, CYP-12–CYP-17; IL06-05, IL21-06. `Invented (Gap)`: the sensory form of Aphrodite's compulsion, the gifts' custody, the taking of Sidon on stage, Cassandra repeating her warning at the wedding, dialogue, and the ten-year transition.
+- **Draft:** [Chapter 2 — The Storm and the Bride](chapters/book-1/chapter-02.md), 3,054 words. Chapter 3 opens in Phthia with Achilles answering the call to muster during the decade covered by the coda.
 
 #### Chapter 3 — The Mistaken City
 
@@ -351,7 +352,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   3. Priam and the elders sit by the Scaean gates; Priam tells Helen that the gods, not she, are to blame; Helen names Agamemnon, Odysseus, Aias, and Idomeneus; she looks for Castor and Polydeuces and cannot see them (IL03-05; Q-010). Antenor recalls hosting Menelaus and Odysseus on their embassy for Helen (IL03-06).
   4. Duel: Menelaus's spear pierces Paris's shield and cuirass; his sword shatters; he drags Paris by the helmet strap; Aphrodite breaks the strap and carries Paris to his bedchamber (IL03-08).
   5. Agamemnon demands Helen and the fine before the armies; the Achaeans applaud (IL03-10).
-  6. Aphrodite, disguised as an old wool-worker, summons Helen; Helen rebukes the goddess; Aphrodite threatens; Helen goes to Paris; Paris recalls their first union on the island of Cranae; Helen despises him (IL03-09).
+  6. Aphrodite, disguised as an old wool-worker, summons Helen; Helen rebukes the goddess; Aphrodite threatens; Helen goes to Paris; Paris recalls sailing away with her and lying with her on the island of Cranae; Helen despises him (IL03-09).
 - **Chapter turn / outcome:** The duel that might have ended the war is broken by a goddess; Helen is set beside the man who brought her to Troy while both armies remain on the field.
 - **Continuity & rule links:** IL03-01–IL03-10; T23.07; C-005; Q-010; W-001; W-010.
 - **Divine mediation:** Aphrodite appears directly to Helen (IL03-09); the gods' council is not staged.
