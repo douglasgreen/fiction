@@ -149,14 +149,15 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Chapter objective:** Helen wants to understand why a Trojan prince has come to Menelaus's house and to keep her household steady while her husband is away.
 - **Core beats:**
   1. Helen in Sparta: wife of Menelaus, mother of Hermione; a brief memory of Theseus carrying her off and of Aphidna and Athens sacked by her brothers (T01; CYP-18); Castor and Polydeuces alive and famous; the stories people tell about her face.
-  2. Alexandrus lands in Lacedaemon with Aeneas and his ships; he is entertained first by the sons of Tyndareus and then by Menelaus (T06; CYP-10). At the feast he gives Helen gifts (CYP-10).
-  3. Alexandrus tells of the Judgment on Mount Ida: the three goddesses and Aphrodite's promise to give him the most beautiful woman (T04; CYP-08). This is reported speech, not a staged scene on Olympus or Ida.
+  2. Alexandrus lands in Lacedaemon with Aeneas and his ships; he is entertained first by the sons of Tyndareus and then by Menelaus (T06; CYP-10). At the feast he gives Helen gifts (CYP-10): blue wool cloth and a gold pin, which she puts away in her chamber.
+  3. Alexandrus tells of the Judgment on Mount Ida at the feast: the three goddesses and Aphrodite's promise to give him the most beautiful woman (T04; CYP-08). This is reported speech, not a staged scene on Olympus or Ida. Afterward he tells Helen alone that the goddess named her. Helen keeps that part of his account from Menelaus.
   4. Menelaus takes his guest's part; then he sails for Crete, ordering Helen to furnish the guests with all they need until they depart (T07; CYP-11).
   5. Helen is left as hostess. She has been carried off once before (T01); she does not yet fear Alexandrus, but she understands that a guest can become something else.
-- **Chapter turn / outcome:** Menelaus's ship leaves the harbour; Helen is alone in her own house with the guest whom the goddess promised him.
+- **Chapter turn / outcome:** Helen receives word at the house that Menelaus's ship has left the harbour. She takes his place as host to the guest to whom the goddess promised her.
 - **Continuity & rule links:** W-010 (guest-friendship); C-005 (Helen's mother is Nemesis, her father Zeus — do not name Leda as her mother); C-034 (Hermione is her only child in the Odyssean household); Q-009 (twenty years: ten pre-war + ten at Troy); `sparta` gazetteer; CYP-10–CYP-11, CYP-18, CYP-43.
 - **Setups / payoffs:** Seeds SP-01 (the Judgment and Aphrodite's promise).
-- **Canon basis / invented:** T01, T04, T06–T07; CYP-08, CYP-10, CYP-11, CYP-18, CYP-43. `Invented (Gap)`: the three-day staging, weather, servants, dialogue, and Helen's interior responses.
+- **Canon basis / invented:** T01, T04, T06–T07; CYP-08, CYP-10, CYP-11, CYP-18, CYP-43. `Invented (Gap)`: the three-day staging, the gifts' forms, who hears each part of Alexandrus's account, weather, servants, dialogue, and Helen's interior responses.
+- **Draft:** [Chapter 1 — The Guest at Sparta](chapters/book-1/chapter-01.md), 2,979 words.
 
 #### Chapter 2 — The Storm and the Bride
 
