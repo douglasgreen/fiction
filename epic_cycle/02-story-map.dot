@@ -221,7 +221,11 @@ digraph StoryMap {
     // R5 (2026-12-28, Step 3 Book 1 outline): added 2 edges for routes implied by the sources but
     // missing from the graph: phthia -> aulis (Achilles brings the Myrmidons to Aulis) and
     // lyrnessus -> achaean_camp (spoils and Briseis brought back to the camp). The pre-outline
-    // count was 50 nodes / 89 edges; the current count is 50 nodes / 91 directed edges.
+    // count was 50 nodes / 89 edges; Book 1 raised it to 50 nodes / 91 directed edges.
+    // The Book 2 outline added no node or edge.
+    // R5 (2026-12-29, Step 3 Book 3 outline): added 4 edges to connect the Book 2 Thracian
+    // anchorage to the Returns and the Telegony: thrace -> capherides, capherides -> maronea,
+    // maronea -> ismarus, and circe_island -> ithaca. Current count: 50 nodes / 95 directed edges.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -516,6 +520,11 @@ digraph StoryMap {
         label="Telegonus transports Odysseus's body with Penelope and Telemachus\nto his mother's island (Circe's); Circe makes them immortal;\nTelegonus marries Penelope, Telemachus Circe (Telegony Fr.1; C-003)",
         mode="ship", time="unstated"
     ];
+    circe_island -> ithaca [
+        label="Telegonus, son of Circe, sails in search of his father and lands\non Ithaca, where he kills Odysseus unwittingly\n(Telegony Fr.1; T66); route and duration not stated",
+        mode="ship", time="unstated",
+        note="R5 (Step 3, Book 3 outline): added for graph integrity (TEL-07; C-003)"
+    ];
 
     // ---------- EDGES: The Iliad (P02) ----------
     achaean_camp -> chryse [
@@ -620,6 +629,23 @@ digraph StoryMap {
         label="Fleet and captives leave Troy for the Thracian Chersonesus;\nHecuba has been there three dawns when the play opens\n(Hecuba lines 199–206); Greeks anchored off Thrace await wind",
         mode="ship", time="unstated",
         note="No travel duration stated; 'thrice' is elapsed mornings since Hecuba came from Troy. Hecuba's placement under Agamemnon is a Tier 3 variant under C-032."
+    ];
+
+    // ---------- EDGES: Book 3 Returns repairs (R5) ----------
+    thrace -> capherides [
+        label="The Achaean fleet sails from the Thracian anchorage where Book 2\nleaves it and is wrecked near Euboea/Caphereus (Hecuba line 2058;\nFall of Troy XIV; Returns Fr.1); route and duration not stated",
+        mode="ship", time="unstated",
+        note="R5 (Step 3, Book 3 outline): connects the Book 2 anchorage to T50.01–T50.02; added for graph integrity (HE-45; T51; T50.01–T50.02)"
+    ];
+    capherides -> maronea [
+        label="Storm-scattered Odysseus meets Neoptolemus at Maronea in Thrace\n(Returns Fr.1; T57); route and duration not stated",
+        mode="ship", time="unstated",
+        note="R5 (Step 3, Book 3 outline): after the storm; added for graph integrity (RET-08)"
+    ];
+    maronea -> ismarus [
+        label="After meeting Neoptolemus at Maronea, Odysseus sails to Ismarus,\ncity of the Cicones, and sacks it (Odyssey IX; T60.01);\nroute and duration not stated",
+        mode="ship", time="unstated",
+        note="R5 (Step 3, Book 3 outline): added for graph integrity (RET-08; T60.01; OD09-02)"
     ];
 
     // ---------- EDGES: The Odyssey (P10) ----------

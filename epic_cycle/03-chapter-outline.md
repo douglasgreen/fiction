@@ -1,10 +1,10 @@
 # Chapter Outline: The Epic Cycle Trilogy
 
-- **Status:** Step 3 outline. **Book 1 — *The War for Troy*** and **Book 2 — *The Burning of Ilium*** are complete below; **Book 3 — *The Returns*** follows under its own heading.
-- **Canon source:** `epic_cycle/01-story-bible.md` **v1.0** (frozen 2026-12-28) and `epic_cycle/02-story-map.dot` (50 nodes; 91 directed edges after the two Book 1 route repairs recorded in the audit at the end of the Book 1 section; the Book 2 outline adds no node or edge).
+- **Status:** Step 3 outline complete for all three books: **Book 1 — *The War for Troy***, **Book 2 — *The Burning of Ilium***, and **Book 3 — *The Returns*** below.
+- **Canon source:** `epic_cycle/01-story-bible.md` **v1.0** (frozen 2026-12-28) and `epic_cycle/02-story-map.dot` (50 nodes; 95 directed edges after the two Book 1 and four Book 3 route repairs recorded in the book audits; the Book 2 outline adds no node or edge).
 - **Charter:** `epic_cycle/00-project-charter.md` (locked 2026-12-19).
 - **Method:** `docs/plot-and-outline.md` (Step 3), with `docs/story-map.md` for route tagging.
-- **Citation convention:** `CYP-`, `IL-`, `IA-`, `RH-`, `AET-`, `LIL-`, `SAC-`, `FT`, `AJ-`, `PH-`, `TW-`, and `HE-` IDs and `Tn` rows refer to `01-story-bible.md` v1.0; `C-###`, `Q-###`, and `G-###` are its registers; `W-###` are its World Rules. `Invented (Gap)` marks deliberate invention in a source-silent space, per the charter's Fixed vs. Invented rule and the Story Bible's source-basis labels. Every `Invented (Gap)` element named in a chapter card is recorded in the story bible through plan §6 R5.
+- **Citation convention:** `CYP-`, `IL-`, `IA-`, `RH-`, `AET-`, `LIL-`, `SAC-`, `FT`, `AJ-`, `PH-`, `TW-`, `HE-`, `OD-`, `AG01-`, `LB01-`, `FU01-`, `EL01-`, `IT01-`, `RET-`, and `TEL-` IDs and `Tn` rows refer to `01-story-bible.md` v1.0; `C-###`, `Q-###`, and `G-###` are its registers; `W-###` are its World Rules. `Invented (Gap)` marks deliberate invention in a source-silent space, per the charter's Fixed vs. Invented rule and the Story Bible's source-basis labels. Every `Invented (Gap)` element named in a chapter card is recorded in the story bible through plan §6 R5.
 
 ---
 
@@ -1482,7 +1482,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 #### 1. Route audit against `02-story-map.dot`
 
-- **Graph state:** 50 place nodes, **91 directed edges** (the same state as after the Book 1 outline; the Book 2 outline adds no node and no edge).
+- **Graph state:** 50 place nodes, **91 directed edges** at the end of Book 2 (the same state as after the Book 1 outline; the Book 2 outline adds no node and no edge; the Book 3 outline later adds four edges, giving 95).
 - **Validation:** `cd epic_cycle && dot -Tsvg 02-story-map.dot -o /tmp/epic_cycle-map.svg` exited 0. The graph has one connected component of 50 nodes, no isolated nodes, and the 50 Node Gazetteer headings equal the 50 DOT node IDs.
 - **Multi-node routes used in Book 2:**
 
@@ -1570,4 +1570,838 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 #### 6. Follow-on
 
-Book 3 — *The Returns* — follows under its own heading, using this template and audit. It opens at the Thracian anchorage with the quarrel of Agamemnon and Menelaus, the sailing, and the storm at Caphereus (T51, T50.01–T50.05), then follows the Returns, the *Odyssey*, and the *Telegony*.
+Book 3 — *The Returns* — follows below under its own heading, using this template and audit. It opens at the Thracian anchorage with the quarrel of Agamemnon and Menelaus, the sailing, and the storm at Caphereus (T51, T50.01–T50.05), then follows the Returns, the *Odyssey*, and the *Telegony*.
+
+---
+
+## Book 3 — The Returns
+
+### Targets
+
+- **Total word goal:** 90,000
+- **Chapter count:** 30 (chapters 1–30)
+- **Word targets:** average 3,000; range 2,900–3,100 (charter range 2,700–3,300)
+- **Act budgets:** Act I (ch. 1–9) 27,000 / Act II (ch. 10–21) 36,000 / Act III (ch. 22–30) 27,000
+- **POV plan:** rotating third-person limited, past tense, one POV per chapter, anchor POVs only (charter):
+  - **Odysseus** (15 chapters): 1, 2, 4, 5, 6, 7, 8, 9, 19, 21, 22, 24, 25, 27, 28
+  - **Penelope** (8 chapters): 3, 10, 18, 20, 23, 26, 29, 30
+  - **Orestes** (7 chapters): 11, 12, 13, 14, 15, 16, 17
+- **Thematic question (trilogy):** Can a person break the cycle of vengeance and war without betraying the dead—or does justice always demand another blood price?
+- **Book 3 dramatic question:** After ten years of war, can the survivors come home without bringing the war with them—and can a house be restored without another death?
+- **Ending contract:** Orestes is judged; Odysseus restores his house; Telegonus's arrival closes the cycle with a hard-won, costly peace for the next generation. (Charter, Book 3 ending turn.)
+- **Chronology rule:** strict in-world chronological order. The Mycenae/Argos strand (Agamemnon's return and murder; Orestes's eighth-year vengeance, trial, and Taurian voyage) is interleaved with the Ithaca/Phaeacia strand (Odysseus's ten-year return) by the synchronisms stated in the Story Bible: Agamemnon's murder in year 10 after departure; Orestes's vengeance in year 18 (the eighth year after the murder) while Odysseus is on Ogygia; Menelaus's return on the same day as the killings; the *Odyssey* frame in year 20; and the *Telegony* after. No whole-play block is presented out of order, and no flashback chapter is used; earlier events enter only as brief POV memory or report.
+
+### Chronology model (relative time)
+
+The sources give no absolute dates. The *Odyssey* places its action in the twentieth year after Odysseus left Ithaca with the Achaeans, ten years after the sack of Troy (OD24-13). The Returns has Agamemnon's return and murder immediately after Troy's fall (year 10 after departure), and Nestor says Orestes returned from Athens in the eighth year after the murder (year 18) and that Menelaus returned the same day (OD03-07). The *Telegony* follows the *Odyssey* with no stated durations.
+
+| Phase | Relative time | Canon events | Chapters |
+| :--- | :--- | :--- | :---: |
+| The Returns and the storm | Year 10 after departure (immediately after Troy's fall; Book 2 ends at the Thracian anchorage) | T51, T50.01, T55, T50.02–T50.05; T52–T54; T57; T58.01–T58.04 (reported); T60.01–T60.02 | 1–4, 8 |
+| The wanderings | Years 10–20 after departure (stated durations: one month at Aeolus, one year with Circe, one month at Thrinacia, seven years with Calypso) | T60.03–T60.08 | 5–9 |
+| The web and the House of Atreus | Before year 20 (the web: three years and close on four); year 18 after departure (the eighth year after Agamemnon's murder) | T58.05–T58.14; T59 | 10–17 |
+| The twentieth year | Year 20 after departure (Odysseus's release from Ogygia; Telemachus's voyage; Ithaca) | T60.10, T60.09, T60.11–T60.20 | 18–26 |
+| The Telegony | After the twentieth year; durations unstated | T61–T67 | 27–30 |
+
+### Spine
+
+- **Protagonist:** Odysseus, son of Laertes, king of Ithaca; Penelope, daughter of Icarius, his wife; and Orestes, son of Agamemnon and Clytemnestra.
+- **External want:** For Odysseus, to reach Ithaca, reclaim his house, and punish the suitors. For Penelope, to preserve Ithaca and learn whether Odysseus lives. For Orestes, to avenge Agamemnon at Apollo's command and be restored to his father's house.
+- **Internal need:** For Odysseus, to learn that home is not another city to be taken by craft, and that cunning cannot bind what happens after triumph. For Penelope, to risk recognition and name the truth even when the evidence can be denied. For Orestes, to accept a judgment outside blood-vengeance and live with the Furies' divided answer.
+- **Opposition:** Poseidon's anger for the blinding of Polyphemus; Athena's storm for Aias's sacrilege against Cassandra; the suitors and their kinsmen; Clytemnestra, Aegisthus, and the Furies; the years, the sea, and the ignorance that kills Telegonus's father.
+- **Stakes:** The house of Odysseus, the lives of Penelope and Telemachus; Orestes's life and the House of Atreus; the fragile peace of Ithaca and the next generation.
+- **Deadline / clock:** The twentieth year (Teiresias's prophecy, OD11-03; Halitherses's prophecy, OD02-04); Penelope's web (OD02-03); the eighth year after Agamemnon's murder (OD03-07); the bow contest (OD19-08; OD21-01); Telegonus's search for his father (TEL-07).
+- **Dramatic question:** After ten years of war, can the survivors come home without bringing the war with them—and can a house be restored without another death?
+- **Act I turn (Plot Point 1):** Ch. 9. All of Odysseus's companions are lost at Thrinacia after they eat the Sun's cattle; he is cast alone on Ogygia, where seven years will pass. The return is no longer a voyage but an endurance.
+- **Midpoint reversal:** Ch. 15–16. Orestes is acquitted at Athens, yet some Furies refuse the verdict and still pursue him; Apollo sends him back to Delphi and on to Tauris. Judgment has not ended the blood debt.
+- **All Is Lost:** Ch. 20. Telemachus has sailed without Penelope's knowledge, and the suitors set an ambush to kill him on his return; the phantom of Iphthime comforts Penelope but will not tell her whether Odysseus is alive. Odysseus has survived to Scheria, but he is still not home.
+- **Act III plan (Plot Point 2):** Ch. 22–24. Father and son are reunited; Odysseus endures the palace as a beggar; Penelope sets the contest of the bow; the stranger strings the bow and shoots through the twelve axes.
+- **Climax:** Ch. 24–25 (the bow and the killing of the suitors); and Ch. 29 (Telegonus unknowingly kills Odysseus, the final cost of the hero's wandering).
+- **Resolution:** Ch. 26–28 and 30. Penelope tests Odysseus with the bed and recognizes him; Athena makes the Ithacan covenant of peace; Odysseus goes to Elis and Thesprotis; Telegonus kills him unknowingly; Circe makes Penelope, Telemachus, and Telegonus immortal while Odysseus is buried on Aeaea; Telegonus marries Penelope and Telemachus marries Circe.
+
+### Subplot and Arc Grid
+
+| Plot line | Want / question | Opposition | Key turns | Intersections with main plot | Resolution |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **A — The return of Odysseus (main plot)** | Can Odysseus get home and restore his house? | Poseidon, the sea, his own men's folly, Calypso, the suitors, Penelope's caution, Telegonus's ignorance | Storm at Caphereus (1–2); the wanderings (4–9); Ogygia and Scheria (19–21); the beggar and the bow (22–24); the killing (24–25); the bed (26); Thesprotis (27–28); Telegonus (29) | Drives the sea chapters and the Ithaca chapters; his refusal of immortality in Ch. 19 is paid in Ch. 30 | Odysseus restores his house, rules again, is killed unwittingly by Telegonus, and is buried on Aeaea; his family is made immortal |
+| **B — Penelope and the house of Ithaca** | Can Penelope keep the house and know the truth without destroying it? | The suitors and their families, time, her own fear of deception, the web's exposure | Web begun (10); web revealed (18); ambush (20); beggar and dream (23); bow contest (23–24); bed test (26); Thesprotian years (27–28); Odysseus's death (29); Circe's island (30) | Her choice to set the bow contest makes the slaughter possible; her bed test completes the return | She recognizes Odysseus, loses him to Telegonus, receives immortality, and marries Telegonus |
+| **C — Orestes and the House of Atreus** | Can Orestes avenge his father and be free of the blood guilt? | Clytemnestra and Aegisthus; the Furies; the gods' divided judgment; his own pity | Tomb and Electra (11); false death (12); killings (13); Furies and Delphi (14); Athenian trial (15); rejected verdict and second oracle (16); Tauris and image (17) | Agamemnon's ghost in Ch. 8 reports the murder; Orestes's trial runs while Odysseus is on Ogygia; Orestes returns to Mycenae before the year-20 Ithaca frame | Judged and acquitted at Athens; settled by Athena's court; recovers Iphigeneia and the image at Tauris; returns to his father's house |
+| **D — Divine justice and the gods' will** | Do the gods requite sacrilege, and can their anger be satisfied? | Athena's anger at Aias's sacrilege; Poseidon's anger at Odysseus; Ares in Thesprotis; Apollo's oracle | Storm at Caphereus (1–2); Poseidon's curse (5); Teiresias's prophecy (8); Apollo purifies Orestes (14); Athena's court and Furies' sanctuary (15); Athena stops Thoas (17); Calypso/Apollo/Athena (19–21); Athena's Ithacan covenant (26); Thesprotian war (28); Circe's immortality (30) | Every divine act reaches the page through a POV's perception, omen, ritual, or report | The gods are not one will: Athena and Apollo make courts and covenants, Poseidon's anger persists, Ares routs, Athena and Apollo separate them; the cycle ends with peace and an unpaid sea |
+| **E — The next generation** | What will the sons inherit? | Ignorance, war, the gods' unfinished quarrels | Telemachus's voyage and growth (18–22); Orestes as avenger and acquitted son (11–17); Telegonus's search (29–30); double marriage at Circe's island (30) | Telemachus is the link between the Ithaca house and the next generation; Telegonus is Odysseus's son by Circe | Telemachus marries Circe; Telegonus marries Penelope; all three living are immortal; Odysseus is buried; the cycle closes |
+
+### Character arcs (four beats)
+
+| Character | Starting stance | Pressure | Turning point | End state |
+| :--- | :--- | :--- | :--- | :--- |
+| **Odysseus** | Home is a place to be reached by craft, endurance, and whatever the sea permits; the methods that took Troy will serve. | The storm and the loss of his fleet; Poseidon's curse; the delay of Calypso; the Phaeacians' kindness; the suitors devouring his house; Penelope's silence; Thesprotis; Telegonus. | The killing of the suitors and Penelope's bed test (Ch. 24–26); his refusal of Calypso's immortality (Ch. 19) and his acceptance of a mortal home; the second marriage and return (Ch. 27–28). | Restored to Ithaca and Penelope, then killed unknowingly by his son Telegonus; buried on Aeaea, not made immortal (Q-007). |
+| **Penelope** | Waiting and silence keep the house; no report can be trusted, and the suitors can be delayed. | The suitors' siege; the web revealed; Telemachus gone; the beggar's dangerous hope; the slaughter; the bed test; Odysseus's Thesprotian marriage; his death. | She sets the bow contest (Ch. 23), tests the returned husband by the olive-wood bed (Ch. 26), and after Odysseus's death goes with Telegonus to Circe's island (Ch. 30). | Recognizes Odysseus, loses him to Telegonus, is made immortal by Circe, and marries Telegonus; the house of Odysseus continues in a new form. |
+| **Orestes** | Apollo's oracle commands blood for blood; killing the killers will restore his father's house and end his exile. | The false report to Clytemnestra, killing Aegisthus and then his mother, the Furies, Apollo's purification, the public trial, the Furies who reject the verdict, and the Taurian oracle. | Athena's court (Ch. 15) and the discovery of Iphigeneia at Tauris (Ch. 17): he is judged rather than simply pardoned, and must carry the consequence. | Acquitted and restored to Mycenae; some Furies are settled at Athens and some are left to pursue; the house of Atreus survives under judgment, not innocence. |
+| **Telemachus** | A young son in a house occupied by suitors; he listens to Athena's counsel because the house cannot wait. | The assembly, the secret voyage to Pylos and Sparta, the suitors' ambush, his father's revelation, the killing, and Telegonus's coming. | Reunion with Odysseus in Eumaeus's hut (Ch. 22) and fighting beside him in the hall (Ch. 25). | Survives, becomes the son who helps restore the house, and after Odysseus's death is made immortal by Circe and marries Circe (TEL-08). |
+| **Electra** | An unmarried daughter kept in the palace under Clytemnestra and Aegisthus, mourning Agamemnon. | The household's hostility, the dream libations, the false report, and the killings she helps to bring on. | Recognizing Orestes at the tomb (Ch. 11) and praying at her father's grave for vengeance. | Survives; under the Tier 3 *Iphigenia in Tauris* expansion she is the wife of Pylades (IT01-33), though the Oresteia's canonical sequence closes with Orestes's restoration. |
+| **Clytemnestra** | She killed Agamemnon for Iphigeneia and for his taking Cassandra, and she rules Mycenae with Aegisthus. | Orestes's return and the report of his death; the serpent dream; the killings. | She welcomes the stranger who reports her son's death, and then calls for the axe that killed Agamemnon (Ch. 12–13). | Killed by Orestes beside Aegisthus; the robe that trapped Agamemnon is displayed over them. |
+| **Telegonus** | The son of Circe, who goes in search of his father. | The unknown island of Ithaca, the raid, and the killing of its king. | He kills Odysseus without knowing him and learns his mistake (Ch. 29). | Carries Odysseus's body, Penelope, and Telemachus to Circe's island; is made immortal; marries Penelope (TEL-08). |
+| **Athena** | The goddess who punishes sacrilege (Aias's dragging of Cassandra) yet favours Odysseus and founds the court at Athens. | Zeus's will, Poseidon's anger, the Furies' claim, and the need for peace in Ithaca. | She casts the deciding vote at Athens (Ch. 15), commands the image's establishment at Halae (Ch. 17), and imposes the Ithacan covenant (Ch. 26). | Her justice remains conditional and divine; the storm she sent in Book 2 is answered by the covenants she builds in Book 3. |
+| **Poseidon** | He punishes Odysseus for blinding his son Polyphemus. | Odysseus's continued survival and the Phaeacians' help. | He wrecks Odysseus's raft (Ch. 19) and turns the Phaeacian escort ship to stone (Ch. 21). | His anger is never formally appeased in the *Odyssey*; Teiresias's inland sacrifice to Poseidon is still required (Ch. 8, 27). |
+
+### Information plan
+
+- **Limited POVs, fair play.** Odysseus knows the sea, his crew, and the prophecies he has been given, but not what awaits in Ithaca. Penelope knows the house and suitors, not whether Odysseus lives, and does not know Telemachus's sailing until after he is gone. Orestes knows Apollo's oracle and the Furies who pursue him, not Athena's verdict until she gives it. The reader knows more than any one of them because the three strands disclose the whole.
+- **Cross-POV consistency.** Agamemnon's murder is reported by his ghost to Odysseus (Ch. 8) before Orestes returns (Ch. 11–13); Menelaus's return to Sparta (T59) is noted in Ch. 16; Penelope's web is planted in Ch. 10 and exposed in Ch. 18; Odysseus's scar is seen by Euryclea while Penelope's mind is distracted (Ch. 23) and shown to Eumaeus and Philoetius (Ch. 24); the killing of the suitors in Ch. 25 is discovered by Penelope only in Ch. 26.
+- **No knowledge leaks.** Penelope does not know Odysseus has returned until Euryclea tells her after the slaughter (OD23-01). Odysseus does not know Ithaca when he wakes because Athena veils it (OD13-05). Telemachus does not know the beggar is his father until Ch. 22. Orestes does not know that some Furies will reject the verdict until after the trial (IT01-35–36). Telegonus does not know Odysseus is his father until after he has killed him (TEL-07).
+- **Dramatic irony.** The reader knows Odysseus is alive while Penelope weeps; knows the beggar is Odysseus while the suitors throw stools at him; knows Orestes is reporting his own death while Clytemnestra mourns; knows Telegonus is seeking his father while Odysseus arms to defend Ithaca.
+- **Seeded revelations.** Calypso's offer of immortality is refused in Ch. 19 and paid in Ch. 30 (Odysseus not made immortal; his family made immortal; Q-007). Circe's island in Ch. 7 becomes Telegonus's home in Ch. 29–30 (C-003). Teiresias's Thrinacia warning (Ch. 8) is paid in Ch. 9; his oar/sacrifice command is paid in Ch. 27; his death-from-the-sea prophecy shadows Ch. 29. Iphigeneia's Aulis substitution (CYP-28; C-045) is paid at Tauris (Ch. 17). Orestes's serpent dream is paid in the killings (Ch. 13).
+
+### Setup / Payoff Ledger
+
+| ID | Item / rule / clue | Seeded | Demonstrated | Paid off | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| SP-01 | The Achaean wall without hecatombs; Poseidon, Zeus, and Apollo will destroy it (IL12-01; Book 1 SP-08) | Book 1 Ch. 15, 20 | Ch. 4 report: the storm has swept the wall into the sea (T50.05; FT14-13) | Ch. 4 | Pays off Book 1 SP-08; the gods erase the boundary of the war. |
+| SP-02 | Athena's wrath for Aias's seizure of Cassandra (Book 2 SP-14; SAC-07; TW-08–TW-10) | Book 2 Ch. 24, 29 | Ch. 1–2: storm at Caphereus; Locrian Aias crushed on the Gyraean Rock | Ch. 2 | Pays off Book 2 SP-14. |
+| SP-03 | Polymestor's prophecy: Clytemnestra will kill Cassandra and Agamemnon in the bath (HE-44; Book 2 SP-15) | Book 2 Ch. 29 | Ch. 8: Agamemnon's ghost reports his murder | Ch. 13 (Orestes kills Clytemnestra) | Pays off Book 2 SP-15; C-035 joint agency. |
+| SP-04 | Achilles's ghost warns the fleet (RET-06; T55) | Ch. 1 | Ch. 2: the storm scatters the fleet | Ch. 9: Odysseus loses all companions | The warning is fulfilled in the sea and in the losses that follow. |
+| SP-05 | Maron's strong wine (OD09-06) | Ch. 4 (spared priest gives wine) | Ch. 5 (given to Polyphemus) | Ch. 5 (Polyphemus drunk; blinded) | |
+| SP-06 | Poseidon's curse: late return, all men lost, another man's ship, trouble at home (OD09-10) | Ch. 5 | Ch. 6, 9, 19 (losses and delays) | Ch. 26 (suitors in his house) | The sea's anger is not formally appeased. |
+| SP-07 | Teiresias's prophecy: Thrinacia cattle; loss of all companions; suitors; the oar journey; death from the sea (OD11-03; OD23-05) | Ch. 8 | Ch. 9 (Thrinacia; companions lost); Ch. 24–26 (suitors) | Ch. 27 (sacrifices) | The death-from-the-sea prophecy shadows Ch. 29; Telegonus is the sea's last gift. |
+| SP-08 | Calypso's offer of immortality refused (OD05-04) | Ch. 19 | Ch. 30: Odysseus is buried, not made immortal; Telegonus, Penelope, Telemachus are made immortal (Q-007) | Ch. 30 | The refusal is honoured in a way Odysseus did not plan. |
+| SP-09 | Apollo's oracle; the robe; the serpent dream (LB01-09, LB01-12, LB01-24–25) | Ch. 11 | Ch. 12–13 (the false report and the killings) | Ch. 13 | C-036 order; C-037 tomb recognition; C-039 Mycenae palace. |
+| SP-10 | Clytemnestra's two dreams: the serpent (LB01-12) and the sceptre's shoot (EL01-16, EL01-22) | Ch. 11 | Ch. 12 (Clytemnestra sends libations) | Ch. 13 | Q-022 keeps both dreams. |
+| SP-11 | Apollo's purification and the pursuing Furies (FU01-04–10) | Ch. 14 | Ch. 15 (Athenian trial) | Ch. 16–17 (unconvinced Furies; Taurian oracle and Athena's settlement) | Q-021: Oresteia sequence retained; Tauris follows as Tier 3 expansion. |
+| SP-12 | Iphigeneia's substitution and immortality at Aulis (CYP-28; C-045) | Book 1 Ch. 5 | Ch. 17: Iphigeneia is Artemis's priestess at Tauris | Ch. 17 | Q-006 and C-045: she is immortal, not Iphianassa; the play's Brauron death is not staged. |
+| SP-13 | Penelope's web: woven by day, undone by night (OD02-03; OD19-03) | Ch. 10 | Ch. 18: the web is exposed in the assembly | Ch. 23–24: the bow contest ends the delay | |
+| SP-14 | The bow of Odysseus (given by Iphitus) and Penelope's eagle dream (OD19-08; OD21-01) | Ch. 18 (the bow in the palace) / Ch. 23 (the dream) | Ch. 24: the suitors fail; Odysseus strings it | Ch. 25: the slaughter | |
+| SP-15 | The bed built around the living olive tree (OD23-04) | Ch. 10 (Penelope remembers the bed she cannot move) | Ch. 26 (Penelope tests Odysseus) | Ch. 26 | The one sign no deceiver can know. |
+| SP-16 | Circe and the son she bears (C-003; the Telegony) | Ch. 7 (Circe's island) | Ch. 29 (Telegonus calls Circe his mother) | Ch. 30 (Circe makes the living three immortal; Telegonus marries Penelope) | Odysseus is buried on Aeaea per Q-007. |
+
+### Chapter Overview
+
+| Ch. | POV | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
+| :---: | :--- | :--- | :--- | :---: | :--- | :--- |
+| 1 | Odysseus | Year 10 — the last night at the Thracian anchorage → sailing (T51, T50.01, T55) | `thrace` → `capherides` | 3,000 | The fleet sails; Agamemnon and Menelaus split; Calchas stays; Achilles's ghost warns them; the storm rises | Setup: Book 2 SP-14, SP-15; SP-04 |
+| 2 | Odysseus | Year 10 — the storm at Euboea → the Gyraean Rock (T50.02–T50.04) | `capherides` | 3,100 | The storm wrecks the fleet; Locrian Aias is crushed; Nauplius's false beacon; the fleet scatters | Payoff: Book 2 SP-14 |
+| 3 | Penelope | Year 10 — days after the storm; Ithaca (reports of T52–T54) | `ithaca` | 2,900 | Penelope hears of the storm and the scattered returns; the suitors press; she holds the house | Setup: Ithaca strand |
+| 4 | Odysseus | Year 10 — Maronea → Ismarus → Lotus-eaters (T57, T60.01–T60.02, T50.05 report) | `capherides` → `maronea` → `ismarus` → `lotus_eaters` | 3,000 | Odysseus meets Neoptolemus at Maronea; hears the Achaean wall is gone; sacks Ismarus; escapes to the Lotus-eaters | Payoff: Book 1 SP-08; Setup: SP-05 |
+| 5 | Odysseus | The wandering years — land of the Cyclopes (T60.03) | `lotus_eaters` → `cyclopes` | 3,100 | Odysseus blinds Polyphemus and escapes, then names himself; Poseidon hears the curse | Setup: SP-06 |
+| 6 | Odysseus | The wandering years — Aeolus (one month) → Laestrygonians (T60.04–T60.05) | `cyclopes` → `aeolus` → `laestrygonians` | 2,900 | The bag of winds is opened; Ithaca is sighted and lost; eleven ships are destroyed | Setup: sole ship |
+| 7 | Odysseus | The wandering years — Aeaea, two days and a whole year (T60.06) | `laestrygonians` → `circe_island` | 3,000 | Circe turns the men to pigs; Hermes gives Moly; the men are restored; Elpenor dies; Circe sends Odysseus to Hades | Setup: SP-16 |
+| 8 | Odysseus | The wandering years — Oceanus, Hades, and back (T60.07) | `circe_island` → `underworld` → `circe_island` | 3,000 | Teiresias prophesies; Anticlea speaks; Agamemnon's ghost reports his murder; Achilles and Ajax | Payoff: Book 2 SP-15; Setup: SP-07, SP-09 |
+| 9 | Odysseus | The wandering years — Sirens → Scylla → Thrinacia (one month) → Ogygia (T60.08) | `circe_island` → `sirens` → `scylla_charybdis` → `thrinacia` → `ogygia` | 3,000 | Scylla takes six men; the men eat the Sun's cattle; all drown; Odysseus reaches Ogygia | Payoff: SP-07; Plot Point 1 |
+| 10 | Penelope | Before year 20 — the web begun (three years and close on four; OD02-03) | `ithaca` | 3,000 | Penelope begins the shroud she weaves by day and unpicks by night; the house is held by a thread | Setup: SP-13, SP-15 |
+| 11 | Orestes | Year 18 — eighth year after the murder; dawn (T58.05–T58.06) | `mycenae` | 3,100 | Orestes and Pylades at Agamemnon's tomb; Electra recognizes him; the serpent dream; he resolves to enter by guile | Setup: SP-09, SP-10 |
+| 12 | Orestes | Year 18 — same day (T58.07) | `mycenae` | 3,000 | Orestes reports his own death; Clytemnestra mourns and welcomes him; Kilissa calls Aegisthus | Setup: killings |
+| 13 | Orestes | Year 18 — same day (T58.08) | `mycenae` | 3,000 | Orestes kills Aegisthus first, then Clytemnestra; displays the robe; the Furies come | Payoff: SP-09, SP-10 |
+| 14 | Orestes | Year 18 — after the killings, flight to Delphi (T58.09–T58.10) | `mycenae` → `delphi` | 3,100 | The Furies pursue; Apollo guards and purifies Orestes, then sends him to Athens | Setup: SP-11 |
+| 15 | Orestes | Year 18 — days after Delphi, Athens (T58.11–T58.12) | `delphi` → `athens` | 3,000 | The Areopagus court tries Orestes; Athena's vote acquits him; the Furies receive a sanctuary | Midpoint reversal; Setup: SP-11 |
+| 16 | Orestes | Year 18 — after the trial; timing unstated; Menelaus home at Sparta (T59; T58.13 start) | `athens` → `delphi` | 2,900 | Some Furies reject the verdict; Apollo's new oracle sends Orestes to Tauris; Menelaus is home at Sparta | Setup: SP-12 |
+| 17 | Orestes | Year 18 — same day at Tauris and after (T58.13–T58.14) | `delphi` → `tauris` → `athens` | 3,100 | Iphigeneia recognizes Orestes; they steal Artemis's image; Athena stops Thoas; Orestes returns home | Payoff: SP-11, SP-12 |
+| 18 | Penelope | Year 20 — dawn → assembly → night (T60.10) | `ithaca` | 2,900 | The web is exposed in the assembly; Telemachus takes the house's cause in hand and prepares to sail | Payoff: SP-13 (part) |
+| 19 | Odysseus | Year 20 — Calypso's release → 20 days → Scheria (T60.09, T60.13) | `ogygia` → `scheria` | 3,000 | Odysseus refuses immortality; sails 17 days; is wrecked; swims 2 days; lands at Scheria | Setup: SP-08 |
+| 20 | Penelope | Year 20 — after Telemachus's departure (T60.11–T60.12) | `ithaca` | 2,900 | The suitors discover Telemachus has sailed and plot an ambush; Penelope's phantom will not say whether Odysseus lives | All Is Lost |
+| 21 | Odysseus | Year 20 — Scheria → Ithaca (T60.14) | `scheria` → `ithaca` | 3,000 | Alcinous and Arete honour Odysseus; Demodocus sings; gifts; the ship lands him asleep on Ithaca; Athena disguises him | Setup: Ithaca return |
+| 22 | Odysseus | Year 20 — the days at Eumaeus's hut (T60.15) | `ithaca` | 3,100 | Eumaeus hosts the beggar; Telemachus returns from Pylos and Sparta; Odysseus reveals himself to his son | Setup: bow contest |
+| 23 | Penelope | Year 20 — the next day → evening (T60.16–T60.17) | `ithaca` | 3,100 | The beggar comes to the hall and is abused; Penelope interviews him; Euryclea sees the scar; the eagle dream; she announces the bow contest | Setup: SP-14 |
+| 24 | Odysseus | Year 20 — dawn → the bow (T60.18) | `ithaca` | 3,100 | Penelope brings the bow; the suitors fail; Odysseus strings it and shoots through twelve axes | Setup: climax |
+| 25 | Odysseus | Year 20 — the same day (T60.19) | `ithaca` | 3,000 | Odysseus and his allies kill the suitors; they spare Phemius and Medon; the house is cleansed | Climax |
+| 26 | Penelope | Year 20 — that evening → next day (T60.20) | `ithaca` | 2,900 | Penelope tests Odysseus by the olive-wood bed and recognizes him; Athena makes the Ithacan covenant of peace | Payoff: SP-15 |
+| 27 | Odysseus | After year 20 — suitors buried (T61–T63) | `ithaca` → `elis` → `ithaca` → `thesprotis` | 3,000 | Odysseus visits his herds in Elis, receives Polyxenus's bowl, performs Teiresias's sacrifices, marries Callidice in Thesprotis | Setup: Thesprotian war |
+| 28 | Odysseus | After year 20 — the Thesprotian war and return (T64–T65) | `thesprotis` → `ithaca` | 2,900 | Ares routs Odysseus's army against the Brygi; Callidice dies; Polypoetes succeeds; Odysseus returns to Ithaca | Setup: Telegonus |
+| 29 | Penelope | After year 20 — Telegonus's landing (T66) | `ithaca` *(Telegonus: `circe_island` → `ithaca`)* | 2,900 | Telegonus, son of Circe, raids Ithaca in search of his father; Odysseus goes out to defend the island and is killed unknowingly by his son | Final cost |
+| 30 | Penelope | After Odysseus's death — Aeaea (T67) | `ithaca` → `circe_island` | 3,000 | Circe makes Telegonus, Penelope, and Telemachus immortal; Odysseus is buried; Telegonus marries Penelope; Telemachus marries Circe | Payoff: SP-08, SP-16; cycle end |
+
+### Chapter Cards
+
+#### ACT I — THE SCATTERING (Chapters 1–9)
+
+#### Chapter 1 — The Quarrel at the Anchorage
+
+- **Target words:** 3,000
+- **Timeline stamp:** Year 10 after departure (immediately after Troy's fall; after T49.03) — the last night at the Thracian anchorage → the sailing (T51, T50.01, T54, T55, T50.02 begins).
+- **POV character:** Odysseus
+- **Graph route:** `thrace` → [ship, time unstated] → `capherides` *(the fleet sails toward Euboea; the storm breaks at the chapter's end and continues in Ch. 2)*
+- **Chapter objective:** Odysseus wants to get the fleet to sea and hold it together for home, and to learn whether the quarrel of Agamemnon and Menelaus will split it.
+- **Core beats:**
+  1. The last night at the Thracian anchorage. The spoil and captive women are aboard; the stone they carried across the Hellespont stands on the far shore (FT14-08). Nestor urges sailing (FT14-08–FT14-09). Gales are rising (HE-45).
+  2. The quarrel breaks out between Agamemnon and Menelaus about the voyage from Troy; Odysseus reads Athena's hand in it, knowing the army's guilt over the dragging of Cassandra from her fane. Agamemnon stays to appease the goddess, while Menelaus insists on sailing (T51; RET-02; OD03-02; SAC-07; TW-08–TW-10).
+  3. Calchas refuses to sail and warns of the Capherean rocks; Amphilochus stays with him. The land party of Calchas, Leontes, and Polypoetes reaches Colophon and buries Teiresias, who died there (FT14-09; T50.01; T54; RET-05). Calchas and Amphilochus are fated afterwards to reach Pamphylia and Cilicia (Q-011).
+  4. The fleet sails and passes Tenedos, Chrysa, Cilla, Lesbos, and Lecton, and reaches Euboea (T50.01; FT14-10).
+  5. The ghost of Achilles appears to Agamemnon and his followers as they sail, tries to prevent them, and foretells what will befall them (T55; RET-06; W-003). Odysseus sees the shape above the prows and hears the warning; the fleet does not turn back.
+  6. The wind shifts and the sky closes over Euboea; the first blast of the storm breaks on the fleet (T50.02).
+- **Chapter turn / outcome:** The fleet sails at last, divided by the Atreidae's quarrel and warned by Achilles's ghost; the storm rises before they can clear Euboea.
+- **Continuity & rule links:** T51, T50.01, T54, T55, T50.02; RET-02, RET-05, RET-06; FT14-08–FT14-10; HE-45; SAC-07; TW-08–TW-10; Q-011; W-001, W-003; `thrace`, `capherides`, `colophon`, `chryse`; new edge `thrace -> capherides` (see the Book 3 route audit).
+- **Setups / payoffs:** Pays off Book 2 SP-14 (Athena's wrath over Cassandra) and begins the payoff of Book 2 SP-15 (Polymestor's prophecy of Agamemnon's return); seeds SP-04 (Achilles's ghost's warning).
+- **Divine mediation:** Athena's anger enters through the timing of the quarrel and the storm; Achilles's ghost is seen and heard by Odysseus above the ships. No scene on Olympus.
+- **Canon basis / invented:** T51, T50.01, T54, T55; RET-02, RET-05, RET-06; FT14-08–FT14-10; HE-45; Q-011. `Invented (Gap)`: Odysseus's private exchanges with Nestor and Menelaus, his thoughts on the stone of Hecuba, the staging of Achilles's warning, and the sensory onset of the storm.
+
+#### Chapter 2 — The Rocks of Caphereus
+
+- **Target words:** 3,100
+- **Timeline stamp:** Year 10 after departure — the same day: the storm near Euboea through the wreck at the Capherides (T50.02–T50.04).
+- **POV character:** Odysseus
+- **Graph route:** `capherides` *(the storm; no movement between nodes until the fleet scatters)*
+- **Chapter objective:** Odysseus wants to keep his ships afloat and his men alive through the storm.
+- **Core beats:**
+  1. The storm breaks near Euboea. Odysseus, who saw Aias drag Cassandra from Athena's fane, reads the fury of the wind as the goddess's answer. Ships are shattered and captive women and Greeks die together (T50.02; SAC-12; FT14-10; TW-08–TW-10; W-001).
+  2. Aias son of Oileus survives the breaking of his ship and clings to the Gyraean Rock. Odysseus sees the rock split; Poseidon's earthquake crushes him. Locrian Aias dies (T50.03; RET-07; FT14-11; OD04-07).
+  3. Nauplius, avenging the death of his son Palamedes, lights a blazing torch on the rocks like a harbour-warder and lures Achaean ships to destruction; Poseidon hears his prayer (T50.04; FT14-12; CYP-41). Odysseus sees the false light and knows what it is, but cannot turn the fleet.
+  4. The fleet is scattered; men and captive women drown; some ships drive west, some south, and Odysseus sees them go under and apart (FT14-10–FT14-14; SAC-12).
+  5. Odysseus's ships are driven north before the storm. By dawn he is alive, his own ship strained but whole, and the coast ahead is not home.
+- **Chapter turn / outcome:** The victorious fleet is wrecked; Locrian Aias, who dragged Cassandra, dies on the rock; Odysseus's ships are driven away from home into the wandering.
+- **Continuity & rule links:** T50.02–T50.04; RET-07; SAC-07, SAC-12; CYP-41; FT14-10–FT14-12; TW-08–TW-10; OD04-07; W-001, W-005; `capherides`.
+- **Setups / payoffs:** Pays off Book 2 SP-14 (Athena's storm) and the outrage on Cassandra (Book 2 Ch. 24); pays off Palamedes's death (CYP-41) through Nauplius's revenge.
+- **Divine mediation:** Athena's demand for vengeance, Zeus's armoury, Iris's errand to Aeolus, and the released winds (FT14-10; TW-08–TW-10) are rendered only as wind, lightning, shattered ships, and the splitting rock, all perceived by Odysseus. No gods appear as a scene.
+- **Canon basis / invented:** T50.02–T50.04; RET-07; SAC-12; CYP-41; FT14-10–FT14-12; TW-08–TW-10; OD04-07. `Invented (Gap)`: Odysseus's ships and crew as witnesses; his attempts to signal the fleet; his private memory of Aias in Athena's fane.
+
+#### Chapter 3 — The House Without a Master
+
+- **Target words:** 2,900
+- **Timeline stamp:** Year 10 after departure — days after the storm at Euboea; Ithaca (reports of T52–T54).
+- **POV character:** Penelope
+- **Graph route:** `ithaca`
+- **Chapter objective:** Penelope wants to know whether Odysseus's ship survived the storm and to keep the suitors from taking the house.
+- **Core beats:**
+  1. Reports come to Ithaca in fragments from fishermen and traders: the Achaean fleet was wrecked at Euboea. Diomedes reached Argos and Nestor reached Pylos safely; Idomeneus brought his surviving followers to Crete; Menelaus was driven to Egypt with five ships; Calchas went by land to Colophon with Leontes and Polypoetes. Of Odysseus's ships there is no sure word (T52–T54; RET-03–RET-05; OD03-03–OD03-04; OD03-06).
+  2. The suitors press her: men from Dulichium, Same, Zacynthus, and Ithaca eat the herds and drink the wine and urge her to marry (OD01-05; OD14-02; OD16-05). Telemachus is still young; Laertes keeps to his farm (OD11-04; OD24-06); Euryclea and the household women hold the palace.
+  3. Penelope goes into the house and remembers the bed Odysseus built around the living olive tree, which no one can move without him (OD23-04). She refuses to give the suitors the kingdom or a son's inheritance.
+  4. A passing beggar says Odysseus lives among the Thesprotians (the kind of tale tramps bring, OD14-03); she does not know whether hope is a mercy or a snare.
+  5. She chooses to keep the house and delay any marriage. At evening she watches the suitors in the hall from the women's quarters and tells herself she will not be taken.
+- **Chapter turn / outcome:** Penelope learns that the fleet is scattered and Odysseus missing; she chooses to hold the house while the suitors settle into it.
+- **Continuity & rule links:** T50.02, T52–T54; RET-03–RET-05; OD01-05, OD03-03–OD03-04, OD03-06, OD11-04, OD14-02–OD14-03, OD16-05, OD23-04, OD24-06, OD24-13; `ithaca`, `pylos`, `argos`, `crete`, `egypt`, `colophon`.
+- **Setups / payoffs:** Seeds SP-15 (the olive-wood bed) and Penelope's long resistance; connects the scattered fleet's reports to the Ithaca house.
+- **Canon basis / invented:** T52–T54; RET-03–RET-05; OD01-05, OD03-03–OD03-04, OD03-06, OD11-04, OD14-02–OD14-03, OD16-05, OD23-04, OD24-06, OD24-13. `Invented (Gap)`: the exact arrival of the reports over days, the sailor/merchant voices, Penelope's interior debate, and the bedtime watch on the suitors; the source's Ithaca frame opens in the twentieth year, so her earlier waiting is a permitted gap.
+
+#### Chapter 4 — The City of the Cicones
+
+- **Target words:** 3,000
+- **Timeline stamp:** Year 10 after departure — after the storm: Maronea → Ismarus → the Lotus-eaters (T57, T60.01–T60.02; T50.05 reported).
+- **POV character:** Odysseus
+- **Graph route:** `capherides` → [ship, time unstated] → `maronea` → [ship, time unstated] → `ismarus` → [ship, 9 days] → `lotus_eaters`
+- **Chapter objective:** Odysseus wants to find land and food, do right by Neoptolemus on his overland road, and drive his men on toward home.
+- **Core beats:**
+  1. After the storm Odysseus's ships make the Thracian coast at Maronea. There he meets Neoptolemus, who has come overland from Troy with the Myrmidons, warned by Thetis (T57; RET-08; OD11-08).
+  2. Neoptolemus tells him what the storm did at Troy: Poseidon, with Zeus's rain and Apollo's streams from Ida, split the earth and swept the whole Achaean wall into the sea, leaving only sand (T50.05; IL12-01; FT14-13; SAC-12). They bury Phoenix, who died on the way; Neoptolemus goes on overland toward the Molossi and Peleus (T57; RET-08). Odysseus sails for Ismarus.
+  3. At Ismarus, city of the Cicones, Odysseus sacks the city, kills the men, takes the wives and much booty, and divides it equally. He spares Maron, priest of Apollo, with his wife and child; Maron gives him seven talents of gold, a silver bowl, and twelve jars of unmixed sweet wine (T60.01; OD09-02; OD09-06).
+  4. The men refuse to leave at once; they drink and slaughter sheep and oxen on the shore. The inland Cicones rally with chariots and foot, more numerous and stronger; at sunset they beat the Achaeans; Odysseus loses six men from each ship before the ships escape (T60.01; OD09-02).
+  5. Zeus raises a North wind; they are storm-bound for two days and nights; on the third day they sail, are driven past Cythera when doubling Cape Malea, and then foul winds drive them nine days. On the tenth day they reach the land of the Lotus-eaters (T60.02; OD09-03).
+  6. The Lotus-eaters do no harm and give them lotus. The scouts who eat it cease to care for home. Odysseus drags them back to the ships weeping and ties them under the benches, then orders the rest aboard and they row away (OD09-04).
+- **Chapter turn / outcome:** Odysseus learns that the Achaean wall and the war's boundary are gone; he loses men at Ismarus and has to drag three men from the wish to forget home.
+- **Continuity & rule links:** T50.05, T57, T60.01–T60.02; RET-08; OD09-02–OD09-06; OD11-08; IL12-01; FT14-13; SAC-12; `capherides`, `maronea`, `molossi`, `ismarus`, `lotus_eaters`; new edges `capherides -> maronea` and `maronea -> ismarus` (see the Book 3 route audit).
+- **Setups / payoffs:** Pays off Book 1 SP-08 (the Achaean wall); seeds SP-05 (Maron's wine, which will drug Polyphemus in Ch. 5).
+- **Divine mediation:** Thetis's warning is reported by Neoptolemus; Zeus's storm and the gods' destruction of the wall are heard as weather and reported as ruin. No gods appear as a scene.
+- **Canon basis / invented:** T50.05, T57, T60.01–T60.02; RET-08; OD09-02–OD09-06; OD11-08; IL12-01; FT14-13; SAC-12. `Invented (Gap)`: the private meeting and parting with Neoptolemus at Maronea, the burial details of Phoenix beyond the source's notice of his death, and Odysseus's reactions at Ismarus.
+
+#### Chapter 5 — The Cave of the Cyclops
+
+- **Target words:** 3,100
+- **Timeline stamp:** The wandering years — land of the Cyclopes (T60.03).
+- **POV character:** Odysseus
+- **Graph route:** `lotus_eaters` → [ship, time unstated] → `cyclopes` *(the goat island and Polyphemus's cave)*
+- **Chapter objective:** Odysseus wants provisions, then wants to see the cave's owner and get his men out alive.
+- **Core beats:**
+  1. They come to the land of the lawless Cyclopes, who neither plant nor plough and live in caves on the mountain tops. A fertile, goat-covered island lies off the harbour. Odysseus has twelve ships; each crew takes nine goats and his own takes ten; they feast all day (OD09-05).
+  2. Odysseus takes one ship and twelve of his best men into the Cyclops's cave. He carries Maron's sweet black wine (OD09-06). The men urge him to take cheeses and lambs and leave; he refuses, wishing to see the owner (OD09-07).
+  3. Polyphemus returns, rolls a huge stone over the door, milks his ewes and goats, and questions them. He says the Cyclopes do not care for Zeus. Odysseus lies that Poseidon wrecked their ship. The Cyclops seizes two men and eats them, then two more at breakfast, and seals the cave (OD09-07).
+  4. Odysseus cuts a six-foot stake from the Cyclops's olive-wood club, sharpens and chars it, hides it in the dung, and chooses four men by lot. That evening he gives the Cyclops three bowls of Maron's wine and says his name is "Noman". The Cyclops says he will eat Noman's comrades first and keep Noman for last (OD09-08).
+  5. The Cyclops falls asleep drunk. Odysseus and four men bore the red-hot stake into his eye. He screams and calls the other Cyclopes; when he says "Noman is killing me by fraud", they think he is sick and leave. Next morning he opens the door and sits in the entrance; Odysseus and his men escape under the sheep, tied in threes, Odysseus clinging under the finest ram (OD09-09).
+  6. From the sea Odysseus taunts the Cyclops, then shouts his true name and Ithaca. Polyphemus recalls Telemus's prophecy that Ulysses would blind him and prays to Poseidon that Odysseus never reach home, or reach it late, in sore plight, after losing all his men, in another man's ship, and find trouble in his house. Poseidon hears. They return to the island, divide the sheep, and sacrifice the ram to Zeus, who heeds them not (OD09-10; W-001).
+- **Chapter turn / outcome:** Odysseus escapes the cave, but by naming himself he fixes himself as the object of Poseidon's curse.
+- **Continuity & rule links:** T60.03; OD09-05–OD09-10; W-001, W-003; `lotus_eaters`, `cyclopes`, `ithaca`.
+- **Setups / payoffs:** Pays off SP-05 (Maron's wine); seeds SP-06 (Poseidon's curse: late return, all men lost, another man's ship, trouble at home).
+- **Divine mediation:** Polyphemus's prayer to Poseidon is spoken to the sea; Odysseus perceives the wind's change and the silence of the gods. No scene on Olympus.
+- **Canon basis / invented:** T60.03; OD09-05–OD09-10. `Invented (Gap)`: the named companions' reactions are not given in the source; the staging of the cave, the escape and the sea-taunt are built from the ledger's order and details.
+
+#### Chapter 6 — The Bag of Winds
+
+- **Target words:** 2,900
+- **Timeline stamp:** The wandering years — Aeolus for one month, the sight of Ithaca, and the Laestrygonians (T60.04–T60.05).
+- **POV character:** Odysseus
+- **Graph route:** `cyclopes` → [ship, time unstated] → `aeolus` → [ship, 6 days] → `laestrygonians`
+- **Chapter objective:** Odysseus wants to reach home with Aeolus's gift; after that is lost, he wants to keep his surviving ships alive.
+- **Core beats:**
+  1. The Achaeans reach the iron-walled island of Aeolus, son of Hippotas. Aeolus keeps Odysseus a whole month and hears of Troy. He gives him a bag of ox-hide holding the winds, tied with a silver thread, and lets the West wind blow fair for home (T60.04; OD10-01).
+  2. After nine days and nights they sight Ithaca on the tenth. Odysseus sleeps; his men untie the bag, thinking it holds gold and silver. The winds burst out and blow them back to the Aeolian island. Aeolus rejects Odysseus as one hated by the gods and sends him away (OD10-02). They do not land at Ithaca; no route is added for the sighting.
+  3. After six days and nights of rowing they come on the seventh to Telepylus, city of the Laestrygonians, where a shepherd bringing in his flocks greets the one driving out. The harbour has a narrow entrance; Odysseus keeps his own ship outside (T60.05; OD10-03).
+  4. Scouts meet Antiphates's daughter at the fountain Artacia, then his giantess wife and the king; Antiphates seizes and eats one man. The others flee. Thousands of Laestrygonians hurl rocks and spears; eleven of the twelve ships are destroyed with their crews. Only Odysseus's ship escapes to open water (OD10-03).
+  5. Odysseus's company is now the crew of one ship. They row for Aeaea, Circe's island, and see smoke rising from the forest (OD10-04).
+- **Chapter turn / outcome:** Ithaca is sighted and lost through the crew's folly; eleven of the twelve ships are destroyed; only one ship reaches Circe's island.
+- **Continuity & rule links:** T60.04–T60.05; OD10-01–OD10-04; `cyclopes`, `aeolus`, `ithaca` (sighted only), `laestrygonians`, `circe_island`; W-003.
+- **Setups / payoffs:** Demonstrates the cost of the crew's folly and Odysseus's dependence on them; narrows the company to one ship, which makes the later losses at Scylla and Thrinacia fatal.
+- **Divine mediation:** Aeolus's control of the winds is seen in the bag and the sudden storm; no god appears in the chapter.
+- **Canon basis / invented:** T60.04–T60.05; OD10-01–OD10-04. `Invented (Gap)`: the men's conversation over the bag, Odysseus's reactions at the sight of Ithaca, and the sensory staging of the Laestrygonian harbour.
+
+#### Chapter 7 — The House of Circe
+
+- **Target words:** 3,000
+- **Timeline stamp:** The wandering years — Aeaea: two days, then a whole year (T60.06).
+- **POV character:** Odysseus
+- **Graph route:** `laestrygonians` → [ship, time unstated] → `circe_island`
+- **Chapter objective:** Odysseus wants to rescue his men from Circe and make her release them.
+- **Core beats:**
+  1. The one surviving ship reaches Aeaea, Circe's island. They lie two days and two nights; on the third day Odysseus kills a stag for food; next day he divides the men, and Eurylochus leads twenty-two toward Circe's house of cut stones in the forest (OD10-04).
+  2. Tame wolves and lions fawn around the house. Circe sings at her loom; Polites calls her, and she invites them in. She gives them cheese, honey, meal, and Pramnian wine drugged with poison, strikes them with her wand, and turns them into pigs, with their senses unchanged. Eurylochus, who stayed outside, escapes and reports (OD10-05).
+  3. Odysseus goes to the house. Hermes meets him in the form of a young man and gives him the herb Moly, black at the root and white in flower, which the gods call Moly and mortals cannot uproot. Hermes tells him to draw his sword when Circe strikes, to accept her bed, but to make her swear an oath to do him no further harm (OD10-06).
+  4. Circe's drugged cup has no power over Odysseus; he draws his sword. She recognizes him as Ulysses, as Hermes foretold, and swears the oath. Her four maids prepare a bath and food; Odysseus refuses to eat until his men are freed (OD10-07).
+  5. Circe releases the men and anoints them with another drug; they become younger, taller, and handsomer. Eurylochus protests and advises flight; Odysseus nearly kills him; the men intercede and he joins them. They feast at Circe's house (OD10-08).
+  6. They stay with Circe a whole year. The men urge Odysseus to leave. Circe says he must first go to the house of Hades and consult the ghost of Teiresias. Elpenor, sleeping on the roof, wakes and falls and breaks his neck; Circe brings the ram and ewe, and they set out (T60.06; OD10-09–OD10-11).
+- **Chapter turn / outcome:** The men are restored, a year is gone, and Circe sends Odysseus to the dead for the way home.
+- **Continuity & rule links:** T60.06; OD10-04–OD10-11; W-001, W-007; `laestrygonians`, `circe_island`, `underworld`.
+- **Setups / payoffs:** Seeds SP-16 (Circe's island and her future part in the family's life); demonstrates that divine help comes with conditions and cost (Moly, Circe's oath).
+- **Divine mediation:** Hermes meets Odysseus in visible human form and gives him Moly; Circe's power is worked by her cup and wand. No scene on Olympus.
+- **Canon basis / invented:** T60.06; OD10-04–OD10-11. `Invented (Gap)`: the interior texture of the year with Circe, Odysseus's exchange with her before leaving, and the burial of Elpenor's body being left for the return from Hades (the burial itself is OD12-01).
+
+#### Chapter 8 — The House of Hades
+
+- **Target words:** 3,000
+- **Timeline stamp:** The wandering years — Oceanus and the house of Hades, then back to Aeaea (T60.07; T58.01–T58.04 reported).
+- **POV character:** Odysseus
+- **Graph route:** `circe_island` → [ship, time unstated] → `underworld` → [ship, time unstated] → `circe_island`
+- **Chapter objective:** Odysseus wants to learn from Teiresias how to get home, and to see his mother again.
+- **Core beats:**
+  1. They sail all day to Oceanus and the land of the Cimmerians. Odysseus digs a trench and pours honey and milk, wine, water, and white barley meal; they sacrifice the ram and ewe; the ghosts crowd up from Erebus. He keeps them from the blood until Teiresias answers (OD10-10–OD10-11; OD11-01).
+  2. Elpenor's unburied ghost asks for burial and an oar on his grave; Odysseus promises. Then the ghost of his mother Anticlea appears, and he keeps her from the blood until Teiresias has drunk (OD11-02).
+  3. Teiresias drinks and prophesies: Poseidon still grudges Odysseus for blinding his son. Odysseus may reach Ithaca if he restrains himself and his men on Thrinacia and does not harm the Sun's cattle. If they harm them, ship and men will be destroyed; even if he escapes alone, he will come home late and in sore plight, in another man's ship, to find suitors devouring his substance and wooing his wife. After killing them he must take an oar and carry it inland to a people who do not know the sea, sacrifice to Poseidon there, return and offer hecatombs to all the gods; death will come gently from the sea in old age (OD11-03; OD23-05; W-003, W-004).
+  4. Anticlea drinks and tells him that Penelope remains in his house in distress, Telemachus still holds the lands, and Laertes lives in rags in the country grieving for him; she herself died of longing. She says the dead are like dreams (OD11-04).
+  5. Agamemnon's ghost tells Odysseus that Aegisthus and Clytemnestra killed him between them. He describes his return to Mycenae, the robe in which Clytemnestra trapped him in the silver-sided laver, and the three blows she struck, while Aegisthus planned the murder (AG01-24–AG01-25; C-035; HE-44; OD11-07). He heard Cassandra scream as Clytemnestra killed her beside him; dying, Clytemnestra would not close his lips or eyes. He says Aegisthus and Clytemnestra now rule the palace. He warns Odysseus not to tell his wife everything, calls Penelope admirable, and asks whether Orestes is in Orchomenus, Pylos, or Sparta (OD11-07).
+  6. Achilles's ghost asks news of his son and of Peleus; Odysseus tells how he brought Neoptolemus from Scyros, how Neoptolemus killed Eurypylus and took his prize, and how he sailed unwounded (OD11-08). Ajax son of Telamon turns away in silence, still angry over the arms (OD11-09). Odysseus sees Minos, Orion, Tityus, Tantalus, Sisyphus, and Heracles's phantom; the ghosts crowd in their thousands; he fears the Gorgon and goes back to the ship (OD11-10–OD11-11).
+- **Chapter turn / outcome:** Odysseus learns that his return depends on restraint he and his men may not have, and learns from Agamemnon's ghost what waits in a king's house when he comes home.
+- **Continuity & rule links:** T60.07; T58.01–T58.04 (reported by Agamemnon's ghost); OD10-10–OD10-11, OD11-01–OD11-11, OD23-05; AG01-24–AG01-25; C-035; HE-44; W-001, W-003, W-004, W-007; `circe_island`, `underworld`, `ithaca`, `troy`, `delphi` (oar prophecy).
+- **Setups / payoffs:** Pays off Book 2 SP-15 (Polymestor's prophecy of the bath and murder); seeds SP-07 (Teiresias's prophecy) and SP-09 (Orestes's revenge and the question of where he is).
+- **Divine mediation:** The dead speak to Odysseus in the ritual he performs; Teiresias's prophecy is heard by him. No divine POV; Hades is shown only as Odysseus perceives it.
+- **Canon basis / invented:** T60.07; OD10-10–OD10-11, OD11-01–OD11-11; OD23-05; AG01-24–AG01-25; C-035; HE-44. `Invented (Gap)`: Odysseus's private reactions to his mother and to Agamemnon's details; the sensory staging of the blood ritual and the crowding ghosts.
+
+#### Chapter 9 — The Cattle of the Sun
+
+- **Target words:** 3,000
+- **Timeline stamp:** The wandering years — Aeaea → the Sirens → Scylla and Charybdis → Thrinacia (one month) → Ogygia (T60.08).
+- **POV character:** Odysseus
+- **Graph route:** `circe_island` → [ship, time unstated] → `sirens` → [ship, time unstated] → `scylla_charybdis` → [ship, time unstated] → `thrinacia` → [wreckage, 9 days] → `ogygia`
+- **Chapter objective:** Odysseus wants to get past the monsters and reach home; after the wreck at Thrinacia, he wants to survive alone.
+- **Core beats:**
+  1. Back at Aeaea, Odysseus burns Elpenor's body and armour, raises a cairn, and sets an oar on top (OD12-01). Circe warns of the Sirens, Scylla and Charybdis, and Thrinacia, then gives them a fair wind (OD12-02–OD12-04). The crew plugs their ears with wax and binds Odysseus to the mast. The Sirens sing of all that happened at Troy and all that is to come; Odysseus signals to be freed and the crew bind him tighter (OD12-05).
+  2. In the strait Odysseus does not tell the men about Scylla; she snatches six of his best men from the ship and eats them on the rock (OD12-06). They reach Thrinacia, the island of the Sun. Odysseus orders them to sail past; Eurylochus protests that they need rest and supper, and the men agree. They land and swear not to kill the cattle or sheep (OD12-07).
+  3. A storm and a South wind hold them on Thrinacia for a whole month; provisions fail. While Odysseus sleeps, Eurylochus persuades the men to kill some of the Sun's cattle rather than starve; they sacrifice and eat. Lampetie tells Helios; Helios threatens to shine among the dead unless vengeance is taken; Zeus promises to shatter the ship with a bolt (OD12-08).
+  4. Signs appear: the hides crawl and the meat on the spits lows. The men feast six days; on the seventh the wind drops and they sail. Out at sea Zeus sends a black cloud and a squall; the mast kills the helmsman; Zeus strikes the ship with lightning; all the men fall into the sea and drown. Odysseus lashes keel and mast together (OD12-09).
+  5. The South wind carries Odysseus back to Charybdis. He clings to the fig tree above the whirlpool until the mast and keel are vomited out again, drops onto them, and rows with his hands; Zeus keeps Scylla from seeing him (OD12-10).
+  6. Odysseus drifts nine days; on the tenth night the gods strand him on Ogygia, where Calypso dwells. He has lost every companion and is alone (OD12-11). The seven years with Calypso begin (OD07-06).
+- **Chapter turn / outcome:** Every companion is dead; Odysseus is alone on Calypso's island, and the return stops for seven years. **Plot Point 1.**
+- **Continuity & rule links:** T60.08, T60.09 (approach); OD12-01–OD12-11; OD07-06; `circe_island`, `sirens`, `scylla_charybdis`, `thrinacia`, `ogygia`; W-003.
+- **Setups / payoffs:** Pays off Teiresias's warning about the Sun's cattle (SP-07 part); seeds Calypso's offer and refusal (Ch. 19; SP-08).
+- **Divine mediation:** Circe's warning, Helios's complaint, and Zeus's thunderbolt reach the page through Odysseus's hearing and sight; no scene on Olympus.
+- **Canon basis / invented:** T60.08; OD12-01–OD12-11; OD07-06. `Invented (Gap)`: Odysseus's last thoughts of the dead crew, the precise sensory sequence of the shipwreck, and his first sight of Ogygia.
+
+#### Chapter 10 — The Loom
+
+- **Target words:** 3,000
+- **Timeline stamp:** Before the twentieth year — the web begun and woven (three years and close on four; OD02-03, OD19-03, OD24-04).
+- **POV character:** Penelope
+- **Graph route:** `ithaca`
+- **Chapter objective:** Penelope wants to hold the suitors off without breaking faith with the absent Odysseus, and chooses a device that will buy time.
+- **Core beats:**
+  1. The suitors' pressure has become daily life. Men from Dulichium, Same, Zacynthus, and Ithaca eat the herds and drink the wine (OD01-05; OD14-02; OD16-05). Her father Icarius and her brothers urge her to marry Eurymachus (OD15-01). Telemachus is growing into a young man; Euryclea and Eurynome keep the women's quarters.
+  2. Travellers and beggars bring word, most of it idle, that Odysseus is alive among the Thesprotians (OD14-03). Penelope does not know whether to hope or to close that door.
+  3. Laertes lives apart on his farm, grieving for Odysseus and Anticlea (OD11-04; OD24-06). Penelope promises the suitors that she will not choose a husband until she has woven a great shroud for Laertes. By day she weaves at the loom; by night she unpicks the same work by torchlight (OD02-03; OD19-03; OD24-04).
+  4. Three years pass and close on four. The web grows and is undone in the same rhythm. At night, passing the chamber she shares with no one, she remembers the bed Odysseus built around the living olive tree (OD23-04).
+  5. She knows the suitors see a widow's industry and a promise being kept. She knows also that her safety now rests on a secret one maid could betray.
+- **Chapter turn / outcome:** Penelope turns the suitors' demand into three years and close on four of waiting, but the house stands only by a lie undone each night.
+- **Continuity & rule links:** OD01-05, OD02-03, OD11-04, OD14-02–OD14-03, OD15-01, OD16-05, OD19-03, OD23-04, OD24-04, OD24-06; `ithaca`.
+- **Setups / payoffs:** Seeds SP-13 (Penelope's web) and SP-15 (the olive-wood bed).
+- **Canon basis / invented:** OD02-03, OD19-03, OD24-04 (the web and its duration); OD15-01, OD11-04, OD14-03, OD23-04. `Invented (Gap)`: the exact year the web is begun (inferred from the three years and close on four completed before the twentieth year), the night-by-night staging, and Penelope's private thoughts.
+
+#### Chapter 11 — The Tomb at Mycenae
+
+- **Target words:** 3,100
+- **Timeline stamp:** Year 18 after departure — the eighth year after Agamemnon's murder; dawn (T58.05–T58.06).
+- **POV character:** Orestes
+- **Graph route:** `mycenae`
+- **Chapter objective:** Orestes wants to see his father's tomb, learn his sister's condition, and resolve how to obey Apollo's oracle.
+- **Core beats:**
+  1. Orestes comes from exile with Pylades to Agamemnon's tomb at Mycenae. He cuts a lock of hair for Inachus and a lock for his father, and invokes Hermes and the dead king (LB01-02). He sees Electra approaching with a band of women bearing libations, and hides with Pylades to learn why they come (LB01-03).
+  2. The Chorus of captive women says Clytemnestra was shaken by a midnight dream and sent them with offerings (LB01-04). Electra asks how to pray when the gifts come from her mother; the Chorus advises her to name herself and Orestes and pray for an avenger (LB01-05).
+  3. Electra sees a new-shorn lock on the tomb and compares it with her own hair; she sees footprints, one set like her own and one like another's (LB01-06).
+  4. Orestes reveals himself. He proves himself by the lock, by the robe she wove, and by the footprints; brother and sister embrace (LB01-07). Electra says she was thrust from her father's side as a dog is driven from the chamber, and now lives unwed in the palace as a serving woman under Clytemnestra and Aegisthus (LB01-11; C-038).
+  5. Brother and sister invoke Agamemnon. Orestes says Apollo's oracle commands him to avenge his father and threatens leprosy, madness, and exile if he refuses (LB01-08–LB01-09; W-004). The Chorus tells Clytemnestra's dream: she bore a serpent, swaddled and nursed it, and it drew blood with the milk. Orestes reads it as his own vengeance (LB01-12; Q-022; the night's second dream, of Agamemnon's sceptre putting forth a shoot that shadowed Mycenae, is also told, EL01-16, EL01-22).
+  6. Orestes tells Electra to go inside and hide his plan. He will come to the palace with Pylades as travellers, speaking the Phocian tongue of Parnassus (LB01-13). Electra goes in; Orestes stays to pray at the grave.
+- **Chapter turn / outcome:** Brother and sister are reunited; the oracle and the dream turn Orestes from an exile into an avenger.
+- **Continuity & rule links:** T58.05–T58.06; LB01-02–LB01-13; OD03-07; Q-020, Q-022; C-035, C-037, C-038, C-039; `mycenae`, `athens` (the *Odyssey*'s last stated departure point on his return, Q-020).
+- **Setups / payoffs:** Pays off Ch. 8's question of Agamemnon's ghost about Orestes; seeds SP-09 (the oracle and robe) and SP-10 (the two dreams).
+- **Divine mediation:** Apollo's oracle is reported; the dream is interpreted; Apollo does not appear. No scene on Olympus.
+- **Canon basis / invented:** T58.05–T58.06; LB01-02–LB01-13; Q-020, Q-022; EL01-16, EL01-22. `Invented (Gap)`: the private reunion between brother and sister beyond the ritual lines, Orestes's interior struggle with the oracle, and the physical staging of the tomb.
+
+#### Chapter 12 — The False Message
+
+- **Target words:** 3,000
+- **Timeline stamp:** Year 18 after departure — the same day: Orestes at the palace of Mycenae (T58.07).
+- **POV character:** Orestes
+- **Graph route:** `mycenae`
+- **Chapter objective:** Orestes wants to get inside the palace and bring Aegisthus and Clytemnestra within reach.
+- **Core beats:**
+  1. Orestes and Pylades knock at the palace gate as travellers. A slave opens; Clytemnestra comes out and offers them hospitality (LB01-15).
+  2. Orestes says he is a Daulian man from Phocis going to Argos. He says a stranger told him that Strophius of Phocis reported "Orestes is no more", that his ashes lie in an urn, and that the family must decide whether to bring them home or leave him in exile (LB01-16). It is a lie.
+  3. Clytemnestra laments: her word tells the house's ruin. She says the news deserves hospitality, invites the strangers in, and says she will tell Aegisthus and take counsel (LB01-17).
+  4. Clytemnestra sends the nurse Kilissa with all speed to call Aegisthus to the strangers with a spear-armed guard. Kilissa weeps for the boy she nursed from birth. The Chorus tells her to summon Aegisthus alone and cheerfully, since the news is good (LB01-18).
+  5. Orestes stands inside his father's house and hears his mother mourn the son she believes dead. Pylades keeps him to the oracle and the plan; the women of the house wait for Aegisthus.
+  6. Aegisthus enters, having heard the report of Orestes's death, and goes inside to question the messenger (LB01-19).
+- **Chapter turn / outcome:** Clytemnestra and Aegisthus believe Orestes dead and have taken the disguised avenger into the palace.
+- **Continuity & rule links:** T58.07; LB01-15–LB01-19; C-036, C-037, C-039, C-042; `mycenae`.
+- **Setups / payoffs:** Pays off the tomb plan (SP-09); sets up the killings.
+- **Divine mediation:** None on the page; Apollo's oracle remains the command behind the act.
+- **Canon basis / invented:** T58.07; LB01-15–LB01-19. `Invented (Gap)`: Orestes's thoughts at the sound of his mother's grief, the physical staging of the palace threshold, and the silent exchange with Pylades.
+
+#### Chapter 13 — The Blood in the Palace
+
+- **Target words:** 3,000
+- **Timeline stamp:** Year 18 after departure — the same day: the killings at Mycenae (T58.08).
+- **POV character:** Orestes
+- **Graph route:** `mycenae`
+- **Chapter objective:** Orestes wants to kill Aegisthus and Clytemnestra and to survive the deed.
+- **Core beats:**
+  1. Aegisthus enters to question the messenger. Orestes kills him first (LB01-19–LB01-20; C-036).
+  2. A slave's cry, and Clytemnestra enters. She says, "We slew by craft and by like craft shall die," and calls for the axe that slew her lord of old (LB01-21).
+  3. Orestes turns on her. Clytemnestra bares her breast and pleads that she nursed him and asks him to fear to strike (LB01-22–LB01-23). Orestes hesitates and looks to Pylades.
+  4. Pylades reminds him of Apollo's oracle and his oath. Orestes kills Clytemnestra beside Aegisthus (LB01-23–LB01-24; C-036).
+  5. Orestes stands over them with the sword and the robe in which Agamemnon was trapped. He calls it the woven web that killed his father and says he is polluted (LB01-24–LB01-25).
+  6. Orestes sees the Furies gathering: Gorgon-like shapes, his mother's "hell-hounds," visible to him and not to the others (LB01-25–LB01-26; FU01-03). He turns and flees.
+- **Chapter turn / outcome:** Orestes has avenged his father and killed his mother; the blood-debt now owns him. **He flees toward Delphi.**
+- **Continuity & rule links:** T58.08; LB01-19–LB01-26; FU01-03; C-035, C-036, C-038, C-039; `mycenae`, `delphi` (flight begins).
+- **Setups / payoffs:** Pays off SP-09 and SP-10 (the oracle, the robe, the serpent dream); seeds SP-11 (the Furies' pursuit).
+- **Divine mediation:** The Furies are visible only to Orestes; Apollo's oracle is remembered, not seen. No scene on Olympus.
+- **Canon basis / invented:** T58.08; LB01-19–LB01-26; FU01-03. `Invented (Gap)`: the inner succession of resolve and horror, the physical texture of the palace, and the moment the Furies become visible to him.
+
+#### Chapter 14 — The Furies at Delphi
+
+- **Target words:** 3,100
+- **Timeline stamp:** Year 18 after departure — after the killings: flight to Delphi and Apollo's purification (T58.09–T58.10).
+- **POV character:** Orestes
+- **Graph route:** `mycenae` → [foot, time unstated] → `delphi`
+- **Chapter objective:** Orestes wants to escape the Furies, take refuge with Apollo, and learn what the god requires of him.
+- **Core beats:**
+  1. Orestes flees the Furies and reaches Apollo's shrine at Delphi as a suppliant, with a newly drawn bloody sword and an olive suppliant branch. He sees a band of sleeping Furies before the altar, Gorgon-like, and he clings to the altar (LB01-25–LB01-26; FU01-02–FU01-03).
+  2. Apollo appears with Hermes. He says he has not deserted Orestes and has subdued the Furies in sleep. He orders him to go to Pallas's city, cling to Athena's image, and await judgment there; Hermes will guide and guard him (FU01-04–FU01-05).
+  3. As they turn to go, the Furies stir and wake. Orestes sees the shape of his mother among them, and hears the Ghost of Clytemnestra complain that she is dishonoured among the dead and that the matricide is being taken from them (FU01-06). Apollo re-enters and orders the Furies out of his temple (FU01-07).
+  4. The Furies accuse Apollo: "Thine oracle bade this man slay his mother." Apollo answers that he commanded him to avenge his father's death. They dispute whether the mother's blood or the father's bond is the nearer claim (FU01-08).
+  5. Apollo purifies Orestes at his hearth with the blood of swine; Orestes is "atoned and purified by death of swine" (FU01-10; W-007). Apollo sends him to Athena at Athens; Hermes leads him.
+  6. Orestes leaves Delphi with the Furies behind him. He has been cleansed but not delivered; he must go to another god for judgment.
+- **Chapter turn / outcome:** Apollo's purification does not remove the Furies' pursuit; Orestes is sent to Athens to be tried.
+- **Continuity & rule links:** T58.09–T58.10; LB01-25–LB01-26; FU01-03–FU01-10; W-004, W-007; C-042 (the Oresteia's Delphi-to-Athens sequence is canonical); `mycenae`, `delphi`, `athens`.
+- **Setups / payoffs:** Seeds SP-11 (the trial at Athens and the Furies who will not be satisfied).
+- **Divine mediation:** Apollo, Hermes, and the Furies appear to Orestes; the Ghost of Clytemnestra is perceived by him in the sanctuary. No scene on Olympus.
+- **Canon basis / invented:** T58.09–T58.10; LB01-25–LB01-26; FU01-03–FU01-10. `Invented (Gap)`: the sensory experience of the Furies' sleep and waking, Orestes's reaction to his mother's ghost, and the flight to Delphi.
+
+#### Chapter 15 — The Hill of Ares
+
+- **Target words:** 3,000
+- **Timeline stamp:** Year 18 after departure — after Delphi: the trial at Athens (T58.11–T58.12).
+- **POV character:** Orestes
+- **Graph route:** `delphi` → [foot, time unstated] → `athens`
+- **Chapter objective:** Orestes wants Athena's judgment and to survive the Furies' charge.
+- **Core beats:**
+  1. At Athens Orestes clings to Athena's image on the Acropolis. He says he has roamed many lands and come at last to her fane. His bloodstain is fading; he was purified at Apollo's hearth by the blood of swine (FU01-09–FU01-10).
+  2. The Furies enter, tracking him like a hound after a wounded fawn. They sing their binding hymn and swear that a mother's blood cannot be gathered up without atonement in the killer's own blood (FU01-11).
+  3. Athena enters from the land of Scamander in Troad, where the Achaean leaders gave her land. She asks who the Furies and the suppliant are. She says the case is too great for mortal judgment and she herself is forbidden to decide it alone; she cannot simply banish the Furies, whose anger would poison the land (FU01-12–FU01-13).
+  4. Athena brings in twelve Athenian citizens as judges and establishes a court on Ares' Hill, the Areopagus (FU01-14; FU01-18). Apollo stands as witness for Orestes, who is his suppliant. Orestes confesses: "I slew her. I deny no word hereof," and "Drawn sword in hand, I gashed her neck" (FU01-15). Apollo describes Clytemnestra's robe trap and killing of Agamemnon and argues the father's part in generation (FU01-16–FU01-17).
+  5. The judges vote. Athena says her final vote is hers and gives it to Orestes; she announces that half the votes condemn and half set him free. Orestes is acquitted (FU01-19–FU01-20).
+  6. The Furies threaten to blight Athens. Athena persuades them to accept a sanctuary under the Areopagus and honour as gracious powers (FU01-22–FU01-24). Orestes thanks Athena, Apollo, and Zeus, calls himself "Argive once again", vows that no Argive chieftain will ever attack Athens, and leaves with Apollo (FU01-21).
+- **Chapter turn / outcome:** Orestes is judged and acquitted, and Athens founds a court; but the Furies are given a place, not destroyed, and some will not accept the verdict. **Midpoint reversal.**
+- **Continuity & rule links:** T58.11–T58.12; FU01-09–FU01-24; W-004, W-007; C-040, C-042, C-043, C-044; `delphi`, `athens`, `mycenae`.
+- **Setups / payoffs:** Pays off Apollo's purification by trial; seeds SP-11 (the unconvinced Furies).
+- **Divine mediation:** Athena, Apollo, and the Furies are all perceived by Orestes in the court; the vote is public. No scene on Olympus.
+- **Canon basis / invented:** T58.11–T58.12; FU01-09–FU01-24. `Invented (Gap)`: Orestes's thoughts while the judges vote, the faces of the citizens, and the sensory staging of the Acropolis and Areopagus.
+
+#### Chapter 16 — The Second Oracle
+
+- **Target words:** 2,900
+- **Timeline stamp:** Year 18 after departure — after the trial; timing unstated. Menelaus has come home to Sparta (T58.13 begins; T59).
+- **POV character:** Orestes
+- **Graph route:** `athens` → [foot, time unstated] → `delphi` → [ship, time unstated] → `tauris` *(Apollo speaks at Delphi; IT01-06 has Orestes say they sailed from Argolis, recorded in the `delphi -> tauris` edge note)*
+- **Chapter objective:** Orestes wants to escape the Furies who reject the verdict and obey Apollo's new oracle.
+- **Core beats:**
+  1. Although the court acquitted him, some of the Furies did not accept the judgment and still pursue him. Orestes goes to Phoebus's house at Delphi again (IT01-35–IT01-36; Q-021).
+  2. Apollo's oracle commands him to seize the heaven-fallen image of Artemis at the Taurian citadel and bring it to Attic soil (IT01-36–IT01-37; W-004).
+  3. On the road and at the shrine he hears that Menelaus has come home to Sparta with Helen after nearly eight years, and that Hermione is betrothed to Neoptolemus. The House of Atreus will have no help from that house. (T59; OD03-07; OD04-01–OD04-02; OD04-10; RET-10; C-043, C-044.)
+  4. Orestes and Pylades sail with a fifty-oared ship and crew, past the Symplegades to the Taurian coast. He sees the temple and altar where Greek blood is shed (IT01-06–IT01-07; IT01-63).
+  5. Madness falls on Orestes: the Furies drive him to attack the Taurian herds; the herdsmen gather and stone him until he falls; Pylades wipes the foam from his lips and tends him; they are bound and brought toward the temple (IT01-12–IT01-14; IT01-17).
+- **Chapter turn / outcome:** The oracle sends Orestes to steal Artemis's image to end his madness; he lands as a sacrificial victim, not knowing that the priestess is his sister.
+- **Continuity & rule links:** T58.13, T59; IT01-06–IT01-14, IT01-34–IT01-36; OD03-07, OD04-01–OD04-02, OD04-10; RET-10; Q-021; C-043, C-044; `athens`, `delphi`, `tauris`, `sparta`.
+- **Setups / payoffs:** Seeds SP-12 (Iphigeneia at Tauris).
+- **Divine mediation:** The oracle is heard at Delphi; the madness is experienced by Orestes; the Furies are seen only by him.
+- **Canon basis / invented:** T58.13, T59; IT01-06–IT01-14, IT01-34–IT01-36; OD03-07, OD04-01–OD04-02, OD04-10. `Invented (Gap)`: the report of Menelaus's return as a road-hearing, the private exchange between Orestes and Pylades before sailing, and Orestes's experience of the madness.
+
+#### Chapter 17 — The Image of Artemis
+
+- **Target words:** 3,100
+- **Timeline stamp:** Year 18 after departure, after the trial — timing unstated; one day at Tauris and the escape (T58.13–T58.14).
+- **POV character:** Orestes
+- **Graph route:** `tauris` → [ship, time unstated] → `athens` → [foot, time unstated] → `mycenae` *(the image is established at Halae in Attica; Orestes afterward returns to his father's house, C-040)*
+- **Chapter objective:** Orestes wants to learn who the priestess is, take the image, and escape with his sister.
+- **Core beats:**
+  1. Brought bound to the temple, Orestes is questioned by the priestess. He says he is from Argos, that Troy has fallen, that Helen is in Sparta with Menelaus, that Calchas is dead, that Odysseus is alive but not yet home, and that Agamemnon was killed by his own wife (IT01-17–IT01-21).
+  2. Iphigeneia, eldest daughter of Agamemnon and Clytemnestra, has been Artemis's priestess among the Tauri since Artemis substituted a stag at Aulis (CYP-28; IT01-01–IT01-04; C-045). She has a tablet she wants carried to Orestes and gives it to Pylades. She dictates: "To Orestes, Agamemnon's son, she that was slain at Aulis yet lives, Iphigeneia." On hearing the name Orestes she demands proof (IT01-28–IT01-31).
+  3. Orestes gives the tokens: the story of the Golden Lamb that Electra wove, the lustral water their mother gave at Aulis, her hair sent as a dying gift, and Pelops's ancient spear (IT01-32; Q-006). Brother and sister embrace. Orestes tells her of the trial at Athens, the equal votes, the Furies who accepted and those who did not, and the second oracle (IT01-32–IT01-37).
+  4. Iphigeneia forms the plan: she tells Thoas that Orestes is a matricide and that both he and the image need purification in the sea. She carries the image out of the temple; Orestes and Pylades follow bound; the Greek crew waits at the shore (IT01-39–IT01-46; IT01-50).
+  5. Taurians pursue and fight the Greek crew; Orestes and Pylades drive them back; a squall drives the ship back; Thoas orders the pursuit (IT01-50–IT01-55).
+  6. Athena appears in blasting light and thunder and stops Thoas. She commands the image to be established at Halae in Attica with the Artemis Tauropole festival, assigns Iphigeneia as Key-bearer at Brauron, frees the captive Greek women, and sends north winds to carry Orestes to Athens (IT01-56–IT01-61). Under C-045 and CYP-28, Iphigeneia remains the immortal maiden of Aulis; the play's word of mortal death and burial at Brauron is a Tier 3 variant and is not staged. Thoas yields. Orestes returns to Mycenae and to his father's house (C-040; T58.12).
+- **Chapter turn / outcome:** Orestes is judged and cleansed, recovers his sister and the image, and returns to Mycenae; the House of Atreus survives under a judgment it did not earn and cannot forget.
+- **Continuity & rule links:** T58.13–T58.14; IT01-01–IT01-04, IT01-17–IT01-61; Q-006, Q-021; C-040, C-045; OD03-07; `tauris`, `athens`, `mycenae`.
+- **Setups / payoffs:** Pays off SP-11 (the trial and the remaining Furies), SP-12 (Iphigeneia's Aulis substitution), and Book 1 SP-03 (the false marriage and substitution).
+- **Divine mediation:** Athena appears in thunder and light to Orestes and the Taurians; Artemis's image is carried by Iphigeneia; no divine POV.
+- **Canon basis / invented:** T58.13–T58.14; IT01-01–IT01-04, IT01-17–IT01-61; Q-006, Q-021; C-040, C-045. `Invented (Gap)`: Orestes's private recognition of his sister, the reunion beyond the lines, and the final scene of his return to Mycenae.
+
+#### Chapter 18 — The Loom Is Cut
+
+- **Target words:** 2,900
+- **Timeline stamp:** Year 20 after departure — dawn, the assembly, and night (T60.10).
+- **POV character:** Penelope
+- **Graph route:** `ithaca` *(Telemachus's sailing `ithaca` → [ship, 1 night] → `pylos` is offstage to Penelope; she does not witness it here)*
+- **Chapter objective:** Penelope wants news of Odysseus and to preserve the house; she must face the exposure of her web and the end of her long delay.
+- **Core beats:**
+  1. Year 20. A stranger is in the hall: Mentes son of Anchialus, chief of the Taphians, welcomed by Telemachus. Penelope hears of the visitor from the women of the house (OD01-05).
+  2. Phemius sings of the return from Troy and the ills Athena laid on the Achaeans. Penelope comes down veiled with two handmaids and asks him to stop. Telemachus rebukes her, saying that bards do not make the ills they sing and that speech is a man's matter; he tells her to go back to her loom. She goes up and mourns, and sleep falls on her eyes (OD01-08).
+  3. In the assembly Telemachus complains of the suitors. Antinous blames Penelope: for three years and close on four she wove Laertes's great pall by day and unpicked it by night; a maid revealed her, the suitors caught her, and they forced her to finish it. He demands she be sent back to Icarius to be married (OD02-02–OD02-03).
+  4. Halitherses reads the omen of two eagles: Odysseus is near and will bring destruction. He recalls that he foretold Odysseus would come home in the twentieth year, after losing all his men, and no one would know him. Eurymachus rejects the omen and says Odysseus is dead far away (OD02-04–OD02-05).
+  5. Telemachus refuses to drive his mother from his father's house; he asks the assembly for a ship and twenty men to go to Pylos and Sparta for news. Mentor rebukes the assembly for letting the suitors waste the estate; Leocritus breaks it up (OD02-05).
+  6. Penelope hears the assembly's words from the women of the house. Her web is known; her delay is over. That night Telemachus secretly has Euryclea draw off wine and barley meal and swears her to silence; Athena takes his shape to find a crew and a ship (OD02-06–OD02-07). Penelope, who does not know he will sail, sits by the finished web and understands that the house can no longer be protected by the loom.
+- **Chapter turn / outcome:** Penelope's web is exposed before the assembly, ending her three-year delay; Telemachus takes the house's cause into his own hands and prepares to sail without her knowledge.
+- **Continuity & rule links:** T60.10; OD01-04–OD01-08, OD02-01–OD02-07; `ithaca`, `pylos` (offstage); C-033 (Telemachus is her only son).
+- **Setups / payoffs:** Pays off SP-13 (the web is discovered); sets up the bow contest and the suitors' final pressure.
+- **Divine mediation:** Athena's visit as Mentes and the sleep she brings on Penelope (OD01-04–OD01-08) are perceived by Penelope only as a stranger in the hall and her own sudden sleep; Athena's council and Hermes's errand to Calypso are offstage and not staged. No scene on Olympus.
+- **Canon basis / invented:** T60.10; OD01-04–OD01-08, OD02-01–OD02-07. `Invented (Gap)`: Penelope's private reaction to the assembly report, the moment she sees the finished web, and her observation of Telemachus's changed demeanor; Telemachus's sailing itself is kept offstage from her until Ch. 20.
+
+#### Chapter 19 — Calypso's Release
+
+- **Target words:** 3,000
+- **Timeline stamp:** Year 20 after departure — Calypso's release; the twentieth day to Scheria (T60.09, T60.13).
+- **POV character:** Odysseus
+- **Graph route:** `ogygia` → [raft, then swimming; 20 days] → `scheria`
+- **Chapter objective:** Odysseus wants to leave Ogygia despite Calypso's offer and survive the sea to land.
+- **Core beats:**
+  1. In the eighth year of Ogygia, Calypso tells Odysseus that Hermes has come with Zeus's decree: she must let him go. She complains that the gods are jealous when goddesses love mortal men, citing Dawn and Orion and Demeter and Iasion. She says she found him astride a keel after Zeus's bolt killed his crew, and that she had meant to make him immortal (OD05-01–OD05-02).
+  2. Calypso tells Odysseus to build a raft; he suspects her and demands an oath, and she swears by the waters of the Styx (OD05-03). She offers him immortality and eternal youth and compares herself with Penelope. He answers that Penelope is mortal and less beautiful, but he longs for home and will endure whatever a god sends. He refuses immortality (OD05-04; Q-007).
+  3. He cuts twenty trees and completes the raft in four days; on the fifth Calypso sends him off with bread, wine, water, clothes, and a fair warm wind. He steers by the Pleiads, Boötes, and the Bear; he sails seventeen days and sees the Phaeacian mountains on the eighteenth (OD05-05).
+  4. Poseidon, returning from the Ethiopians, sees him near Phaeacia and raises a storm from all four winds. The raft is damaged. Ino, daughter of Cadmus, also called Leucothea, gives him her enchanted veil and tells him to swim to the Phaeacian coast and throw the veil back into the sea (OD05-06).
+  5. A huge wave breaks the raft; he puts on the veil and swims. Athena stills all the winds but one and raises a north breeze. After two days and two nights he sees land on the third, is battered on the rocks, prays to a river god who calms the stream, throws the veil back, and covers himself with leaves under two olive shoots. Athena sheds sleep on his eyes (OD05-07; OD06-04: the twentieth day).
+- **Chapter turn / outcome:** Having refused immortality for Penelope, Odysseus reaches Scheria with nothing and must depend on strangers.
+- **Continuity & rule links:** T60.09, T60.13; OD05-01–OD05-07; OD06-04; Q-007; W-001, W-002; `ogygia`, `scheria`.
+- **Setups / payoffs:** Pays off the seven years with Calypso; seeds SP-08 (the refusal of immortality, to be echoed in Ch. 30).
+- **Divine mediation:** Hermes's decree is reported by Calypso; Athena's north breeze and sleep are perceived by Odysseus as weather and weariness; Ino appears to him and gives the veil. No scene on Olympus.
+- **Canon basis / invented:** T60.09, T60.13; OD05-01–OD05-07; OD06-04. `Invented (Gap)`: Odysseus's thoughts on Penelope and on the seven lost years, and the sensory detail of the raft and the final swim.
+
+#### Chapter 20 — The Suitors' Ambush
+
+- **Target words:** 2,900
+- **Timeline stamp:** Year 20 after departure — while Telemachus sails to Pylos and Sparta (T60.11–T60.12; Penelope's strand).
+- **POV character:** Penelope
+- **Graph route:** `ithaca`
+- **Chapter objective:** Penelope wants to protect Telemachus and hold the house when she learns that he is gone.
+- **Core beats:**
+  1. Noemon son of Phronius asks Antinous when Telemachus will return, because he lent him a ship. Antinous and Eurymachus realize Telemachus has sailed and plot to ambush him in the strait between Ithaca and Samos with twenty men (OD04-11).
+  2. Medon the servant overhears the plot and tells Penelope. She weeps; Euryclea admits she knew of the voyage; Penelope prays to Athena (OD04-12).
+  3. Athena sends a phantom in the likeness of Penelope's sister Iphthime, daughter of Icarius and wife of Eumelus in Pherae. Penelope asks whether Odysseus is alive. The phantom refuses to answer that question, but tells her Telemachus's prayers are heard and tells her to take heart (OD04-12).
+  4. The suitors launch a ship with twenty men and wait at Asteris, a rocky islet with harbours on both sides between Ithaca and Samos (OD04-12).
+  5. Penelope stays in the palace with the women. She has no news from Pylos or Sparta and no way to warn her son. Day passes into night in waiting.
+- **Chapter turn / outcome:** Husband missing, son gone, the suitors sailing to kill Telemachus, and the gods refuse to tell Penelope whether Odysseus lives. **All Is Lost.**
+- **Continuity & rule links:** T60.11–T60.12 (Penelope's strand); OD04-11–OD04-12; `ithaca`, `pylos`, `sparta`.
+- **Setups / payoffs:** Raises the stakes of the Ithaca strand; sets up Telemachus's return in Ch. 22 and her relief in Ch. 23.
+- **Divine mediation:** Athena's phantom of Iphthime appears to Penelope in her sleep; no scene on Olympus.
+- **Canon basis / invented:** T60.11–T60.12; OD04-11–OD04-12. `Invented (Gap)`: Penelope's vigil, her exchanges with Euryclea beyond the lines, and her private fear that she has lost both husband and son.
+
+#### Chapter 21 — The Palace of Alcinous
+
+- **Target words:** 3,000
+- **Timeline stamp:** Year 20 after departure — Scheria: from Nausicaa to the sleeping voyage and waking on Ithaca (T60.13–T60.14).
+- **POV character:** Odysseus
+- **Graph route:** `scheria` → [ship, overnight] → `ithaca`
+- **Chapter objective:** Odysseus wants to win the Phaeacians' help and get home.
+- **Core beats:**
+  1. Nausicaa finds him at the washing cisterns; he supplicates her from a distance. She gives him clothes and food and tells him to go to Alcinous's palace and clasp Arete's knees first (OD06-01–OD06-06). At the palace Athena hides him in mist and leads him; he clasps Arete's knees, the mist falls away, and Alcinous gives him a seat and food (OD07-01–OD07-05).
+  2. Arete recognizes her own weaving in his clothes and asks who he is; he tells of Ogygia, the wreck, and Nausicaa (OD07-06). Alcinous promises an escort and offers him Nausicaa in marriage; Odysseus accepts the escort and excuses the marriage. The Phaeacian ships steer themselves and need no pilots (OD07-07; OD08-08).
+  3. At the games Odysseus throws the discus farther than all; Euryalus apologizes and gives him a bronze sword with a silver hilt and ivory scabbard. Twelve chiefs and Alcinous give cloaks, shirts, and gold; Arete packs the chest, and Odysseus seals it with the bond Circe taught him (OD08-03–OD08-06).
+  4. Demodocus sings the quarrel of Odysseus and Achilles, then the net of Ares and Aphrodite, then the Wooden Horse and the sack. Odysseus weeps and hides his face. At last he tells Alcinous and the company that he is Ulysses son of Laertes, and tells them of his wanderings (OD08-01–OD08-08; OD09-01).
+  5. Alcinous and the chiefs add more gifts. Odysseus bids farewell to Arete and Alcinous. The Phaeacians carry him asleep in their self-steering ship to Ithaca's harbour of Phorcys and lay him on the sand with his gifts beside an olive tree (OD13-01–OD13-03).
+  6. Odysseus wakes in fog and does not know Ithaca (OD13-05). Athena appears as a young shepherd and tells him where he is. She tells him Poseidon has turned the returning Phaeacian ship to stone and the Phaeacians will cease escorting strangers (OD13-04, reported). She hides his treasure in the cave of the Naiads, disguises him as an old beggar, says the suitors have lorded it in his house these three years, and sends him to the swineherd Eumaeus while she goes to Sparta to fetch Telemachus (OD13-06–OD13-08).
+- **Chapter turn / outcome:** Odysseus is home at last, but disguised as a beggar and unknown, while his house is occupied.
+- **Continuity & rule links:** T60.13–T60.14; OD06-01–OD06-06, OD07-01–OD07-07, OD08-01–OD08-08, OD09-01, OD13-01–OD13-08; W-001, W-002; `scheria`, `ithaca`.
+- **Setups / payoffs:** Pays off the Phaeacian strand; seeds the beggar disguise, the bow contest, Eumaeus's loyalty, and Telemachus's return.
+- **Divine mediation:** Athena's mist, disguise, and report of Poseidon's ship-to-stone are perceived by Odysseus; no scene on Olympus.
+- **Canon basis / invented:** T60.13–T60.14; OD06-01–OD06-06, OD07-01–OD07-07, OD08-01–OD08-08, OD09-01, OD13-01–OD13-08. `Invented (Gap)`: Odysseus's thoughts on first seeing Ithaca, the texture of the Phaeacian hospitality, and the private moment of his disguise.
+
+#### Chapter 22 — The Swineherd's Hut
+
+- **Target words:** 3,100
+- **Timeline stamp:** Year 20 after departure — the days at Eumaeus's hut; Telemachus's return from Pylos and Sparta (T60.15).
+- **POV character:** Odysseus
+- **Graph route:** `ithaca` *(from the harbour of Phorcys to Eumaeus's hut in the country)*
+- **Chapter objective:** Odysseus wants to test Eumaeus, wait for Telemachus, reveal himself to his son, and plan the destruction of the suitors.
+- **Core beats:**
+  1. Odysseus reaches Eumaeus's hut; four fierce hounds rush at him and Eumaeus drives them off. Eumaeus says strangers and beggars come from Zeus, laments his lost master, and curses Helen's race, saying she has been the death of many good men (OD14-01). Odysseus tells a false Cretan tale and swears that Odysseus will return this year; Eumaeus says tramps keep coming to Penelope with lies (OD14-03–OD14-05). They sacrifice a five-year-old boar; Eumaeus gives Odysseus the best portions and honors Hermes and the nymphs (OD14-06).
+  2. On a stormy night Odysseus tells a story of taking a cloak before Troy; Eumaeus gives him a warm bed and a spare cloak and sleeps outside with the pigs, sword, goatskin, and javelin (OD14-07).
+  3. Meanwhile Telemachus leaves Sparta, returns via Pylos with Theoclymenus, reaches Ithaca at dawn, and takes the road to the swineherd's homestead (OD15-01–OD15-10). Eumaeus tells Telemachus that Penelope still weeps for Odysseus (OD16-01). Telemachus asks about the stranger and fears he is too young and unprotected to bring him into the house; Odysseus offers to fight the suitors rather than see them ill-treated (OD16-02).
+  4. Athena appears in the form of a woman; Telemachus does not see her. She touches Odysseus with her golden wand: clean shirt and cloak, younger, dark beard. Odysseus tells Telemachus, "I am your father," and that he has come home in the twentieth year. They embrace and weep (OD16-03–OD16-04).
+  5. Telemachus counts the suitors: fifty-two chosen men from Dulichium with six servants, twenty-four from Same, twenty from Zacynthus, twelve from Ithaca, with Medon, a bard, and two carvers. Odysseus says Athena and Zeus will be enough (OD16-05).
+  6. Odysseus lays the plan: Telemachus returns to town tomorrow; Eumaeus brings Odysseus disguised as a beggar; Telemachus must not interfere when the suitors abuse him; Telemachus must collect all the armour in the house into the storeroom, keeping a sword and spear for each of them and two oxhide shields, and tell no one—not Laertes, Eumaeus, the servants, or Penelope; he must test the women first. Telemachus agrees (OD16-06).
+- **Chapter turn / outcome:** Father and son are reunited; the house is now a trap to be sprung from within.
+- **Continuity & rule links:** T60.15; OD14-01–OD14-07, OD15-01–OD15-10, OD16-01–OD16-06; `ithaca`, `pylos`, `sparta`; W-001; C-033 (Telemachus the only son).
+- **Setups / payoffs:** Pays off Athena's promise to fetch Telemachus (Ch. 21); seeds the hidden armour and the bow contest.
+- **Divine mediation:** Athena appears with the golden wand to restore Odysseus's appearance, seen by Odysseus, Telemachus, and the dogs; no scene on Olympus.
+- **Canon basis / invented:** T60.15; OD14-01–OD14-07, OD15-01–OD15-10, OD16-01–OD16-06. `Invented (Gap)`: the private father-son conversation, Odysseus's thoughts on seeing Telemachus grown, and the sensory texture of the hut.
+
+#### Chapter 23 — The Beggar in the Hall
+
+- **Target words:** 3,100
+- **Timeline stamp:** Year 20 after departure — the next day through evening (T60.16–T60.17).
+- **POV character:** Penelope
+- **Graph route:** `ithaca`
+- **Chapter objective:** Penelope wants to protect Telemachus and the house, and to find out whether the beggar brings any truth about Odysseus.
+- **Core beats:**
+  1. Telemachus returns to the palace and Penelope greets him. He tells her that Nestor had no news and that Menelaus reported Odysseus held by Calypso. Theoclymenus declares that Odysseus is now in Ithaca and preparing a reckoning for the suitors; Penelope hopes he speaks true (OD17-01–OD17-03).
+  2. The suitors plot to kill Telemachus on his farm or on the road; Amphinomus advises consulting the gods first; they return to feast. Medon tells Penelope; she comes out veiled and rebukes Antinous; Eurymachus reassures her deceitfully; she goes upstairs (OD16-07–OD16-08).
+  3. Odysseus and Eumaeus come to town. Melanthius insults and kicks the beggar. At the palace Argos, Odysseus's old dog, recognizes him and dies. Odysseus begs from the suitors; Antinous throws a footstool at his shoulder. Penelope hears of it and asks Eumaeus to bring the stranger to her, then waits until evening (OD17-04–OD17-08).
+  4. In the hall the beggar knocks down Irus, the beggar who tried to drive him from his own doorway. Athena puts it into Penelope's mind to show herself to the suitors; she comes down, rebukes them for wasting the estate, receives their gifts, and returns upstairs (OD18-01–OD18-05).
+  5. Evening interview: Penelope tells the stranger of the suitors and of her web (OD19-03). He tells a Cretan tale and says Odysseus is alive, among the Thesprotians, and will return this year. He describes the clothes Odysseus wore when he left: a purple wool mantle, a gold brooch showing a dog holding a spotted fawn, a shirt like an onion skin, and the servant Eurybates. Penelope weeps, recognizing what she had made (OD19-04–OD19-05).
+  6. Euryclea washes the beggar's feet and recognizes the boar scar on his leg. She drops his foot in joy; Odysseus warns her to be silent; Athena turns Penelope's mind aside so that she does not see it (OD19-06–OD19-07). Penelope tells him her dream: twenty geese fed at a trough; an eagle killed them all and said in a human voice, "The geese are the suitors, and I am no longer an eagle, but your own husband." Odysseus interprets the dream as the suitors' death. She says she will hold a contest tomorrow: whoever strings Odysseus's bow and shoots through all twelve axes will marry her. Odysseus says Odysseus will return before that (OD19-08).
+- **Chapter turn / outcome:** Penelope chooses the bow contest as a test and an end to waiting, not knowing that the beggar is Odysseus.
+- **Continuity & rule links:** T60.16–T60.17; OD16-07–OD16-08, OD17-01–OD17-08, OD18-01–OD18-05, OD19-01–OD19-08; C-033; `ithaca`.
+- **Setups / payoffs:** Seeds SP-14 (the bow contest); demonstrates the information gap: Euryclea knows Odysseus is home, but Penelope does not.
+- **Divine mediation:** Athena's touch on Penelope's mind (so she does not see the recognition) is rendered as Penelope's sudden distraction; no scene on Olympus.
+- **Canon basis / invented:** T60.16–T60.17; OD16-07–OD16-08, OD17-01–OD17-08, OD18-01–OD18-05, OD19-01–OD19-08. `Invented (Gap)`: Penelope's interior responses to the beggar's description and dream, and the domestic texture of the interview.
+
+#### Chapter 24 — The Bow
+
+- **Target words:** 3,100
+- **Timeline stamp:** Year 20 after departure — dawn through the stringing of the bow (T60.18).
+- **POV character:** Odysseus
+- **Graph route:** `ithaca`
+- **Chapter objective:** Odysseus wants to get the bow into his hands and test himself before the suitors.
+- **Core beats:**
+  1. At dawn Odysseus lies awake in the cloister, watching the maids and fearing how to kill so many suitors and escape their avengers. Athena comes in a woman's likeness, promises help, says even fifty bands of men could not keep him back, and sheds sleep on his eyes (OD20-01). Penelope wakes weeping from a dream of Odysseus beside her, prays to Artemis, and dawn comes (OD20-02).
+  2. Odysseus prays to Zeus for a sign. Zeus thunders from the clear sky. Inside, a miller-woman hears it and prays that this be the last day the suitors dine in Odysseus's house (OD20-03).
+  3. Euryclea and the maids clean the hall. Eumaeus brings pigs; Melanthius brings goats and insults Odysseus; Philoetius the stockman arrives with a barren heifer and says the stranger reminds him of Odysseus. Odysseus swears that Odysseus will return before Philoetius leaves (OD20-04).
+  4. Telemachus seats Odysseus in the cloister with an equal portion and a gold cup. Ctesippus throws an ox's foot at Odysseus; Odysseus dodges it; Telemachus threatens Ctesippus with his spear (OD20-05–OD20-06). Athena makes the suitors laugh uncontrollably; their meat is smeared with blood and their eyes fill with tears. Theoclymenus sees darkness and ghosts over them, warns them, and leaves; they laugh at him (OD20-07).
+  5. Penelope brings out Odysseus's bow, given him by Iphitus, and announces the contest: whoever strings it and shoots an arrow through all twelve axes will marry her and leave Odysseus's house (OD21-01–OD21-02). Telemachus sets the axes, tries the bow three times, fails on the fourth, and invites the suitors. Leiodes and all the suitors fail; Antinous proposes deferring the contest to Apollo's feast (OD21-03–OD21-06).
+  6. Odysseus asks to try. Antinous threatens him; Penelope says let him; Telemachus sends her upstairs, saying this bow is a man's matter, and Athena gives her sleep (OD21-07–OD21-08). Outside Odysseus reveals himself to Eumaeus and Philoetius, shows the boar scar, promises them wives, houses, and lands, and tells them to shut the doors (OD21-05). Eumaeus gives him the bow; Euryclea locks the women in; Philoetius fastens the gates (OD21-09). Odysseus strings the bow as easily as a bard strings his lyre; Zeus thunders; he shoots through every handle-hole of the twelve axes. Telemachus girds on his sword and takes up his spear beside his father (OD21-10).
+- **Chapter turn / outcome:** Odysseus wins the contest and reveals himself to his loyal servants; the suitors are shut in, and the slaughter can begin.
+- **Continuity & rule links:** T60.18; OD20-01–OD20-07, OD21-01–OD21-10; W-005; `ithaca`.
+- **Setups / payoffs:** Pays off SP-14 (the bow contest); pays off the scar (Ch. 23) and Eumaeus's and Philoetius's loyalty.
+- **Divine mediation:** Athena's sleep and the thunder of Zeus are perceived by Odysseus and the company; no scene on Olympus.
+- **Canon basis / invented:** T60.18; OD20-01–OD20-07, OD21-01–OD21-10. `Invented (Gap)`: Odysseus's private thoughts in the sleepless dawn and the physical sequence of stringing the bow.
+
+#### Chapter 25 — The Killing of the Suitors
+
+- **Target words:** 3,000
+- **Timeline stamp:** Year 20 after departure — the same day (T60.19).
+- **POV character:** Odysseus
+- **Graph route:** `ithaca`
+- **Chapter objective:** Odysseus wants to kill the suitors, spare the innocent, and cleanse his house.
+- **Core beats:**
+  1. Odysseus tears off his rags, leaps onto the pavement with bow and quiver, and shoots Antinous in the throat while he holds a gold cup. The suitors think it an accident and rebuke him. He declares that he has returned from Troy, that they have wasted his substance, forced his women servants, and wooed his wife while he was alive (OD22-01).
+  2. Eurymachus says that if he is Odysseus their guilt is just, blames Antinous, and offers restitution. Odysseus refuses. Eurymachus draws his sword and rushes; Odysseus shoots him in the breast; Telemachus kills Amphinomus with his spear (OD22-02). Telemachus fetches four shields, eight spears, and four helmets, and arms Eumaeus and Philoetius (OD22-03).
+  3. Melanthius slips through the storeroom and brings out armour for the suitors. Eumaeus and Philoetius catch him, bind him, and hang him by a rope from a pillar (OD22-04). Athena comes as Mentor, scolds Odysseus for holding back, then perches as a swallow and does not give him full victory until he and his son have proved themselves (OD22-05).
+  4. The suitors' first volleys miss by Athena's will. Odysseus, Telemachus, Eumaeus, and Philoetius kill them in the hall (OD22-06). Leiodes the sacrificing priest pleads and is killed. Phemius the minstrel supplicates Odysseus; Medon emerges from hiding under a newly flayed heifer's hide; Telemachus asks that they be spared, and Odysseus sends them out into the courtyard alive (OD22-07).
+  5. Euryclea says there are fifty women servants, twelve of whom have been disloyal. Odysseus makes the twelve carry out the dead and clean the cloisters; Telemachus hangs them with a ship's cable. Melanthius is brought out and killed; his body is given to the dogs (OD22-08; kept off the page in its detail and rendered through consequence).
+  6. Odysseus purifies the cloisters and courts with sulphur and fire (OD22-08; W-007). Euryclea is sent to Penelope. The hall is clean; the house has no suitors left.
+- **Chapter turn / outcome:** The suitors are dead and the house is cleansed; Odysseus must now face Penelope.
+- **Continuity & rule links:** T60.19; OD22-01–OD22-08; W-005, W-007; `ithaca`.
+- **Setups / payoffs:** Pays off SP-06 (the suitors in his house) and the bow contest; demonstrates that Athena helps but requires his own effort.
+- **Divine mediation:** Athena as Mentor is seen by Odysseus; her aegis-like protection is perceived as the suitors' missed volleys; no scene on Olympus.
+- **Canon basis / invented:** T60.19; OD22-01–OD22-08. `Invented (Gap)`: Odysseus's interior state during the killing, the brief exchange with Telemachus, and the sensory aftermath; violence is rendered through consequence and aftermath, not graphic detail.
+
+#### Chapter 26 — The Bed and the Peace
+
+- **Target words:** 2,900
+- **Timeline stamp:** Year 20 after departure — the evening after the slaughter and the following day (T60.20).
+- **POV character:** Penelope
+- **Graph route:** `ithaca`
+- **Chapter objective:** Penelope wants to know whether the stranger is truly Odysseus; once she knows, she wants to survive the suitors' kinsmen and the aftermath.
+- **Core beats:**
+  1. Euryclea tells Penelope that Odysseus has returned and killed the suitors. Penelope thinks she is mad; Euryclea says the stranger was Odysseus, that Telemachus knew, and speaks of the scar (OD23-01). Penelope comes down and sits opposite Odysseus in silence. Telemachus reproaches her for not welcoming her husband after twenty years; Penelope says that if he is truly Odysseus there are tokens they alone know (OD23-01).
+  2. Odysseus tells Telemachus to prepare an escape and to let Phemius play a dance tune, so that people outside think a wedding is going on. Eurynome bathes and anoints Odysseus; Athena makes him taller and stronger, with hyacinth-like curls. He sits opposite Penelope and says her heart is hard (OD23-02–OD23-03).
+  3. Penelope tests him: she tells Euryclea to move his bed out of the bedchamber. Odysseus, angry, describes the bed he built around a living olive tree: a chamber of stone walls and roof, the top boughs cut, the stump shaped as a bedpost, inlaid with gold and silver, stretched with crimson leather. No one could move it unless a god helped (OD23-03–OD23-04). Penelope recognizes the sign, embraces him, and says she feared a deceiver; she speaks of Helen's folly (OD23-04).
+  4. That night Odysseus tells her of Teiresias's command to carry an oar inland and sacrifice, and of his foretelling a gentle death from the sea; Penelope hopes for a happier old age (OD23-05). They go to bed; Penelope tells him of her sufferings, and Odysseus recounts all his wanderings in order (OD23-06).
+  5. At dawn Odysseus tells Penelope to stay upstairs. He arms Telemachus, Eumaeus, and Philoetius; Athena hides them in darkness and leads them out of town to Laertes's farm (OD23-06).
+  6. Later, Telemachus sends word to Penelope of what happened at the farm: Odysseus revealed himself to Laertes by the boar scar and by the trees Laertes had given him; the Ithacans, led by Eupeithes, came armed; Laertes killed Eupeithes; Zeus sent a thunderbolt; Athena in Mentor's form made a covenant of peace between Odysseus and the Ithacans (OD24-06–OD24-10). Penelope remains in the palace, knowing the peace is a covenant and not a forgetting.
+- **Chapter turn / outcome:** Penelope recognizes Odysseus; the house is restored by a covenant that depends on Athena and on the suitors' kin keeping it.
+- **Continuity & rule links:** T60.20; OD23-01–OD23-06, OD24-06–OD24-10; `ithaca`.
+- **Setups / payoffs:** Pays off SP-15 (the olive-wood bed); pays off Penelope's faithfulness.
+- **Divine mediation:** Athena's strengthening of Odysseus, her concealment of the party, and her covenant-making at the farm are reported to Penelope by a messenger; no scene on Olympus.
+- **Canon basis / invented:** T60.20; OD23-01–OD23-06, OD24-06–OD24-10. `Invented (Gap)`: Penelope's wait during the visit to Laertes's farm, the messenger report, and her first conversation with Odysseus after the test; the *Odyssey*'s offstage Hades scene with the suitors' ghosts (OD24-01–OD24-05) is not staged, since it lies outside her POV.
+
+#### Chapter 27 — The Herds in Elis
+
+- **Target words:** 3,000
+- **Timeline stamp:** After the twentieth year — the suitors buried; Odysseus sails to Elis, returns, and goes to Thesprotis (T61–T63).
+- **POV character:** Odysseus
+- **Graph route:** `ithaca` → [ship, time unstated] → `elis` → [ship, time unstated] → `ithaca` → [ship, time unstated] → `thesprotis`
+- **Chapter objective:** Odysseus wants to inspect his herds in Elis, perform the sacrifices Teiresias ordered, and then go to Thesprotis.
+- **Core beats:**
+  1. The suitors are buried by their kinsmen (T61; OD24-09). Odysseus sacrifices to the Nymphs and sails to Elis to inspect his herds (T61; TEL-02).
+  2. Polyxenus entertains Odysseus in Elis and gives him a mixing bowl (T62; TEL-03). At Polyxenus's table the old story of Trophonius and Agamedes and Augeias is told; Odysseus hears it as a tale of builders, kings, and payment.
+  3. Odysseus sails back to Ithaca and performs the sacrifices ordered by Teiresias (T63; TEL-04; OD11-03; OD23-05).
+  4. He goes to Thesprotis and marries Callidice, queen of the Thesprotians (T63; TEL-04; `ithaca -> thesprotis`).
+  5. He takes up the rule of Thesprotis beside Callidice, leaving Penelope and Telemachus at Ithaca. The house he restored is not the end of his wandering.
+- **Chapter turn / outcome:** The king who refused Calypso's immortality to regain Penelope takes another queen; the restored house must survive a second kingdom and a second family.
+- **Continuity & rule links:** T61–T63; TEL-02–TEL-04; OD24-09; OD11-03; OD23-05; `ithaca`, `elis`, `thesprotis`.
+- **Setups / payoffs:** Seeds the Thesprotian war and Polypoetes; contrasts Odysseus's restlessness with Penelope's waiting.
+- **Divine mediation:** The sacrifices are performed, not answered on the page; no god appears.
+- **Canon basis / invented:** T61–T63; TEL-02–TEL-04; OD24-09. `Invented (Gap)`: Odysseus's reasons for going and for the marriage, the telling of the Trophonius/Agamedes/Augeias tale, and his leave-taking from Penelope and Telemachus; the *Telegony* fragment states only the sequence.
+
+#### Chapter 28 — The War in Thesprotis
+
+- **Target words:** 2,900
+- **Timeline stamp:** After the twentieth year — the war with the Brygi, Callidice's death, and Odysseus's return to Ithaca (T64–T65).
+- **POV character:** Odysseus
+- **Graph route:** `thesprotis` → [ship, time unstated] → `ithaca`
+- **Chapter objective:** Odysseus wants to defend Thesprotis, see Callidice's son established, and return to Ithaca.
+- **Core beats:**
+  1. War breaks out between the Thesprotians led by Odysseus and the Brygi. Ares routs Odysseus's army; Athena engages Ares until Apollo separates them (T64; TEL-05; W-001). Odysseus experiences the rout as the enemy's sudden fury and the battle turning beyond mortal help.
+  2. Callidice dies (T65; TEL-06). Odysseus sees her dead and her son Polypoetes left to the kingdom.
+  3. Polypoetes, son of Odysseus, succeeds to the kingdom of Thesprotis (T65; TEL-06).
+  4. Odysseus returns to Ithaca (T65; TEL-06). He comes back to Penelope and Telemachus with one kingdom behind him and one son grown in it. He does not know that another son has already set out to find him.
+- **Chapter turn / outcome:** Odysseus gives up his second crown and returns to Ithaca, unaware that a third son is seeking him.
+- **Continuity & rule links:** T64–T65; TEL-05–TEL-06; W-001; `thesprotis`, `ithaca`.
+- **Setups / payoffs:** Pays off Odysseus's second marriage; seeds Telegonus's arrival (Ch. 29).
+- **Divine mediation:** Ares's rout of the army and Athena's opposition to him are rendered through the battle's terror and turn, as Odysseus experiences them; Apollo's separation is perceived only as the fighting breaking off. No scene on Olympus.
+- **Canon basis / invented:** T64–T65; TEL-05–TEL-06. `Invented (Gap)`: Callidice's deathbed, Odysseus's grief, the farewell to Polypoetes, and his thoughts on returning to Penelope.
+
+#### Chapter 29 — The Son from the Sea
+
+- **Target words:** 2,900
+- **Timeline stamp:** After the twentieth year — after Odysseus's return from Thesprotis; duration unstated (T66).
+- **POV character:** Penelope
+- **Graph route:** `ithaca` *(Telegonus comes from `circe_island` → `ithaca`, offstage to Penelope; she remains at `ithaca`)*
+- **Chapter objective:** Penelope wants to understand the ship and the raid on Ithaca, and to keep her household safe.
+- **Core beats:**
+  1. Odysseus has been home from Thesprotis for some time. Penelope has lived with the knowledge of his marriage to Callidice and her death (an invented gap built on T63–T65). A ship lands on Ithaca; armed strangers raid the island. Odysseus takes arms and goes out to defend his country (T66; TEL-07).
+  2. Penelope stays in the palace with Telemachus's household; she hears the fighting on the slopes and sees smoke and men running. She waits for Odysseus to return.
+  3. Odysseus is brought back dead. Telegonus comes with him: the son of Circe, who had sailed in search of his father and killed Odysseus without knowing him (T66; TEL-07; C-003).
+  4. Telegonus learns his mistake. He says his mother is Circe of Aeaea; he had come looking for Odysseus. Penelope sees father and son together only after the killing.
+- **Chapter turn / outcome:** The restored house is broken by the son who did not know his father; Odysseus is dead by Telegonus's hand.
+- **Continuity & rule links:** T66; TEL-07; C-003; Q-007; `ithaca`, `circe_island`.
+- **Setups / payoffs:** Pays off Poseidon's curse and the wandering; pays off C-003 (Telegonus's mother is Circe); sets up Ch. 30.
+- **Divine mediation:** None onstage; Circe is named by Telegonus.
+- **Canon basis / invented:** T66; TEL-07; C-003; Q-007. `Invented (Gap)`: Penelope's witnessing of the raid from the palace, the bringing home of the body, and Telegonus's immediate confession; the *Telegony* fragment states only the landing, the ravaging, the killing, and Telegonus's later discovery of his mistake.
+
+#### Chapter 30 — Circe's Island
+
+- **Target words:** 3,000
+- **Timeline stamp:** After Odysseus's death — the voyage to Circe's island; duration unstated (T67).
+- **POV character:** Penelope
+- **Graph route:** `ithaca` → [ship, time unstated] → `circe_island`
+- **Chapter objective:** Penelope wants to bury Odysseus, protect Telemachus, and face what Circe offers.
+- **Core beats:**
+  1. Telegonus learns his mistake fully. He takes Odysseus's body, with Penelope and Telemachus, to his mother's island, Aeaea, the house of Circe (T67; TEL-08; `ithaca -> circe_island`).
+  2. Circe receives them. She is the goddess who kept Odysseus a year and the mother of Telegonus (C-003). She makes Telegonus, Penelope, and Telemachus immortal. Odysseus is not made immortal; his body is buried on Aeaea (T67; TEL-08; Q-007 author ruling: only the living three are made immortal).
+  3. Telegonus marries Penelope; Telemachus marries Circe (T67; TEL-08; RET-11). Penelope's grief for Odysseus is not erased by the marriage or by immortality.
+  4. The cycle closes: Odysseus's long return ends in a grave on Circe's island; his wife and sons live beyond death; the next generation inherits a hard-won, costly peace together with debts that the gods have not all settled (charter ending promise).
+- **Chapter turn / outcome:** Penelope, who waited twenty years and regained Odysseus, loses him to his son and is made immortal; the house of Odysseus continues through Telemachus and Circe, and through her marriage to Telegonus.
+- **Continuity & rule links:** T67; TEL-08; RET-11; C-003; Q-007; `ithaca`, `circe_island`.
+- **Setups / payoffs:** Pays off SP-08 (Odysseus's refusal of immortality and his family's immortality), SP-16 (Circe's island), and the trilogy's ending promise.
+- **Divine mediation:** Circe acts visibly, making the three immortal and laying Odysseus in his grave; no divine POV.
+- **Canon basis / invented:** T67; TEL-08; RET-11; C-003; Q-007. `Invented (Gap)`: Penelope's acceptance of Circe's gift, her grief at the grave, and the quiet staging of the two marriages; the sources state the marriages and the immortality but not the private feeling.
+
+### Route, timeline, and continuity audit
+
+#### 1. Route audit against `02-story-map.dot`
+
+- **Graph state:** 50 place nodes, **95 directed edges** after R5 Book 3 added four source-implied routes to the 91-edge state of Book 1–Book 2. One connected component; no isolated nodes; the 50 Node Gazetteer headings equal the 50 DOT node IDs.
+- **Validation:** `cd epic_cycle && dot -Tsvg 02-story-map.dot -o /tmp/epic_cycle-map.svg` exited 0.
+- **R5 Book 3 route repairs** (source-implied routes missing from the graph; recorded in the Story Bible Drift Log):
+
+| Edge | Source basis | Mode / time |
+| :--- | :--- | :--- |
+| `thrace -> capherides` | Book 2 leaves the fleet at the Thracian anchorage with gales rising (HE-45); the fleet sails in T50.01 and is wrecked near Euboea/Caphereus in T50.02 (FT14-09–FT14-10; RET-07) | ship / unstated |
+| `capherides -> maronea` | After the storm, Odysseus meets Neoptolemus at Maronea in Thrace (T57; RET-08) | ship / unstated |
+| `maronea -> ismarus` | Odysseus sails from the Thracian coast to Ismarus, city of the Cicones (T60.01; OD09-02) | ship / unstated |
+| `circe_island -> ithaca` | Telegonus, son of Circe, sails in search of his father and lands on Ithaca (T66; TEL-07) | ship / unstated |
+
+- **Traced multi-node routes used in Book 3:**
+
+| Chapters | Route | Edge(s) on the graph | Mode / time |
+| :--- | :--- | :--- | :--- |
+| Ch. 1 | `thrace` → `capherides` | `thrace -> capherides` (new) | ship / unstated |
+| Ch. 4 | `capherides` → `maronea` → `ismarus` → `lotus_eaters` | `capherides -> maronea` (new), `maronea -> ismarus` (new), `ismarus -> lotus_eaters` | ship / 9 days on the last edge |
+| Ch. 5 | `lotus_eaters` → `cyclopes` | `lotus_eaters -> cyclopes` | ship / unstated |
+| Ch. 6 | `cyclopes` → `aeolus` → `laestrygonians` | `cyclopes -> aeolus`, `aeolus -> laestrygonians` | ship / unstated; 6 days on the second edge |
+| Ch. 7 | `laestrygonians` → `circe_island` | `laestrygonians -> circe_island` | ship / unstated |
+| Ch. 8 | `circe_island` → `underworld` → `circe_island` | `circe_island -> underworld`, `underworld -> circe_island` | ship / unstated |
+| Ch. 9 | `circe_island` → `sirens` → `scylla_charybdis` → `thrinacia` → `ogygia` | `circe_island -> sirens`, `sirens -> scylla_charybdis`, `scylla_charybdis -> thrinacia`, `thrinacia -> ogygia` | ship / 9 days on the last edge |
+| Ch. 14 | `mycenae` → `delphi` | `mycenae -> delphi` | foot / unstated |
+| Ch. 15 | `delphi` → `athens` | `delphi -> athens` | foot / unstated |
+| Ch. 16 | `athens` → `delphi` → `tauris` | `athens -> delphi`, `delphi -> tauris` | foot / unstated; ship / unstated |
+| Ch. 17 | `tauris` → `athens` → `mycenae` | `tauris -> athens`, `athens -> mycenae` | ship / unstated; foot / unstated |
+| Ch. 18 (offstage to Penelope) | `ithaca` → `pylos` | `ithaca -> pylos` | ship / 1 night |
+| Ch. 19 | `ogygia` → `scheria` | `ogygia -> scheria` | raft, then swimming / 20 days |
+| Ch. 21 | `scheria` → `ithaca` | `scheria -> ithaca` | ship / overnight |
+| Ch. 27 | `ithaca` → `elis` → `ithaca` → `thesprotis` | `ithaca -> elis`, `elis -> ithaca`, `ithaca -> thesprotis` | ship / unstated |
+| Ch. 28 | `thesprotis` → `ithaca` | `thesprotis -> ithaca` | ship / unstated |
+| Ch. 29 (offstage to Penelope) | `circe_island` → `ithaca` | `circe_island -> ithaca` (new) | ship / unstated |
+| Ch. 30 | `ithaca` → `circe_island` | `ithaca -> circe_island` | ship / unstated |
+
+- **Single-node chapters:** Ch. 2 (`capherides`); Ch. 3, 10, 18, 20, 22–26 (`ithaca`); Ch. 11–13 (`mycenae`); no movement between nodes is staged in them.
+- **Stated durations:** Edges used with stated times: `ismarus -> lotus_eaters` (9 days), `aeolus -> laestrygonians` (6 days), `thrinacia -> ogygia` (9 days), `ogygia -> scheria` (20 days), `scheria -> ithaca` (overnight), `ithaca -> pylos` (1 night, offstage). The non-travel durations are also from the source: one month with Aeolus, one year with Circe, one month on Thrinacia, seven years on Ogygia, and three years and close on four for Penelope's web (OD24-13). No travel duration is invented.
+- **Offstage / non-POV movements:** Neoptolemus `maronea -> molossi` (T57; RET-08); Telemachus `ithaca -> pylos -> sparta -> pylos -> ithaca` (T60.11–T60.15; OD03, OD15); Menelaus `troy -> egypt -> sparta` (RET-04, RET-10; T53, T59); Poseidon's turning of the Phaeacian ship to stone is not a route and is reported by Athena (OD13-04). Each is on an existing DOT edge.
+- **No superseded or invented shortcut is used.** The dashed `sparta -> troy` edge (C-004) is not used.
+
+#### 2. Timeline coverage (T50.01–T67)
+
+| Timeline rows | Chapters | Notes |
+| :--- | :---: | :--- |
+| T51, T50.01, T54, T55 | 1 | Quarrel of Agamemnon and Menelaus; Calchas stays; the fleet sails; Achilles's ghost warns; the land party to Colophon |
+| T50.02–T50.04, T52–T53 | 2–3 | Storm at Caphereus; Locrian Aias; Nauplius's beacon; Penelope hears the scattered fleet's reports (Diomedes, Nestor, Idomeneus, Menelaus, Calchas) |
+| T50.05, T57, T60.01–T60.02 | 4 | Neoptolemus at Maronea reports the Achaean wall's destruction; Phoenix buried; Ismarus sacked; Lotus-eaters |
+| T60.03 | 5 | The Cyclopes and Polyphemus; the blinding; Poseidon's curse heard |
+| T60.04–T60.05 | 6 | Aeolus's bag; Ithaca sighted and lost; the Laestrygonians destroy eleven ships |
+| T60.06 | 7 | Circe; Moly; the men restored; the year; Elpenor's death |
+| T60.07; T58.01–T58.04 (reported) | 8 | Hades; Teiresias; Anticlea; Agamemnon's ghost reports his murder (C-035; HE-44) |
+| T60.08 | 9 | Sirens; Scylla and Charybdis; Thrinacia; all companions drown; Ogygia and seven years begin |
+| OD02-03, OD19-03, OD24-04 (the web; no T row) | 10 | Penelope's web begun; three years and close on four |
+| T58.05–T58.06 | 11 | Orestes at the tomb; Electra; the serpent and sceptre dreams; the plan |
+| T58.07 | 12 | The false death report; Clytemnestra and Kilissa; Aegisthus summoned |
+| T58.08 | 13 | Aegisthus killed first; Clytemnestra killed; the robe; the Furies seen |
+| T58.09–T58.10 | 14 | Flight to Delphi; Apollo and Hermes; the Ghost of Clytemnestra; purification by swine's blood; sent to Athens |
+| T58.11–T58.12 | 15 | Athenian trial; Athena's vote; acquittal; Furies' sanctuary; Orestes leaves for home |
+| T59; T58.13 (start) | 16 | Some Furies reject the verdict; Apollo's Tauris oracle; Menelaus's return to Sparta reported |
+| T58.13–T58.14 | 17 | Tauris; Iphigeneia; the image; Thoas; Athena; Orestes restored at Mycenae |
+| T60.10 | 18 | Year 20: Athena as Mentes; assembly; the web exposed; Telemachus prepares to sail. Athena's council and Hermes's errand to Calypso are offstage; Calypso reports the decree in Ch. 19 |
+| T60.09, T60.13 | 19 | Calypso releases Odysseus; he refuses immortality; the 20-day voyage to Scheria |
+| T60.11–T60.12 (Penelope's strand) | 20 | Telemachus's voyage; suitors' ambush; Iphthime's phantom |
+| T60.13–T60.14 | 21 | Nausicaa; palace; games; Demodocus; gifts; the sleeping voyage; Athena's disguise |
+| T60.15 | 22 | Eumaeus's hut; Telemachus returns; father and son reunited; the plan |
+| T60.16–T60.17 | 23 | Telemachus back; the beggar in the hall; Irus; the interview; Euryclea's scar; the eagle dream; the bow contest announced |
+| T60.18 | 24 | Dawn omens; the bow; the suitors fail; Odysseus strings it and shoots through the axes |
+| T60.19 | 25 | The slaughter of the suitors; Phemius and Medon spared; the twelve maids; Melanthius; the house purified |
+| T60.20 | 26 | The bed test; recognition; Teiresias's remaining prophecy; Laertes and the Ithacan covenant (reported to Penelope) |
+| T61–T63 | 27 | Suitors buried; Elis; Polyxenus's bowl; Teiresias's sacrifices; Thesprotis and Callidice |
+| T64–T65 | 28 | War with the Brygi; Ares routs the army; Callidice dies; Polypoetes succeeds; Odysseus returns |
+| T66 | 29 | Telegonus lands on Ithaca, raids it, and kills Odysseus unknowingly |
+| T67 | 30 | Telegonus takes the body, Penelope, and Telemachus to Circe's island; the living three made immortal; Odysseus buried; the double marriage |
+
+#### 3. Word budget and POV audit
+
+- **Chapter word targets:** 30 chapters, sum **90,000**; minimum 2,900, maximum 3,100, average 3,000 (charter range 2,700–3,300).
+- **Act budgets:** Act I (ch. 1–9) **27,000**; Act II (ch. 10–21) **36,000**; Act III (ch. 22–30) **27,000**.
+- **POV counts:** Odysseus **15**; Penelope **8**; Orestes **7**. No non-anchor POV; one POV per chapter; no mid-chapter POV switch.
+- **Consecutive runs** (charter permits consecutive chapters when the causal thread requires): Odysseus 1–2 and 4–9; Orestes 11–17; Penelope 29–30.
+- **Overview/card agreement:** the 30 rows of the Chapter Overview table match the 30 cards in POV, target words, and turn (checked by script: 30/30).
+
+#### 4. Continuity guardrails for drafting
+
+- **Scope:** Book 3 uses the *Returns* and *Telegony* fragments (Tier 1), the *Odyssey* (Tier 1 core), the *Oresteia* (Tier 2 designated Argos narrative), and the Sophoclean and Euripidean *Electra*, *Orestes*, and *Iphigenia in Tauris* only as Tier 3 expansions where ruled. *Trojan Women* and *Hecuba* are used only as the bridge from Book 2 (the storm and Cassandra's prophecy). The *Aeneid* and Seneca's *Daughters of Troy* are reference only and supply no plot event.
+- **Live rulings to respect:** C-003 (Telegonus is the son of Circe); C-033 (Telemachus is the only son of Penelope and Odysseus; Acusilaus is a variant); C-034 (Hermione is the only child of Helen and Menelaus); C-035 (Agamemnon's murder: Clytemnestra's bath/robe blows, Aegisthus's plot); C-036 (Oresteia order: Aegisthus first, then Clytemnestra); C-037 (Oresteia tomb recognition is canonical, not Sophocles's urn/signet first recognition); C-038 (Electra is unmarried in the palace, not Euripides's peasant-wife hut); C-039 (both killings at the palace of Mycenae); C-040 (Orestes returns to his father's house, not the Arcadian "Orestes Town"); C-041 (the real Helen was at Troy); C-042 (Oresteia's Delphi purification and Athens trial are canonical over *Orestes*'s Argos assembly/death vote and Parrhasian year); C-043 (Helen returns mortal to Sparta); C-044 (Hermione is betrothed to Neoptolemus, not Orestes); C-045 (Iphigeneia is immortal from Aulis; the Brauron death/burial of *Iphigenia in Tauris* is a Tier 3 variant and is not staged); Q-006 (Iphigeneia is distinct from Iphianassa); Q-007 (Odysseus is not made immortal and is buried on Aeaea; Telegonus, Penelope, and Telemachus are made immortal); Q-020 (Orestes's exact route, durations, and age are source-silent; Phocis upbringing, return via/from Athens, Delphi purification, Athens trial); Q-021 (*Oresteia* purification and trial retained; *Iphigenia in Tauris* follows as Tier 3 expansion); Q-022 (both of Clytemnestra's dreams retained).
+- **Divine mediation:** every divine action reaches the page through the chapter POV's perception, omen, ritual, or report (charter; W-001). Examples: the storm and Aias's death (Ch. 1–2); Polyphemus's prayer heard by Poseidon (Ch. 5); Hermes giving Moly (Ch. 7); the ghosts and Teiresias (Ch. 8); Apollo, Hermes, and the Furies seen by Orestes (Ch. 14); Athena and the court seen by Orestes (Ch. 15); Athena's appearance to Odysseus at Eumaeus's hut (Ch. 22); Athena and Zeus's thunder in the bow contest (Ch. 24); Athena's covenant reported to Penelope (Ch. 26); Ares's rout in Thesprotis experienced by Odysseus (Ch. 28); Circe's transformation of the living three seen by Penelope (Ch. 30). No chapter enters Olympus as a scene.
+- **Forbidden material:** no *Aeneid*-only or Senecan plot; no Orestes–Hermione marriage; no immortal Helen; no Iphigeneia's mortal death at Brauron; no peasant-hut *Electra* or Argos death-vote *Orestes* as canon; no modern idiom, psychology jargon, or modern medicine; no graphic violence; no softening of fixed deaths (Agamemnon, Cassandra, Clytemnestra, Aegisthus, the suitors, Odysseus); no resurrection of the dead; no omniscient god POV.
+- **Future-book guard:** none; this is the final book and ends at T67, the close of the *Telegony*.
+- **Invented (Gap) record (plan §6 R5):** the anchor Want/Need/Voice entries for Odysseus, Penelope, and Orestes are recorded in the Story Bible Character table and profiles; the Book 3 outline inventions are recorded in the Story Bible Drift Log under `(Step 3 outline, Book 3)`: Penelope's year-10 waiting chapter and the exact year her web is begun, the private conversations and sensory staging in each chapter, Penelope's knowledge of Odysseus's Thesprotian marriage, and her witnessing of Telegonus's raid. All invented elements are marked `Invented (Gap)` in the chapter cards.
+
+#### 5. Outline Gate Checklist (Book 3)
+
+- [x] Total words, chapter count, and act budget add up and fit the genre. (90,000 words; 30 chapters; 27,000 / 36,000 / 27,000; 2,900–3,100 per chapter.)
+- [x] Causal spine names protagonist, want, need, opposition, stakes, clock, and dramatic question. (See Spine.)
+- [x] Each act has its job and its turning point. (Act I: the fleet breaks and Odysseus is cast on Ogygia, Ch. 9; Act II: the web is exposed and Orestes's trial and Tauris are completed, Ch. 11–21; Act III: father and son are reunited, the bow contest and slaughter occur, and the Telegony closes, Ch. 22–30.)
+- [x] Every chapter card has POV, timeline, graph route, objective, beats, turn, and continuity links.
+- [x] Every route traces on the story map; access, cost, limits, and travel time check out.
+- [x] Every subplot intersects the main plot and resolves.
+- [x] Each major character has a four-beat arc.
+- [x] Information plan is fair; clues and red herrings are seeded.
+- [x] Setup/payoff ledger covers every climax solution.
+- [x] Pre-draft blueprint audit passes before Chapter 1 begins.
+
+#### 6. Follow-on
+
+Step 3 is complete for all three books. Step 4 (drafting) begins under `epic_cycle/chapters/book-1/`, `book-2/`, and `book-3/`, using this outline and the Story Bible v1.0.
