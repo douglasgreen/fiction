@@ -107,7 +107,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | 1 | Helen | Pre-war Y0, Day 1–3 | `sparta` | 3,000 | Menelaus sails; Helen left as hostess to Alexandrus | Setup: SP-01 |
 | 2 | Helen | Pre-war Y0, night → Troy; coda through Y10 | `sparta` → `sidon` → `troy` | 3,000 | Storm, Sidon, marriage at Troy; ten pre-war years begin | Setup: SP-01 |
-| 3 | Achilles | Pre-war Y1–10 | `phthia` → `aulis` → `teuthrania` → `scyros` | 3,100 | Teuthrania mistaken for Ilium; storm; Achilles marries Deidameia | Setup: SP-07 |
+| 3 | Achilles | Pre-war Y2 (first expedition) | `phthia` → `aulis` → `teuthrania` → `scyros` | 3,100 | Teuthrania mistaken for Ilium; storm; Achilles marries Deidameia | Setup: SP-07 |
 | 4 | Achilles | Pre-war Y10, second Aulis | `scyros` → `aulis` | 3,000 | Achilles learns the "marriage" is a snare for Iphigeneia | Setup: SP-03 |
 | 5 | Achilles | Pre-war Y10, afternoon–evening | `aulis` | 3,000 | Iphigeneia vanishes; a stag lies on the altar; the fleet is released | Payoff: SP-03 |
 | 6 | Achilles | Pre-war Y10 → War Y1 | `aulis` → `tenedos` → `troy` | 2,900 | Landing; Protesilaus killed; Cycnus killed; envoys refused | |
@@ -181,19 +181,20 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 #### Chapter 3 — The Mistaken City
 
 - **Target words:** 3,100
-- **Timeline stamp:** Pre-war, Years 1–10 after Helen's departure — first muster at Aulis → Teuthrania → storm → Scyros. Exact years are `Invented (Gap)`; the ten-year pre-war total is canon (Q-009).
+- **Timeline stamp:** Pre-war, Year 2 after Helen's departure (`Invented (Gap)`) — summons in Phthia → first muster at Aulis → Teuthrania → storm → Scyros. The ten-year pre-war total is canon (Q-009).
 - **POV character:** Achilles
 - **Graph route:** `phthia` → [ship, time unstated; R5 edge] → `aulis` → [ship, time unstated] → `teuthrania` → [ship, storm, time unstated] → `scyros` *(total: unstated)*
 - **Chapter objective:** Achilles wants glory in the first expedition and wants to see Ilium taken.
 - **Core beats:**
-  1. Phthia: Menelaus and Agamemnon's call goes out through Hellas; Achilles brings fifty Myrmidon ships (IL02-09), and with them the ashen spear Cheiron cut and Hephaestus headed for Peleus (CYP-05). A brief memory of Thetis's two fates: stay and die with glory, or go home and live long (IL09-06).
-  2. Aulis: the leaders gather and sacrifice; the serpent eats eight sparrows and their mother, nine in all; Calchas foretells nine years of fighting and Troy in the tenth (CYP-22; IL02-07). Odysseus's feigned madness, exposed by Palamedes through Telemachus (T10; CYP-21), is briefly reported.
+  1. Phthia: Menelaus and Agamemnon's call goes out through Hellas; Achilles brings fifty Myrmidon ships (IL02-09), and with them the ashen spear Cheiron cut, Athena polished, and Hephaestus headed for Peleus (CYP-05). A brief memory of Thetis's two fates: stay and die with glory, or go home and live long (IL09-06).
+  2. Aulis: the leaders gather and sacrifice; the serpent eats eight sparrows and their mother, nine in all, and turns to stone; Calchas foretells nine years of fighting at Troy and its capture in the tenth (CYP-22; IL02-07). Patroclus reports Odysseus's feigned madness, exposed by Palamedes through Telemachus (T10; CYP-21).
   3. The expedition sails, lands at Teuthrania in Mysia, and sacks it, taking it for Ilium; Telephus comes to the rescue, kills Thersander son of Polyneices, and is wounded by Achilles (T12; CYP-23).
   4. A storm from Mysia scatters the fleet; Achilles puts in at Scyros and marries Deidameia, daughter of Lycomedes (T13; CYP-24; LIL-18). The chapter ends at Scyros with the storm behind him and the war not yet begun.
 - **Chapter turn / outcome:** The first expedition is a mistake and a scattering; Achilles is married at Scyros while the host is driven back to its own homes.
-- **Continuity & rule links:** IL02-09 (Achilles's fifty ships); IL19-08 (Neoptolemus later); CYP-21–CYP-25; Q-009; `phthia`, `aulis`, `teuthrania`, `scyros`; W-003.
+- **Continuity & rule links:** IL02-09 (Achilles's fifty ships); CYP-05, IL16-14 (Pelian spear: Peleus gives it to Achilles in Phthia; it remains with Achilles on Scyros); IL19-08 (Neoptolemus later); CYP-21–CYP-25; Q-009; `phthia`, `aulis`, `teuthrania`, `scyros`; W-003.
 - **Setups / payoffs:** Seeds SP-07 (Thetis's two fates).
-- **Canon basis / invented:** T10–T13; CYP-21–CYP-24; IL02-09, IL09-06. `Invented (Gap)`: the exact years, shipboard scenes, the marriage feast, and dialogue. The new `phthia -> aulis` route is a map repair (see audit).
+- **Canon basis / invented:** T10–T13; CYP-05, CYP-21–CYP-24; IL02-07, IL02-09, IL09-06, IL16-14; LIL-18. `Invented (Gap)`: Year 2 dating, Peleus's handover of the spear, shipboard scenes, the wound to Telephus's thigh, the Mysian who identifies Teuthrania, Thersander's mention of his son and burial, the Scyros repairs and marriage feast, and dialogue. The `phthia -> aulis` route is a Step 3 map repair (see audit).
+- **Draft:** [Chapter 3 — The Mistaken City](chapters/book-1/chapter-03.md), 3,048 words. Achilles ends the chapter married and on Scyros; the second summons comes in Chapter 4, in pre-war Year 10.
 
 #### Chapter 4 — The Borrowed Bridegroom
 
