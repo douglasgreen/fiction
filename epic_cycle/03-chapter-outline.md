@@ -1,10 +1,10 @@
 # Chapter Outline: The Epic Cycle Trilogy
 
-- **Status:** Step 3 outline. **Book 1 — *The War for Troy*** is complete below; Books 2 (*The Burning of Ilium*) and 3 (*The Returns*) follow under their own headings.
-- **Canon source:** `epic_cycle/01-story-bible.md` **v1.0** (frozen 2026-12-28) and `epic_cycle/02-story-map.dot` (50 nodes; 91 directed edges after the two Book 1 route repairs recorded in the audit at the end of this Book 1 section).
+- **Status:** Step 3 outline. **Book 1 — *The War for Troy*** and **Book 2 — *The Burning of Ilium*** are complete below; **Book 3 — *The Returns*** follows under its own heading.
+- **Canon source:** `epic_cycle/01-story-bible.md` **v1.0** (frozen 2026-12-28) and `epic_cycle/02-story-map.dot` (50 nodes; 91 directed edges after the two Book 1 route repairs recorded in the audit at the end of the Book 1 section; the Book 2 outline adds no node or edge).
 - **Charter:** `epic_cycle/00-project-charter.md` (locked 2026-12-19).
 - **Method:** `docs/plot-and-outline.md` (Step 3), with `docs/story-map.md` for route tagging.
-- **Citation convention:** `CYP-`, `IL`, `IA-`, and `RH-` IDs and `Tn` rows refer to `01-story-bible.md` v1.0; `C-###`, `Q-###`, and `G-###` are its registers; `W-###` are its World Rules. `Invented (Gap)` marks deliberate invention in a source-silent space, per the charter's Fixed vs. Invented rule and the Story Bible's source-basis labels. Every `Invented (Gap)` element named in a chapter card is recorded in the story bible through plan §6 R5.
+- **Citation convention:** `CYP-`, `IL-`, `IA-`, `RH-`, `AET-`, `LIL-`, `SAC-`, `FT`, `AJ-`, `PH-`, `TW-`, and `HE-` IDs and `Tn` rows refer to `01-story-bible.md` v1.0; `C-###`, `Q-###`, and `G-###` are its registers; `W-###` are its World Rules. `Invented (Gap)` marks deliberate invention in a source-silent space, per the charter's Fixed vs. Invented rule and the Story Bible's source-basis labels. Every `Invented (Gap)` element named in a chapter card is recorded in the story bible through plan §6 R5.
 
 ---
 
@@ -774,4 +774,800 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 #### 6. Follow-on
 
-Book 2 — *The Burning of Ilium* — and Book 3 — *The Returns* — follow under their own headings, using this template and audit.
+Book 2 — *The Burning of Ilium* — follows below under its own heading, using this template and audit; Book 3 — *The Returns* — follows under its own heading.
+
+---
+
+## Book 2 — The Burning of Ilium
+
+### Targets
+
+- **Total word goal:** 90,000
+- **Chapter count:** 30 (chapters 1–30)
+- **Word targets:** average 3,000; range 2,900–3,100 (charter range 2,700–3,300)
+- **Act budgets:** Act I (ch. 1–9) 27,000 / Act II (ch. 10–21) 36,000 / Act III (ch. 22–30) 27,000
+- **POV plan:** rotating third-person limited, past tense, one POV per chapter, anchor POVs only (charter):
+  - **Hecuba** (10 chapters): 1, 3, 5, 7, 9, 11, 14, 27, 28, 29
+  - **Cassandra** (11 chapters): 2, 4, 6, 8, 10, 12, 13, 20, 21, 24, 30
+  - **Neoptolemus** (9 chapters): 15, 16, 17, 18, 19, 22, 23, 25, 26
+- **Thematic question (trilogy):** Can a person break the cycle of vengeance and war without betraying the dead—or does justice always demand another blood price?
+- **Book 2 dramatic question:** When a city's fall is already written, can anyone inside it choose how to fall—and can those who take it escape the price of winning?
+- **Ending contract:** Troy burns; the Greeks win but lose the moral peace at once (Cassandra outraged in Athena's fane, Polyxena sacrificed, Astyanax killed, Hecuba turned to stone); the fleet prepares to sail into the Returns. (Charter, Book 2 ending turn.)
+- **Chronology rule:** strict in-world chronological order from Hector's funeral through Penthesileia, Memnon, Achilles's death, the arms contest, Philoctetes and Neoptolemus, the Wooden Horse, the sack, and captivity. No reordering and no flashback chapters; backstory enters only as brief POV memory or report.
+
+### Chronology model (relative time)
+
+The sources give no absolute dates, and almost no day counts. The stated time-markers are the tenth year of the war (Calchas's prophecy, FT06-02; FT08-09), the three days of building the Horse (FT12-04), the two-day burial truce (FT07-03), the seventeen days of mourning before Achilles's pyre (OD24-02), and the three dawns the fleet has spent at the Thracian Chersonesus when *Hecuba*'s action begins (HE-06). All other intervals are unstated. Chapters are labelled in source order.
+
+| Phase | Relative time | Canon events | Chapters |
+| :--- | :--- | :--- | :---: |
+| The Amazon | After Hector's burial, days unstated | T24.01–T24.03, T25.01, T24.04: Penthesileia comes from Thermodon; she fights; Achilles kills her; Achilles kills Thersites; the Trojans bury her beside Laomedon | 1–3 |
+| Memnon | After Penthesileia's burial, days unstated | T25.02, T26.01–T27.03: Achilles purified on Lesbos; Memnon comes from Aethiopia and feasts at Troy; Antilochus killed; Memnon killed; Eos takes him | 4–6 |
+| Achilles's death and funeral | Same battle day → days of mourning | T28.01–T28.03, T29.01–T29.03, T30.01–T30.02: Achilles killed by Paris and Apollo; struggle for the body; laying-out; pyre; White Island; burial of Glaucus; funeral games | 6–10 |
+| The arms and Aias | After the games | T31.01–T32.01: the arms awarded to Odysseus; Aias mad, dead, buried | 11–12 |
+| Helenus, Philoctetes, Alexandrus | After Aias's burial, days unstated | T33.01–T33.04, T34.01: Helenus caught and prophesies; Philoctetes fetched, healed, kills Paris; Deiphobus marries Helen | 13–14 |
+| Neoptolemus and Eurypylus | After Deiphobus's marriage, days unstated | T35.01–T36.03: the Scyros mission; Neoptolemus arrives and takes his arms; Eurypylus arrives, kills Machaon, is killed by Neoptolemus | 15–18 |
+| The Wooden Horse | After Eurypylus's burial: three days of building, then one night | T37.01–T37.03, T38.01, T39.01, T40.01, T41.01: the Horse proposed, built, entered; the fleet to Tenedos; the spy and the Palladium; Sinon, Laocoon, the Horse dragged in; Cassandra's last warning | 19–21 |
+| The sack | One night → dawn | T42.01–T46.01: Sinon's signal; the gates; Priam killed; Deiphobus killed; Cassandra outraged; night-battle casualties | 22–24 |
+| Aftermath at Troy | Next dawn → days | T48.01–T48.05, T49.01, T49.02, T47.01, T48.06: Troy burns; Aeneas taken as prize; Aethra; Laodice; Helen and Menelaus reconciled; Polyxena sacrificed at Achilles's tomb; Astyanax hurled; captives allotted | 25–27 |
+| The Thracian anchorage | Three dawns after leaving Troy → gales rising | T48.06 (Hecuba node), T49.03; HE-02–HE-45: Polydore's corpse; Polymestor blinded; Polymestor's prophecy; Hecuba turned to hound then stone; the stone carried to the far side of the Hellespont; the fleet makes ready to sail | 27–30 |
+
+### Spine
+
+- **Protagonist:** Cassandra, daughter of Priam and Hecuba, Apollo's virgin prophetess; Hecuba, Queen of Troy; and Neoptolemus, son of Achilles and Deidameia, brought from Scyros.
+- **External want:** For Troy's house, to survive the tenth year. For Cassandra, to be believed and to burn the Horse. For Hecuba, to keep and bury her family. For Neoptolemus, to wear his father's arms, win glory, and take Troy.
+- **Internal need:** For Cassandra, to keep speaking the truth when no one believes her. For Hecuba, to learn whether any law holds when the gods are silent. For Neoptolemus, to learn what his father's arms and name cost when worn.
+- **Opposition:** The fixed fall of Troy (Fate; Zeus's will; Calchas's tenth-year prophecy); the Achaean host (Achilles, Aias, Odysseus, Philoctetes, and Neoptolemus); the divided gods (Athena and Hera for the Greeks; Apollo, Ares, Aphrodite, Poseidon for Troy at times; Athena's later wrath over Cassandra); and the Trojans' own refusal to hear.
+- **Stakes:** The city and all its people; the royal house; the Trojan captives; the Achaean fleet and its return; the moral standing of the victors.
+- **Deadline / clock:** The tenth year of the war (Calchas's prophecy that Ilium falls in the tenth year); the three days of building the Horse; the night of the feast inside the walls; the winds that hold the fleet at the Thracian Chersonesus.
+- **Dramatic question:** When a city's fall is already written, can anyone inside it choose how to fall—and can those who take it escape the price of winning?
+- **Act I turn (Plot Point 1):** Ch. 6. Achilles is killed by Paris and Apollo. Troy's greatest enemy falls, but the Achaeans close around his body, honour him with a divine funeral, and his son will be summoned from Scyros (Ch. 15).
+- **Midpoint reversal:** Ch. 16–18. Neoptolemus arrives from Scyros, receives Achilles's arms, and kills Eurypylus, Heracles' grandson, with the Pelian spear. Troy's last ally fails; force cannot take Troy, and the Greeks turn to a stratagem.
+- **All Is Lost:** Ch. 21. Laocoon is destroyed, the Horse is dragged inside the walls, and Cassandra's last warning is torn from her hands; the city feasts on its last night.
+- **Act III plan (Plot Point 2):** Ch. 22–23. Sinon's signal; the Horse opens; the sack begins; Neoptolemus kills Priam at the altar of Zeus Herceius.
+- **Climax:** Ch. 24–25. Aias son of Oileus drags Cassandra from Athena's temple (the crime for which Athena will wreck the Greek fleet), and Troy burns.
+- **Resolution:** Ch. 26–30. Polyxena is sacrificed at Achilles's tomb; Astyanax is hurled from the wall; the captives are allotted; Hecuba takes vengeance for Polydore and is changed into a hound and then stone; the fleet makes ready to sail into the Returns.
+
+### Subplot and Arc Grid
+
+| Plot line | Want / question | Opposition | Key turns | Intersections with main plot | Resolution |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **A — The fall of Troy (main plot)** | Can Troy survive, and if not, how does it fall? | Achilles, Aias, Odysseus, Philoctetes, Neoptolemus, the Achaean host; Fate and the gods' will | Penthesileia (1–3); Memnon (4–6); Achilles's death (6–7); the arms and Aias (10–12); Helenus, Philoctetes, Alexandrus (13–14); Neoptolemus and Eurypylus (15–18); the Horse (19–21); the sack (22–24); the burning (25) | Drives every chapter | Troy burns; the captives are taken; the victors lose the moral peace |
+| **B — Cassandra's prophecy** | To be believed and to prevent the fall; at the end, to meet what she knows with her eyes open | Apollo's curse, the city's disbelief, Fate | Warns against the Amazon's hope (1–3); against the Horse (21); her firebrand is torn away (21); dragged from Athena's temple (24); allotted to Agamemnon (27); the bridal hymn (30) | She speaks the truth the main plot refuses | Still disbelieved; goes with Agamemnon knowing the end |
+| **C — Neoptolemus's inheritance** | To become Achilles's son, wear his arms, and win glory | Odysseus's cunning, the Horse, his own conscience, the ghost of his father | Scyros (15); arrival and arms (16); Eurypylus (17–18); the Horse (19); the sack: Priam (23); Polyxena (26) | He is the instrument of Troy's fall and of its worst rites | He has all his father's arms, a king's blood on his hands, a girl killed at the tomb, Andromache as prize; sails for home |
+| **D — Hecuba's house** | To keep her family and bury her dead; then to avenge Polydore | The war, Fate, the loss of sons and daughters, Polymestor | Hector already buried (1); Paris dead (14); Priam killed (23); Polyxena (26); Astyanax and the captives (27); Polydore and Polymestor (28–29); hound and stone (29) | Her house is the city | Turned into a hound and then stone, carried across the Hellespont |
+| **E — Victory and its price** | To take Troy and sail home | The Trojans' defence; the gods' divided favour; the victors' own violence | Achilles dies (6); Aias dies (12); Eurypylus (18); the Horse (19–21); the sack (22–24); the outrage on Cassandra (24); Polyxena (26) | The main plot's moral cost | Troy taken; Athena's wrath earned; the fleet prepares to sail into the Returns |
+
+### Character arcs (four beats)
+
+| Character | Starting stance | Pressure | Turning point | End state |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cassandra** | Apollo's virgin prophetess: truth spoken should save; she warns the city again and again | The city's mockery; every warning ignored; Penthesileia, Memnon, Paris; the Horse; dragged from Athena's temple | The night the Horse enters and her firebrand is torn away (21); the outrage in Athena's fane (24) | Stops pleading to be believed; goes to Agamemnon's ship and sings the bridal hymn that foretells his death and hers (30) |
+| **Hecuba** | Queen and mother: the gods' law and guest-friendship hold, and she can bury her dead | The allies fall; Paris is killed; Priam is killed at the altar; Polyxena is sacrificed; Astyanax is hurled from the wall; Polydore is murdered | Finding Polydore's corpse and hearing Agamemnon hesitate (28–29); she takes vengeance herself | Changed into a hound and then stone; carried across the Hellespont (29) |
+| **Neoptolemus** | Son of Achilles: to be his father's image; honour is face-to-face fighting | The arms; his father's ghost; Eurypylus; the Horse's deceit; the sack | Killing Priam at the altar (23); killing Polyxena at the tomb (26) | Wears his father's arms and name, takes Andromache as prize, and sails home with blood on his hands |
+| **Priam** | King of Troy: trusts in allies (Penthesileia, Memnon, Eurypylus) and in the altar of Zeus Herceius | The allies fall; Paris dies; the Horse is brought in; the city is sacked | The Horse dragged in (21); the sack (22–23) | Killed by Neoptolemus at the altar of Zeus Herceius (23) |
+| **Andromache** | Wife of Hector; mother of Astyanax | Hector dead; Troy burning; Astyanax killed | Astyanax hurled from the wall (27) | Neoptolemus's prize, led to his ship (27) |
+| **Aias son of Telamon** | The Achaeans' greatest fighter after Achilles | Loses Achilles's arms to Odysseus | Athena drives him mad (12) | Kills himself with the sword called Hector's; buried simply in a coffin because of the king's anger (12; C-014) |
+| **Helen** | Wife of Deiphobus after Alexandrus's death; the prize of the war | Troy falls; Menelaus finds her | Aphrodite turns Menelaus's sword aside (24); their night reconciliation (26) | Led to the ships and reconciled with Menelaus; her claim of compulsion is her belief, not canon (CYP-12–CYP-13) |
+| **Odysseus** | The craftiest of the Achaeans; wants the war won and home | Force of arms fails; the Horse; the sack | The Horse proposed and accepted (19); the spy in Troy and the Palladium (20) | Wins the arms, proposes the Horse, takes Hecuba as captive; sails toward the Returns |
+
+### Information plan
+
+- **Limited POVs, fair play.** Cassandra knows by prophecy and says so, and is mocked; Hecuba learns from reports, dreams, and her own eyes; Neoptolemus knows only what the Achaean council, his arms, and the Horse reveal. The reader knows more than any one of them because the three together disclose the whole.
+- **Cross-POV consistency.** The night of the Horse is seen from outside by Cassandra (Ch. 21) and from inside by Neoptolemus (Ch. 22); time, place, and knowledge match exactly (the Argives in the Horse hear Cassandra and marvel that she knows their plan, FT12-10). The sack is seen by Neoptolemus (Ch. 22–23, 25) and by Cassandra (Ch. 24) on the same night.
+- **No knowledge leaks.** Neoptolemus does not know what the sack will cost before it happens; Cassandra cannot prevent the fall by foreknowing it; Hecuba does not know Polydore is dead until the corpse is found; the Trojans believe Sinon's lie.
+- **Dramatic irony.** The reader knows what is inside the Horse, what Sinon is doing, what the theft of the Palladium means, and what awaits Polyxena and Astyanax.
+- **Seeded revelations (reader only):** the true Palladium stays hidden while the Achaeans steal a copy (SAC-13; Q-003); the Horse is a false offering to Athena; Achilles's ghost demands Polyxena; Polymestor foretells Agamemnon's murder.
+
+### Setup / Payoff Ledger
+
+| ID | Item / rule / clue | Seeded | Demonstrated | Paid off | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| SP-01 | Penthesileia's boast and Athena's deceitful dream (FT01-03–FT01-04) | Ch. 1 | Ch. 2 (the battle turns when Achilles and Aias come) | Ch. 3 (she is killed) | The Amazon becomes a curse to Troy and to herself. |
+| SP-02 | The golden cup of Dardanus (FT02-02) | Ch. 4 | — | Ch. 28 (Hecuba's false promise of "the ancient treasures of Priam's house", HE-34–HE-35) | Echo only: the house's wealth becomes a lure for murderers. |
+| SP-03 | Memnon taken by Eos / Achilles taken by Thetis (AET-06, AET-09) | Ch. 6 | Ch. 6 (Eos's Light Breathings) | Ch. 9 (Thetis and the White Island) | Divine kin take the hero; mortals keep the barrow. |
+| SP-04 | Apollo's warning and Achilles's death by Paris and Apollo (AET-07; C-013) | Ch. 6 | Ch. 7 (the body) | Ch. 16 (Neoptolemus receives the arms) | Pays off Book 1 SP-13. |
+| SP-05 | Trojan captives as judges (FT05-03–FT05-05) | Ch. 11 | Ch. 12 (Aias's madness) | Ch. 28–29 (the Trojan women kill Polymestor's sons) | The captives judge, and later their hands take vengeance. |
+| SP-06 | Aias's seven-hided shield bequeathed to Eurysaces (AJ-14, AJ-40; Q-012) | Ch. 12 | — | Ch. 12 (Teucer brings the arms for burial, leaving the shield) | Seed for the Salaminian house; not used later in Book 2. |
+| SP-07 | Helenus's prophecy (LIL-06) | Ch. 13 | Ch. 13–14 (Philoctetes healed, Paris killed) | Ch. 20–21 (Palladium), Ch. 22 (the fall) | The captured seer gives the Greeks the key. |
+| SP-08 | Philoctetes's bow and arrows (LIL-07–LIL-08; PH-32) | Ch. 13 | Ch. 14 (kills Alexandrus in single combat) | Ch. 14 | "The world hath only one" (PH-32). |
+| SP-09 | The Palladium copy stolen; the true Palladium hidden (SAC-13; Q-003) | Ch. 20 | Ch. 21 (Sinon says the Horse is an offering for the stolen image) | Ch. 21 (the Horse is dragged in) | The Achaeans carry off a copy; the true image stays hidden. |
+| SP-10 | Laocoon's warning against the Horse (FT12-07) | Ch. 21 | Ch. 21 (two serpents destroy Laocoon and one son, SAC-03) | Ch. 21 (Aeneas's followers withdraw to Ida) | C-017: the blinded, surviving Laocoon of *Fall of Troy* is not canon. |
+| SP-11 | Neoptolemus's objection to the Horse (FT12-03) | Ch. 19 | Ch. 19 (he enters first, FT12-06) | Ch. 22–23 (the sack; Priam) | He who despises the stratagem is its first spear |
+| SP-12 | Astyanax, son of Hector (IL24-15; Book 1 SP-10) | Book 1 Ch. 14 | Ch. 27 (Andromache's grief) | Ch. 27 (hurled from the wall by Odysseus, C-001) | The end of Hector's line |
+| SP-13 | Achilles's ghost, the golden urn, and Polyxena (FT14-05; HE-16) | Ch. 9 (the urn) | Ch. 26 (the ghost) | Ch. 26 (Polyxena sacrificed at the tomb) | Pays off Book 1 SP-14 (Achilles's funeral) |
+| SP-14 | The outrage on Cassandra in Athena's fane (SAC-07; TW-08–TW-10) | Ch. 24 | Ch. 24 (the image and floor quake) | Book 3 (Athena's storm, T50.02–T50.05; SAC-12) | The victors' moral loss; not yet paid in Book 2 |
+| SP-15 | Polymestor's prophecy: Clytemnestra kills Cassandra and Agamemnon in the bath (HE-44) | Ch. 29 | Ch. 30 (Cassandra's bridal hymn) | Book 3 (T58.01–T58.03) | Sets up Book 3's Argos strand |
+
+### Chapter Overview
+
+| Ch. | POV | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
+| :---: | :--- | :--- | :--- | :---: | :--- | :--- |
+| 1 | Hecuba | Tenth year — after Hector's burial, day 1 | `troy` | 3,000 | Penthesileia comes from Thermodon; Priam receives her as a daughter; she vows to kill Achilles and burn the ships | Setup: SP-01 |
+| 2 | Cassandra | Tenth year — next dawn, the Amazon's battle | `troy` | 3,000 | Priam's eagle-and-dove omen; the Amazons fight; Achilles and Aias enter the battle | Payoff: SP-01 (part) |
+| 3 | Hecuba | Tenth year — same day, afternoon → next dawn | `troy` | 3,000 | Achilles kills Penthesileia; Thersites is killed; the Trojans bury her beside Laomedon | Payoff: SP-01 |
+| 4 | Cassandra | Tenth year — days after the burial | `troy` | 3,000 | Achilles is purified on Lesbos; Memnon feasts in Troy; Polydamas advises returning Helen; Paris shouts him down | Setup: SP-02 |
+| 5 | Hecuba | Tenth year — the battle day after the feast | `troy` | 3,100 | Memnon kills Antilochus, spares Nestor, and is killed by Achilles | |
+| 6 | Cassandra | Tenth year — evening of Memnon's death → next evening | `troy` | 3,000 | Eos takes Memnon's body; Apollo warns Achilles; Achilles is killed by Paris and Apollo | Payoff: SP-03, SP-04; Plot Point 1 |
+| 7 | Hecuba | Tenth year — same day, afternoon → night | `troy` | 3,000 | The fight for Achilles's body; Glaucus killed; Aeneas and Paris wounded; the Achaeans carry the body away | |
+| 8 | Cassandra | Tenth year — that night → many days | `troy` | 2,900 | The laying-out of Achilles; Briseis's lament; Thetis and the Muses mourn | |
+| 9 | Hecuba | Tenth year — days after, the pyre → burial | `troy` | 3,000 | Achilles's pyre; bones in the golden urn; Thetis takes him to the White Island; Glaucus is buried | Payoff: SP-03; Setup: SP-13 |
+| 10 | Cassandra | Tenth year — the day after the burial | `troy` | 3,000 | Achilles's funeral games; the Greeks win the arms of Troilus, Memnon, and Cycnus and Eetion's cup | |
+| 11 | Hecuba | Tenth year — after the games → dusk | `troy` | 3,100 | Thetis sets out Achilles's arms; Trojan captives award them to Odysseus; Aias is mad | Setup: SP-05 |
+| 12 | Cassandra | Tenth year — night after the award → burial | `troy` | 2,900 | Athena drives Aias mad; he kills himself; buried in a coffin because of the king's anger | Payoff: SP-05; Setup: SP-06 |
+| 13 | Cassandra | Tenth year — days after Aias's burial | `troy` | 3,000 | Helenus is caught and prophesies; Diomedes and Odysseus bring Philoctetes; Machaon heals him | Setup: SP-07, SP-08 |
+| 14 | Hecuba | Tenth year — days after Philoctetes's healing | `troy` | 3,000 | Philoctetes kills Alexandrus in single combat; the Trojans bury him; Deiphobus marries Helen | Payoff: SP-08 |
+| 15 | Neoptolemus | Tenth year — days after Deiphobus's marriage | `scyros` → `troy` | 3,100 | The Achaeans summon Achilles's son; Deidameia pleads; he leaves Scyros with twenty men | |
+| 16 | Neoptolemus | Tenth year — arrival day → night | `troy` | 2,900 | Neoptolemus receives Achilles's arms, fights on the wall, is greeted by Phoenix; Briseis sees him | Payoff: SP-04 |
+| 17 | Neoptolemus | Tenth year — days after his arrival | `troy` | 3,000 | Eurypylus comes from the Caicus, kills Machaon, and routs the Achaeans | |
+| 18 | Neoptolemus | Tenth year — after the truce → dawn | `troy` | 3,000 | Neoptolemus kills Eurypylus with the Pelian spear; Zeus veils Troy; force cannot take the city | |
+| 19 | Neoptolemus | Tenth year — after Eurypylus's burial | `troy` → `tenedos` | 3,000 | Calchas's omen; Neoptolemus objects to the Horse; Epeius builds it in three days; the heroes enter; the fleet sails to Tenedos | Setup: SP-11 |
+| 20 | Cassandra | Tenth year — night after the fleet sails to Tenedos | `troy` | 2,900 | Odysseus spies in Troy and plots with Helen; he and Diomedes steal the Palladium copy | Setup: SP-09 |
+| 21 | Cassandra | Tenth year — dawn → midnight | `troy` | 3,100 | Sinon's tale; the Trojans drag the Horse in; Laocoon and his son are destroyed; Cassandra's firebrand is torn away | Payoff: SP-07, SP-09, SP-10; All Is Lost |
+| 22 | Neoptolemus | Tenth year — midnight → dawn | `troy` | 3,100 | Sinon's torch signal; the Horse opens; the gates; the sack begins | Plot Point 2 |
+| 23 | Neoptolemus | Tenth year — same night | `troy` | 2,900 | Neoptolemus kills Priam at the altar of Zeus Herceius | |
+| 24 | Cassandra | Tenth year — same night | `troy` | 3,000 | Aias son of Oileus drags Cassandra from Athena's temple; the image quakes; Helen is led out; the city falls | Setup: SP-14 |
+| 25 | Neoptolemus | Tenth year — dawn after the sack | `troy` | 3,000 | Antenor's halls spared; Aeneas put aboard Neoptolemus's ships as a prize; Aethra found; Laodice swallowed; Troy burns | |
+| 26 | Neoptolemus | Tenth year — night → dawn | `troy` | 3,100 | Menelaus and Helen reconcile; Achilles's ghost demands Polyxena; Neoptolemus kills her at the tomb; Antenor buries her | Payoff: SP-13 |
+| 27 | Hecuba | Tenth year — after the sacrifice → the ships | `troy` → `thrace` | 2,900 | Astyanax is hurled from the wall; Andromache is taken by Neoptolemus; the captives are allotted and led to the ships; the fleet crosses to Thrace | Payoff: SP-12 |
+| 28 | Hecuba | Tenth year — three dawns after leaving Troy | `thrace` | 3,000 | Polydore's corpse is found; Hecuba appeals to Agamemnon; Polymestor comes for the treasure; his sons are killed and he is blinded | Payoff: SP-02, SP-05 |
+| 29 | Hecuba | Tenth year — same day | `thrace` | 3,000 | Agamemnon judges Polymestor; Polymestor foretells Agamemnon's murder; Hecuba is turned to a hound and then stone | Payoff: SP-15 → Book 3 |
+| 30 | Cassandra | Tenth year — the next days | `thrace` | 3,000 | The fleet loads its spoil and captives for home; Cassandra sings her bridal hymn; the fleet prepares to sail into the Returns | Setup for Book 3 |
+
+### Chapter Cards
+
+#### ACT I — THE LAST CHAMPIONS (Chapters 1–9)
+
+#### Chapter 1 — The Amazon
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year of the war — the day after Hector's burial; days unstated (T24.01).
+- **POV character:** Hecuba
+- **Graph route:** `troy` *(Penthesileia comes from off-map Thermodon; no map node)*
+- **Chapter objective:** Hecuba wants to hold her household together after Hector's burial; when the Amazon comes, she wants to know whether Priam is right to hope again.
+- **Core beats:**
+  1. Troy after Hector's burial: the Trojans stay in Priam's city, afraid before Achilles; they remember all he has killed, how he slew Hector and dragged his body round Troy (FT01-02; AET-12 is the boundary from the *Iliad*). Hecuba in the palace with Andromache, Cassandra, and Polyxena.
+  2. From Thermodon comes Penthesileia, fleeing reproach and evil fame for her sister Hippolyte, whom she struck dead with her spear unintentionally (she had hurled it at a stag); she comes to cleanse the pollution of murder and appease the Erinyes (FT01-02; AET-02). Twelve Amazon princesses follow her: Clonie, Polemusa, Derinoe, Evandre, Antandre, Bremusa, Hippothoe, Harmothoe, Alcibie, Derimacheia, Antibrote, Thermodosa (FT01-02).
+  3. Priam leads Penthesileia into his halls, honours her as a daughter returned from a far country "in the twentieth year", gives her costly gifts, and pledges more if she saves Troy; she promises to lay Achilles low, smite the Argive host, and burn the ships (FT01-03).
+  4. Andromache, Eetion's daughter, hears her vaunt and silently laments: Hector was mightier than she and yet was slain; Penthesileia has no strength to match Achilles (FT01-03).
+  5. Cassandra warns the hall against the new hope (CYP-09; the pattern of FT12-10). At Pallas's prompting, a deceitful dream stood over Penthesileia in the likeness of her father Ares, kindling her to meet fleet-footed Achilles, so that she should become a curse to Troy and to herself (FT01-04); Penthesileia tells the dream, and Cassandra reads it.
+- **Chapter turn / outcome:** The palace receives the Amazon as a daughter and a deliverer; Hecuba sees that the city's hope rests on a dream.
+- **Continuity & rule links:** T24.01; AET-02, AET-12; FT01-02–FT01-04; W-001, W-003, W-006; `troy`; charter Book 2 anchor Hecuba; C-046 (Hecuba's father Dymas) not touched.
+- **Setups / payoffs:** Seeds SP-01 (the boast and Athena's dream); opens Book 2 from the end of Book 1 (Hector buried, Troy afraid).
+- **Divine mediation:** Athena's deceitful dream is mediated through Penthesileia's telling and Cassandra's reading; no scene on Olympus.
+- **Canon basis / invented:** T24.01; AET-02, AET-12; FT01-02–FT01-04. `Invented (Gap)`: the palace mourning scenes, Hecuba's conversations with Andromache and Cassandra, the staging of the feast, and the manner of Penthesileia's telling of the dream.
+
+#### Chapter 2 — The Eagle and the Dove
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — next dawn → the Amazon's battle day (T24.02).
+- **POV character:** Cassandra
+- **Graph route:** `troy`
+- **Chapter objective:** Cassandra wants to read the omens of the day and to make someone listen before the Amazon leads the city out.
+- **Core beats:**
+  1. Dawn: Penthesileia arms in the gifts of Ares: golden greaves, a rainbow-radiant corslet, a brand in an ivory and silver sheath, a shield like the young moon, and a helmet streaming with golden hair; she takes two javelins and a huge double-edged halberd that Eris gave to Ares' child; she rides a swift horse, the gift of Oreithyia, bride of the North Wind (FT01-05).
+  2. Priam prays to Zeus of Ida; an eagle darts to the left with a gasping dove in its talons; Priam fears she will not return alive (FT01-05). Cassandra reads the omen; the hall turns from her as from a raving tongue (the pattern of FT12-10).
+  3. The battle: Penthesileia kills Molion, Persinous, Eilissus, Antitheus, Lernus, Hippalmus, Haemon's son, and Elasippus; Derinoe kills Laogonus; Clonie kills Menippus of Phylace; Podarces son of Iphiclus kills Clonie; Penthesileia drives her spear through Podarces' right arm and he dies among his friends; Idomeneus kills Bremusa; Meriones kills Evandre and Thermodosa; Aias son of Oileus kills Derinoe; Diomedes kills Alcibie and Derimacheia; Sthenelus kills Cabeirus of Sestos; Paris's arrow misses Sthenelus and kills Evenor of Dulichium; Meges kills Itymoneus and Agelaus; Polypoetes kills Dresaeus (FT01-06).
+  4. Tisiphone, daughter of Antimachus and wife of Meneptolemus, tries to rouse the Trojan women to battle, saying that if they do not fight they will be dragged into captivity; Theano counsels them to stay in their bowers, saying the Amazons are trained in war and the Achaeans are falling fast; the women stay (FT01-07).
+  5. Aias son of Telamon and Achilles had been lying on Patroclus's grave-mound, held back from battle by one of the gods until many Greeks should fall; they arm and come; Achilles kills the Amazons Antandre, Polemusa, Antibrote, Hippothoe, and Harmothoe; Aias kills Deiochus, Hyllus, Eurynomus, and Enyeus (FT01-08).
+- **Chapter turn / outcome:** With Achilles and Aias on the field, the Amazon's day turns; Troy's new hope now depends on one combat with Achilles.
+- **Continuity & rule links:** T24.02; AET-02; FT01-05–FT01-08; W-001, W-003, W-006.
+- **Setups / payoffs:** Demonstrates SP-01 (god-given gear cannot match Achilles's shield).
+- **Canon basis / invented:** T24.02; FT01-05–FT01-08. `Invented (Gap)`: Cassandra's vantage on the wall, her exchanges with the women, and the sensory staging of the battle.
+
+#### Chapter 3 — The Death of Penthesileia
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — same day, afternoon → the burial at dawn (T24.03, T25.01, T24.04).
+- **POV character:** Hecuba
+- **Graph route:** `troy`
+- **Chapter objective:** Hecuba wants Penthesileia to come back alive; when the body is brought, she wants to bury her like a daughter and keep the house from despair.
+- **Core beats:**
+  1. Penthesileia's first lance shatters on Achilles's Hephaestus-made shield; her second strikes Aias's silver greave and is foiled, for fate had ordered that no foe's blade should taste Aias's blood; Achilles taunts her; as she thinks of ransom or supplication, he spears her above the right breast, then drives his spear through her horse and through her; steed and rider die together (FT01-09).
+  2. Achilles strips her helmet; Aphrodite makes her beautiful even in death so that Achilles is pierced with repentant love and imagines taking her home as his queenly bride to Phthia (FT01-10). Ares swoops from Olympus to avenge his daughter and reaches Ida; Zeus sends thunder and lightning; Ares remembers other sons of Zeus who died and turns back (FT01-10).
+  3. Thersites mocks Achilles for pitying and lusting after the Amazon; Achilles strikes him under the ear with a buffet and kills him; the Achaeans rejoice; Diomedes, kin of Thersites (Agrius was brother of Oeneus; Oeneus begat Tydeus; Tydeus begat Diomedes), is angered and nearly fights Achilles; the other Greeks reconcile them (FT01-11; AET-03).
+  4. At a herald's request from Priam, the Atreid kings give Penthesileia's body and armour to the Trojans; they burn her on a high pyre outside the city wall with costly treasures, gather her bones into a casket, and bury her on an outstanding tower beside the bones of Laomedon; the Amazons are buried in the plain (FT01-12; AET-02).
+  5. The Greeks bury Podarces apart in a mound, thrust Thersites's corpse into a separate pit, and feast in Agamemnon's tent until dawn (FT01-12).
+- **Chapter turn / outcome:** Troy's new defender is buried beside Laomedon; the Achaeans feast. The city's hope is a tomb again.
+- **Continuity & rule links:** T24.03, T25.01, T24.04 (R3 order: T24.04 follows T25.01); AET-02, AET-03; FT01-09–FT01-12; W-001, W-002, W-005, W-006; C-027 (Thersites is slain here, before Memnon arrives).
+- **Setups / payoffs:** Pays off SP-01.
+- **Divine mediation:** Aphrodite's grace on the dead Amazon, Ares's aborted descent, and Zeus's thunder reach Hecuba only as the beauty of the body, the thunder over Ida, and the report of the field.
+- **Canon basis / invented:** T24.03, T25.01, T24.04; AET-02, AET-03; FT01-09–FT01-12. `Invented (Gap)`: Hecuba's reception of the body, the funeral arrangements in Troy, and the palace's grief.
+
+#### Chapter 4 — The Cup of Dardanus
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — days after Penthesileia's burial; Memnon's arrival and feast (T25.02, T26.01).
+- **POV character:** Cassandra
+- **Graph route:** `troy` *(offstage to Cassandra: Achilles `troy` → [ship, time unstated] → `lesbos` → [ship, time unstated] → `troy`, AET-04; Memnon comes from off-map Aethiopia)*
+- **Chapter objective:** Cassandra wants to know what the purification of Achilles and the coming of Memnon mean for Troy; she watches her father stake the house on another stranger.
+- **Core beats:**
+  1. Word from the Achaean camp: Achilles sails to Lesbos, sacrifices to Apollo, Artemis, and Leto, and is purified by Odysseus from the blood of Thersites (AET-04; W-007). The man who killed Hector is clean to fight again.
+  2. In Troy, Thymoetes despairs and asks whether to fight or flee; Priam urges defence of the walls until Memnon comes with his Aethiopians, saying he had long since sent for him (FT02-01).
+  3. Memnon, son of Eos and Tithonus, comes with a countless host of swarthy Aethiopians; Priam welcomes and feasts him; Priam pledges him in the huge golden cup of Dardanus, made by Hephaestus for Zeus when Zeus gave him Aphrodite as bride, passed Zeus → Dardanus → Erichthonius → Tros → Ilus → Laomedon → Priam; Memnon tells of Tithonus's strange immortality and of his journeying, including his defeat of the Solymi who barred his way (FT02-02; AET-05).
+  4. Polydamas advises returning Helen and her wealth, even twofold, to save Troy; Paris reviles him; Polydamas retorts; the Trojans approve Polydamas in their hearts but hold Priam and Helen in awe (FT02-01).
+  5. Zeus warns the gods that the morrow's battle will bring grief and forbids them to clasp his knees for any son; the gods steel their hearts and return to their mansions (FT02-03).
+- **Chapter turn / outcome:** Troy puts its hope in a son of Dawn; the one counsel that might have saved the city is shouted down in the hall.
+- **Continuity & rule links:** T25.02, T26.01; AET-04, AET-05; FT02-01–FT02-03; W-001, W-003, W-006, W-007, W-010; `troy`, `lesbos`.
+- **Setups / payoffs:** Seeds SP-02 (the golden cup of Dardanus).
+- **Divine mediation:** Achilles's purification is reported from the camp; Zeus's warning comes to Cassandra as prophetic sight and a roll of thunder; no scene on Olympus.
+- **Canon basis / invented:** T25.02, T26.01; AET-04, AET-05; FT02-01–FT02-03. `Invented (Gap)`: Cassandra's observations of the feast and of Priam's gift, her exchanges with Helen and Polyxena, and the staging of the Trojans' reaction to Polydamas.
+
+#### Chapter 5 — The Son of Dawn
+
+- **Target words:** 3,100
+- **Timeline stamp:** Tenth year — the battle day after Memnon's feast, dawn → afternoon (T27.01–T27.02).
+- **POV character:** Hecuba
+- **Graph route:** `troy`
+- **Chapter objective:** Hecuba wants Memnon to save the city and to hold the palace while the day's news comes from the field.
+- **Core beats:**
+  1. In the battle Achilles kills Thalius and Mentes and many others; Memnon kills Pheron and Ereuthus of Thryus; Antilochus kills an Aethiop comrade of Memnon; Memnon kills Antilochus son of Nestor, the spear piercing above the breast to the heart (FT02-04; AET-06).
+  2. Nestor grieves and calls Thrasymedes. Thrasymedes and Phereus attack Memnon; Phereus kills Polymnius son of Meges; Thrasymedes kills Laomedon. Memnon spares aged Nestor out of reverence for his grey hairs; Nestor, Thrasymedes, and Phereus draw back (FT02-05).
+  3. Memnon routs the Argives toward the Hellespont, killing many; his helpers include Alcyoneus, Nychius, the son of Asius, Clydon, and Alexippus; Nestor kills Meneclus (FT02-06).
+  4. Nestor appeals to Achilles to save Antilochus's corpse. Achilles fights Memnon with spear and then sword; Achilles plunges his sword under Memnon's breast-bone and kills him; the Myrmidons strip the dead man's arms; the Trojans flee and Achilles pursues (FT02-07; AET-06).
+  5. From the wall Hecuba sees the Trojan flight turn toward the city; the women take heart, and then see Achilles driving on.
+- **Chapter turn / outcome:** Memnon is dead and Achilles still holds the field, driving the Trojans to the walls; the last great ally has fallen in a day.
+- **Continuity & rule links:** T27.01–T27.02; AET-06; FT02-04–FT02-07; W-005.
+- **Canon basis / invented:** T27.01–T27.02; AET-06; FT02-04–FT02-07. `Invented (Gap)`: Hecuba's vantage on the wall and the palace's reaction to the day's reports.
+
+#### Chapter 6 — The Grief of Eos
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — the evening of Memnon's death (Eos) → the next dawn (Antilochus's burial; Achilles's death) → evening (T27.03, T28.01–T28.02).
+- **POV character:** Cassandra
+- **Graph route:** `troy` *(Memnon's body: `troy` → [divine, time unstated] → off-map Aesopus; Apollo's action is divine, at `troy`)*
+- **Chapter objective:** Cassandra wants to see what the gods mean by this day; she watches the last hope die and then watches Achilles come to the wall.
+- **Core beats:**
+  1. Eos palls herself in clouds; her Light Breathings come down, catch up Memnon's body, and bear him through silver mists; blood-gouts from his limbs become the river Paphlagoneion, which once a year turns to blood with a foul stench; the Aethiopians are changed into birds called "the Memnons", which still wheel over his tomb with wailing cries; the winds set his corpse by the river Aesopus, where the Nymphs plant a grove around his barrow; Eos laments with twelve maidens and the Pleiads, then returns to heaven after Zeus thundered (FT02-08). Under C-018 canon: Eos obtained immortality for her son from Zeus and bestowed it on him (AET-06); the burial by the Aesopus and the "Hades or Elysium" notice are Tier 2 texture only.
+  2. At dawn the Pylian spearmen carry Antilochus's corpse to the ships and bury him by the Hellespont; Achilles, wroth for Antilochus, arms for vengeance on the Trojans (FT03-01).
+  3. Achilles routs the Trojans toward the city; Apollo, wroth at the slaughter, descends and warns him to draw back before an Olympian god abases his pride; Achilles defies him and threatens to smite him (FT03-02).
+  4. Apollo vanishes into cloud and shoots a baleful shaft that leaps to Achilles's ankle (FT03-03). Under C-013 canon: Achilles is killed by Paris and Apollo (AET-07); Paris's arrow and Apollo's shaft strike together, and Apollo's deadly darkness hides the archer (FT03-03–FT03-04: the arrow is caught by a gust of wind and given back to Apollo as he treads Zeus's threshold).
+  5. Achilles says his heart forebodes that Apollo smote him and recalls Thetis's prophecy that by Apollo's shafts he would die before the Scaean gates (FT03-03). Dying, he still kills Orythaon, Hipponous, and Alcathous and many fleeing Trojans; his limbs grow chill, he leans on his spear, shouts a threat against the Trojans, and falls and dies (FT03-06).
+- **Chapter turn / outcome:** Achilles is dead. **Plot Point 1.**
+- **Continuity & rule links:** T27.03, T28.01, T28.02; AET-06, AET-07; FT02-08, FT03-01–FT03-04, FT03-06; C-013, C-018; W-001, W-002, W-003, W-009.
+- **Setups / payoffs:** Pays off Book 1 SP-13 (Xanthus's and Hector's prophecies of Achilles's death by a man and a god).
+- **Divine mediation:** Eos's carrying-off of Memnon, Apollo's cloud and shaft, and the gods' pleasure are seen only as Cassandra perceives them from Pergamus and in her prophetic sight. FT03-05 (Hera upbraiding Apollo before the gods) is not staged.
+- **Canon basis / invented:** T27.03, T28.01–T28.02; AET-06, AET-07; FT02-08, FT03-01–FT03-04, FT03-06; C-013. `Invented (Gap)`: Cassandra's vision frame, her vantage, and the moment the Trojans first know Achilles has fallen.
+
+#### Chapter 7 — The Body of Achilles
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — same day, afternoon → night (T28.03).
+- **POV character:** Hecuba
+- **Graph route:** `troy` *(the fight before `troy`)*
+- **Chapter objective:** Hecuba wants to know whether the Trojans can seize Achilles's body and what the day has cost her city.
+- **Core beats:**
+  1. Paris urges the Trojans to seize Achilles's corpse and drag it into Troy with Hector's horses (FT03-07). Glaucus, Aeneas, Agenor, and others attack the body; Aias son of Telamon bestrides it and defends it (FT03-07; AET-08).
+  2. Aias kills Agelaus son of Maion, Thestor, Ocythous, Agestratus, Aganippus, Zorus, Nessus, and Erymas the Lycian; Glaucus attacks Aias (the spear pierces the sevenfold hides of Aias's shield but stops at the corslet), taunts him, and Aias kills him; Aeneas and his comrades recover Glaucus's body and send it to Troy; Aias wounds Aeneas in the right forearm; Aeneas retreats to Troy for healing (FT03-07).
+  3. Odysseus fights beside Aias and kills Maenalus, Atymnius, and Proteus; Alcon son of Megacles wounds Odysseus's right knee; Odysseus kills Alcon (FT03-08).
+  4. Paris shoots at Aias; Aias throws a stone that crashes through Paris's crested helm; Paris is carried to Troy; Aias shouts that Paris has escaped death that day but will soon die by an Argive or by his own hand (FT03-09).
+  5. The Trojans flee into Troy; the Achaeans leave the enemy dead unstripped for a while; the kings carry Achilles's body to his tent before the ships; Aias, Phoenix, and Agamemnon mourn; the host laments (FT03-10). In Troy, one Trojan exults over Achilles's fall; a wiser man answers that Aias, Diomedes, and the Atreidae still live (FT04-02). Hecuba watches Aeneas and Paris brought in wounded.
+- **Chapter turn / outcome:** Achilles's body is lost to Troy; the gods have not given the Trojans victory; the war goes on without Achilles, but not without the Achaeans.
+- **Continuity & rule links:** T28.03; AET-08; FT03-07–FT03-10, FT04-02; W-005, W-011.
+- **Setups / payoffs:** Seeds Glaucus's burial (Ch. 9) and Aias's fate (Ch. 12).
+- **Canon basis / invented:** T28.03; AET-08; FT03-07–FT03-10, FT04-02. `Invented (Gap)`: Hecuba's vantage on the wall, the bringing-in of the wounded, and the palace's reaction.
+
+#### Chapter 8 — The Laying-Out of Achilles
+
+- **Target words:** 2,900
+- **Timeline stamp:** Tenth year — that night → many days (T29.01).
+- **POV character:** Cassandra
+- **Graph route:** `troy` *(the rite at `achaean_camp` is perceived in Cassandra's prophetic sight; not her movement)*
+- **Chapter objective:** Cassandra wants to see how the Achaeans honour the dead man and what it means for Troy.
+- **Core beats:**
+  1. Cassandra's sight crosses the plain: the host laments; Aias, Phoenix, and Agamemnon mourn (FT03-10).
+  2. Nestor counsels washing the body and ceasing from lament. The Achaeans wash Achilles and lay him on a couch in a sea-purple robe his mother gave him at his first sailing against Troy; Athena puts ambrosia on his head, keeping the flesh taintless and making him seem a living sleeper (FT03-11).
+  3. Captive women from Lemnos and Eetion's Thebes lament; Briseis grieves most, saying that Achilles took from her every bondmaid's task and held her like a wife, and that some new Achaean master will bear her to Sparta or Argos (FT03-12).
+  4. The Nereids and the Muses come to mourn; Thetis laments; Calliope counsels her to forbear, recalling that her own son Orpheus died; Thetis and the Muses watch through the night; the Danaans weep many days (FT03-13).
+  5. Cassandra wakes on Pergamus with the names on her lips; the palace does not believe her; the days pass with the Achaean camp silent and the Trojans waiting (invented frame).
+- **Chapter turn / outcome:** The gods themselves mourn Achilles; the city cannot see that the grief of a goddess is the beginning of its end.
+- **Continuity & rule links:** T29.01; AET-09; FT03-10–FT03-13; W-001, W-002, W-003; `achaean_camp`, `troy`.
+- **Divine mediation:** The Achaean rite and Athena's ambrosia are mediated through Cassandra's prophetic sight; no scene on Olympus.
+- **Canon basis / invented:** T29.01; AET-09; FT03-10–FT03-13. `Invented (Gap)`: the vision frame on Pergamus, how Cassandra learns of the Achaean rites, and her waking.
+
+#### Chapter 9 — The Pyre
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — days after the laying-out: the pyre → the burial (T29.02–T29.03, T30.01).
+- **POV character:** Hecuba
+- **Graph route:** `troy` *(the pyre at `achaean_camp`; Thetis: `troy` → [divine, time unstated] → `white_island`, offstage to Hecuba; Glaucus: `troy` → [divine, time unstated] → `lycia`)*
+- **Chapter objective:** Hecuba wants to know what the smoke over the Achaean camp means and whether the gods have at last turned from the Achaeans.
+- **Core beats:**
+  1. The Achaeans build Achilles's pyre from wood brought from Ida; they offer Trojan captives, horses, bulls, sheep, swine, mantles, gold, amber, oil, honey, wine, and incense; the Myrmidons cut their hair and Briseis lays her shorn tresses on the corpse; Zeus sends Hermes to Aeolus to summon the North Wind and West Wind; the pyre burns all day and night (FT03-14).
+  2. The Myrmidons gather Achilles's bones into a silver casket banded and starred with gold, then into a golden vase given by Thetis (made by Hephaestus, a gift of Dionysus); the Argives raise a barrow on the foreland's uttermost end beside the Hellespont (FT03-15). In the *Odyssey*, after seventeen days of mourning Achilles is burned on the eighteenth, his white bones placed in a golden vase made by Hephaestus, a gift of Dionysus, with Patroclus's bones, Antilochus's separate, and a tomb raised on a point jutting over the Hellespont (OD24-02; C-019).
+  3. Achilles's immortal horses mourn and wish to go to Podarge; the Fates hold them to serve Neoptolemus, the fourth after Poseidon, Peleus, and Achilles, and to bear him after death to the Elysian Plain by Zeus's decree (FT03-16).
+  4. Poseidon tells Thetis to end her mourning: Achilles will not abide with the dead but dwell with the gods like Herakles and Dionysus; Poseidon gives him a holy island in the Euxine Sea where he will be honoured as a god with incense and sacrifice; Thetis is comforted; the host goes to the ships; the Muses return to Helicon; the Nereids sink beneath the sea (FT03-17). Under C-019 the Euxine island is the White Island, where Thetis takes Achilles (AET-09).
+  5. The Trojans burn Glaucus before the Dardanian gate; Apollo catches him from the pyre and gives him to the winds, which bear him to Lycia, where a granite rock and a stream called Glaucus are made for his monument (FT04-01).
+- **Chapter turn / outcome:** Achilles is honoured as a god and taken from the pyre; the Achaeans turn next to prizes and games; the gods have not turned from them.
+- **Continuity & rule links:** T29.02–T29.03, T30.01; AET-09, AET-10; FT03-14–FT03-17, FT04-01; C-019; OD24-02; W-002, W-006, W-009; `achaean_camp`, `white_island`, `lycia`, `mount_ida`.
+- **Setups / payoffs:** Pays off SP-03 and Book 1 SP-14 (the golden urn shared with Patroclus); seeds SP-13.
+- **Divine mediation:** The winds, the White Island, and Apollo's carrying of Glaucus are mediated through what Hecuba sees from Troy (the pyre's flame and smoke) and through report.
+- **Canon basis / invented:** T29.02–T29.03, T30.01; AET-09, AET-10; FT03-14–FT03-17, FT04-01; C-019. `Invented (Gap)`: Hecuba's vigil over the burning pyre, the palace's talk, and the way the news of the White Island reaches Troy.
+
+#### ACT II — THE ARMS AND THE HORSE (Chapters 10–21)
+
+#### Chapter 10 — The Games for Achilles
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — the day after Achilles's burial (T30.02).
+- **POV character:** Cassandra
+- **Graph route:** `troy` *(the games at `achaean_camp` are perceived in Cassandra's prophetic sight; not her movement)*
+- **Chapter objective:** Cassandra wants to understand what the Greeks honour and what their prizes mean for Troy.
+- **Core beats:**
+  1. Dawn: Diomedes urges an attack; Aias answers that they must wait for Thetis, who had told him the day before that she would set prizes for Achilles's funeral games; Thetis comes from the sea and sets the prizes (FT04-03). Nestor sings of Thetis and the wedding of Peleus on Pelion; Thetis gives him fleet horses Telephus had given Achilles when Achilles healed him (FT04-04).
+  2. Foot-race: Aias son of Oileus and Teucer ran; a god tripped Teucer on a tamarisk root; Aias won the ten kine from Ida; leeches treated Teucer's ankle (FT04-05). Wrestling: Diomedes and Aias son of Telamon each threw the other once; Nestor stopped them; Thetis gave four captive maids from Lesbos, two to each (FT04-05).
+  3. Boxing: Epeius and Acamas son of Theseus fought; the spectators stopped it; each received a silver bowl (Hephaestus-made, from Euneus in ransom for Lycaon); Podaleirius treated them (FT04-05). Archery: Teucer sheared the plume from the helm set up by Agamemnon, beating Aias son of Oileus, and won the arms of Troilus (FT04-06).
+  4. Quoit/iron bar: Aias son of Telamon alone could hurl the huge bar once wielded by Antaeus, taken by Hercules and given to Peleus and by Peleus to Achilles; he won the arms of Memnon (FT04-06). Leaping: Agapenor won the arms of Cycnus (FT04-06; the poem's claim that Cycnus smote Protesilaus first is a Tier 2 variant ruled non-canon by C-021). Javelin: Euryalus won a deep silver oil-flask Achilles had taken at Lyrnessus when he killed Mynes (FT04-06). Armed combat: Aias son of Telamon entered alone and received two talents of silver (FT04-06).
+  5. Chariot race: Menelaus, Eurypylus, Eumelus, Thoas, and Polypoetes drove (the text has a lacuna); Menelaus won Thetis's golden cup, once Eetion's; Thoas and Eurypylus fell from their cars and were healed by Podaleirius (FT04-07). Horse race: Agamemnon won; Sthenelus, on a steed of Arion's line, swerved but came second; Agamemnon received Polydorus's silver-wrought breastplate; Sthenelus received Asteropaeus's helm, two lances, and a taslet; every rider got a gift; Odysseus was absent because of the wound Alcon gave him in the fight around Achilles (FT04-08).
+  6. Cassandra's reading (`Invented (Gap)` frame): from the walls she watches the smoke and the games; her sight shows her the prizes; the Greeks divide the arms of the men they killed (Troilus, Memnon, Cycnus) and the cup of Eetion; Achilles's own arms wait their turn.
+- **Chapter turn / outcome:** The games end and the prizes are won; Thetis has one prize left to set out.
+- **Continuity & rule links:** T30.02; AET-10; FT04-03–FT04-08; C-021; W-011; `achaean_camp`, `troy`.
+- **Divine mediation:** Thetis's arrival and the gods' involvement in the foot-race are mediated through Cassandra's sight; no scene on Olympus.
+- **Canon basis / invented:** T30.02; AET-10; FT04-03–FT04-08. `Invented (Gap)`: the vision frame from the walls, and how Cassandra learns the winners and prizes.
+
+#### Chapter 11 — The Arms of Achilles
+
+- **Target words:** 3,100
+- **Timeline stamp:** Tenth year — after the games, that same day → dusk (T31.01).
+- **POV character:** Hecuba
+- **Graph route:** `troy`
+- **Chapter objective:** Hecuba wants to know why the Achaean camp is in uproar after its games and whether the Greeks are falling out among themselves.
+- **Core beats:**
+  1. After the games Thetis laid Achilles's arms in the midst: the shield (heaven, clouds, moon, sun, stars, birds; Tethys and Ocean; rivers; lions, jackals, bears, panthers, boars and hunters; wars, Panic, Dread, Enyo, Strife, the Erinyes, the Fates, Gorgons; Peace, Justice, harvest, ploughing, banquet with pipe and harp, Aphrodite rising from the sea with Desire and the Graces, the Nereids leading Thetis to Peleus's wedding, ships in storm, Poseidon with dolphins, Ocean round the rim); the helmet (Zeus battling the Titans); the unpierceable corslet; the greaves; the sword with golden belt and ivory haft; and the Pelian spear, still breathing the reek of Hector's blood (FT05-01).
+  2. Thetis says whoever rescued Achilles's corpse may win the arms (FT05-02). Aias and Odysseus both claim them; Aias names Idomeneus, Nestor, and Agamemnon as judges; Odysseus agrees (FT05-02).
+  3. Nestor privately warns Idomeneus and Agamemnon that whichever of the two loses will be wrathful, and advises that the Trojan captives judge which man the Trojans feared most and who saved Achilles's body; Agamemnon agrees; the three named judges refuse to judge; the Trojan captives are set to judge (FT05-03).
+  4. Speeches: Aias says he defended and bore away Achilles's body while Odysseus cowered, and that Odysseus contrived Palamedes's death and left Philoctetes on Lemnos. Odysseus answers that wit excels brute strength, that he brought Achilles to Troy, and that he seamed his own body with cruel stripes and entered Troy to learn the Trojans' counsels (FT05-04).
+  5. The Trojan captives award the arms to Odysseus "with one consent". Aias is seized with dark madness; his friends lead him to the ships (FT05-05; AET-11; LIL-02–LIL-04). In Troy, Hecuba hears the shouting in the Achaean camp and wonders; Polyxena is with her (`Invented (Gap)` frame).
+- **Chapter turn / outcome:** The arms go to Odysseus; Aias is mad; the Greeks' victory-gifts are split by envy.
+- **Continuity & rule links:** T31.01; AET-11; LIL-02–LIL-04; FT05-01–FT05-05; W-011; `achaean_camp`, `troy`.
+- **Setups / payoffs:** Seeds SP-05 (the Trojan captives as judges).
+- **Canon basis / invented:** T31.01; AET-11; LIL-02–LIL-04; FT05-01–FT05-05. `Invented (Gap)`: Hecuba's vantage and what the sound of the Achaean camp carries to Troy; the presence of Polyxena.
+
+#### Chapter 12 — The Madness of Aias
+
+- **Target words:** 2,900
+- **Timeline stamp:** Tenth year — night after the award → next day → burial (T32.01).
+- **POV character:** Cassandra
+- **Graph route:** `troy`
+- **Chapter objective:** Cassandra wants to know what the gods have done to Aias and what it means that Athena has struck the Greeks' greatest defender.
+- **Core beats:**
+  1. Night: Thetis and the Nereids return to the sea; the Argives sleep; Aias in fury plans to burn the ships or kill Odysseus and the Argives; Athena, mindful of Odysseus's sacrifices, smites Aias with madness and turns his slaughter toward the flocks (FT05-06; LIL-04; AET-11). In Sophocles's *Ajax*, Athena shows the mad Aias to Odysseus: he has slaughtered the army's flocks and herds, thinking them the Argives, and she makes Aias unable to see Odysseus (AJ-03–AJ-05).
+  2. Aias drags the animals home and tortures them; he hails Athena, boasts that his sword is dyed in Argive blood and that the Atreidae are dead and Odysseus bound inside; Athena tells him to spare nothing of his intent (AJ-05). Then the fit passes; he sees the wreckage, groans, falls among the slaughtered animals, demands that Tecmessa tell him what happened, cries out, fasts, and sits brooding (AJ-10).
+  3. Tecmessa, daughter of Phrygian Teleutas and Aias's spear-won bride, reports his midnight slaughter and pleads for herself and Eurysaces (AJ-08–AJ-13). Aias asks to see his son and entrusts him to Teucer and the Salaminian warriors to carry home to Telamon and Eriboea; he bequeaths him his seven-hided shield and says the rest of his arms shall lie where he is buried (AJ-14). Calchas reveals that Athena's wrath will last only this one day and that Aias must be kept indoors if Teucer is to see him alive (AJ-19–AJ-20).
+  4. Aias re-enters with a bright sword, says Time has changed his will and that he will bury the sword where none shall see it, and asks Tecmessa to pray; the Chorus rejoices, thinking him reconciled (AJ-16–AJ-17). At a lonely place beyond Rhoeteum he prays to Zeus, Hermes, the Erinyes, and the Sun and falls on his sword (AJ-22–AJ-23). Under C-023 the canonical wound is the throat wound of *Fall of Troy* V (FT05-07): Aias thrusts the sword called Hector's through his throat. The Sophoclean planted sword and chest wound (and the reversal of the sword and girdle gifts, C-022) are Tier 3 variants.
+  5. Tecmessa discovers the body and covers it with a mantle (AJ-24); Teucer mourns and is restrained from suicide (FT05-08; AJ-26); Menelaus and Agamemnon forbid burial (AJ-29–AJ-34); Teucer defies them (AJ-31); Odysseus persuades Agamemnon to permit burial (AJ-37–AJ-38); Teucer thanks Odysseus but refuses his hand in the rite (AJ-39). Under C-014, Aias is buried simply in a coffin because of the king's anger (LIL-05); the elaborate pyre and barrow of FT05-09 are a Tier 2 variant. Agamemnon promises Tecmessa and Eurysaces protection (FT05-08). Eurysaces is designated heir of the shield (Q-012).
+  6. In Troy: the Achaeans' mourning is heard across the plain; the Trojans take heart; Cassandra knows by her sight what was done.
+- **Chapter turn / outcome:** Aias is dead and buried in a coffin because of a king's anger; the Greeks have lost their champion, but Troy has not gained a defender.
+- **Continuity & rule links:** T32.01; AET-13; LIL-04, LIL-05; FT05-06–FT05-08; AJ-03–AJ-49; C-014, C-022, C-023; Q-012; W-001, W-011.
+- **Setups / payoffs:** Pays off SP-05 (the Trojan captives' award) and seeds SP-06 (the shield bequeathed to Eurysaces).
+- **Divine mediation:** Athena's madness is shown through the Achaean report and Cassandra's sight; no scene on Olympus.
+- **Canon basis / invented:** T32.01; AET-13; LIL-04, LIL-05; FT05-06–FT05-08; AJ-03–AJ-49; C-014, C-022, C-023. `Invented (Gap)`: the vision frame and how the news reaches Troy.
+
+#### Chapter 13 — The Bow of Heracles
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — days after Aias's burial (T33.01–T33.03).
+- **POV character:** Cassandra
+- **Graph route:** `troy` *(Helenus is caught near `troy`; offstage to Cassandra: `achaean_camp` → [ship, time unstated] → `lemnos` → [ship, time unstated] → `troy`)*
+- **Chapter objective:** Cassandra wants to know what has become of her brother Helenus and what the Greeks will do next.
+- **Core beats:**
+  1. Odysseus lies in wait and catches Helenus, who prophesies about the taking of Troy (LIL-06). In *Fall of Troy* X, Hera and her handmaids, the Seasons, foretell how Helenus would flee to the mountain in wrath, how the Achaeans would seize him and hale him to the ships, and how by his counsel Diomedes and Odysseus would scale the wall, slay Alcathous the temple-warder, and bear away Pallas the Gracious with her free consent (FT10-06).
+  2. Helenus's prophecy (per Sophocles's *Philoctetes* PH-30, the Merchantman's report; and FT09-06): Troy cannot fall until Philoctetes is brought from Lemnos. In the *Little Iliad*, Diomede accordingly brings Philoctetes from Lemnos (LIL-07). In *Fall of Troy* IX, Calchas says Ilium should not fall until the might of Philoctetes came; the Atreidae send Diomedes and Odysseus to Lemnos (FT09-06). C-024: Tier 1 order and Diomede as bringer; Sophocles's staging of Odysseus and Neoptolemus as the fetchers is a Tier 3 variant.
+  3. On Lemnos: the Lemnian women once killed their husbands for lying with Thracian captive women (FT09-06). In a cave they find Philoctetes wasting with a foul wound, feathers sewn into his cloak from birds he had shot, a quiver of arrows smeared with snake venom, and the great horn-tipped bow made by Heracles; at first he aims at them, but Athena melts his anger; they persuade him to come, wash and feed him, and sail with a fair wind (FT09-07). From Sophocles's *Philoctetes* (texture only): he has lived in the cave "this tenth year" (line 10034), was bitten at Tenedos (C-026), and the bow is "the world hath only one" (PH-32).
+  4. Machaon heals Philoctetes (T33.03; LIL-08; C-025). Agamemnon honours him with seven handmaids, two-score horses, and twelve tripods (FT09-08); Philoctetes forgives the Greeks.
+  5. In Troy: Cassandra hears that Helenus is taken; Hecuba gathers that he has spoken prophecy to the Greeks.
+- **Chapter turn / outcome:** The Greeks now hold the bow that can take Troy and the seer who tells them how; Troy's own seer is their prisoner.
+- **Continuity & rule links:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; PH-30, PH-32, PH-44; C-024, C-025, C-026; Q-013, Q-014; `lemnos`, `troy`, `achaean_camp`.
+- **Setups / payoffs:** Seeds SP-07 (Helenus's prophecy) and SP-08 (Philoctetes's bow).
+- **Divine mediation:** Athena's calming of Philoctetes's anger is reported; Heracles's epiphany in Sophocles's play (Q-014) is a Tier 3 expansion not staged here.
+- **Canon basis / invented:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; C-024, C-025, C-026. `Invented (Gap)`: Cassandra's vision of Lemnos and her reaction to Helenus's capture; the staging of Machaon's healing as reported at Troy.
+
+#### Chapter 14 — The Death of Alexandrus
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — days after Philoctetes's healing (T33.04, T34.01).
+- **POV character:** Hecuba
+- **Graph route:** `troy`
+- **Chapter objective:** Hecuba wants her son Alexandrus to live and the city to endure; when he is brought home dead, she wants to bury him and hold what is left of her house.
+- **Core beats:**
+  1. The battle before Troy: Philoctetes with Heracles's bow kills Alexandrus in single combat (LIL-08; T33.04; C-016). In *Fall of Troy* X, Philoctetes shoots Paris with arrows: the first grazes his wrist, the second plunges between flank and groin; Paris flees from the battle (FT10-04) — the wounding detail is texture; canon is the single combat of LIL-08.
+  2. Menelaus outrages the dead body; the Trojans recover it and bury it (LIL-08; C-016). The Oenone episode of *Fall of Troy* X (FT10-05, FT10-08) is a Tier 2 variant ruled non-canon by C-016.
+  3. Hera's handmaids foretell Helen's new espousals to Deiphobus and Helenus's vain hope and flight (FT10-06).
+  4. Priam at Hector's grave, Hecuba, and Helen lament Paris: Hecuba's lament for her sons, her king, her city, and her daughters; Helen's lament chiefly for herself (FT10-07).
+  5. Deiphobus marries Helen (T34.01; LIL-09; FT10-06).
+  6. Hecuba with Polyxena and Cassandra; Cassandra says more will follow (`Invented (Gap)` frame).
+- **Chapter turn / outcome:** Alexandrus is dead and buried; Helen is married to Deiphobus; the man who killed him was once left on Lemnos; Troy's circle of defenders is nearly spent.
+- **Continuity & rule links:** T33.04, T34.01; LIL-08, LIL-09; FT10-04, FT10-06, FT10-07, FT10-08; C-016; W-010, W-011.
+- **Setups / payoffs:** Pays off SP-08 (Philoctetes's bow).
+- **Canon basis / invented:** T33.04, T34.01; LIL-08, LIL-09; FT10-04, FT10-06–FT10-07; C-016. `Invented (Gap)`: Hecuba's vigil, the burial arrangements, and the household's grief with Helen and Polyxena.
+
+#### Chapter 15 — The Son of Achilles
+
+- **Target words:** 3,100
+- **Timeline stamp:** Tenth year — days after Deiphobus's marriage: the Achaean assembly → the departure from Scyros (T35.01–T35.02).
+- **POV character:** Neoptolemus
+- **Graph route:** `scyros` → [ship, time unstated] → `troy` *(offstage to Neoptolemus: `achaean_camp` → [ship, time unstated] → `scyros`, reported by Odysseus and Diomedes)*
+- **Chapter objective:** Neoptolemus wants to know who has come to Scyros and whether he can be what his father was.
+- **Core beats:**
+  1. At Troy (reported to Neoptolemus by Odysseus and Diomedes): Menelaus summons the assembly and proposes sailing home because Aias and Achilles are dead; Diomedes rebukes him; Calchas says he foretold they would lay waste Ilium in the tenth year, and advises sending Diomedes and Odysseus to Scyros to bring Achilles's son; Menelaus promises Neoptolemus his daughter Hermione in marriage with rich dower (T35.01; FT06-01–FT06-03).
+  2. On Scyros: Odysseus and Diomedes find Neoptolemus before Lycomedes's palace gate, hurling the dart and driving his chariot; his heart is sad for his slain sire, of whom tidings have already come (FT07-04). Odysseus tells Neoptolemus he is Achilles's son, promises him his father's arms and Hermione with rich dower (FT07-04). Neoptolemus says that if the Achaeans summon him by oracles he will sail at dawn; the gods shall see to his marriage-day (FT07-04).
+  3. Inside: Deidameia, grief-wasted, learns the next dawn and pleads with her son to stay; she says no woman's lot is more woeful than a widow's left without a son; Neoptolemus answers that no man is slain beyond his destiny, and that if his weird is to die for his country, let him die after deeds worthy of his sire (FT07-05). Lycomedes warns him of sea perils and the seasons of the storms (the Pleiads, Orion, equal days and nights) but does not stop him (FT07-05).
+  4. Neoptolemus leaves Scyros with twenty men chosen by Deidameia as trustiest; Poseidon grants fair voyage (FT07-06). The ship passes the peaks of Ida, Chrysa, Smintheus's shrine, the Sigean strand, Achilles's tomb (which Odysseus does not point out), the isles of Calydnae, Tenedos, and the fane of Eleus and Protesilaus's tomb with its towering elms, whose topmost boughs wither when they see Troy (FT07-06).
+  5. Neoptolemus sees the walls of Troy and the plain where his father died.
+- **Chapter turn / outcome:** Neoptolemus leaves Scyros and his mother to become Achilles's son at Troy; the ship crosses to the shore of the war.
+- **Continuity & rule links:** T35.01–T35.02; LIL-10; FT06-01–FT06-03, FT07-04–FT07-06; PH-14, PH-19; C-024; Q-015 (Odysseus and Diomedes, not Phoenix, fetch Neoptolemus); `scyros`, `tenedos`, `troy`, `mount_ida`, `chryse`, `achaean_camp`.
+- **Canon basis / invented:** T35.01–T35.02; LIL-10; FT06-01–FT06-03, FT07-04–FT07-06; Q-015. `Invented (Gap)`: Neoptolemus's private thoughts on Scyros, his leave-taking, and the passage past Achilles's tomb.
+
+#### Chapter 16 — The Shade of My Father
+
+- **Target words:** 2,900
+- **Timeline stamp:** Tenth year — arrival day → night (T35.03).
+- **POV character:** Neoptolemus
+- **Graph route:** `troy` *(Neoptolemus: `scyros` → [ship, time unstated] → `troy`; landing at the Achaean ships, then battle on the plain)*
+- **Chapter objective:** Neoptolemus wants to receive his father's arms and prove himself in battle; he wants to know whether his father's ghost has anything to say to him.
+- **Core beats:**
+  1. Arrival at the Achaean ships; the Argives are hard pressed; Diomedes urges arms; Odysseus outfits them; Neoptolemus puts on his father's arms, which lie light on him; Odysseus, Diomedes, Leonteus, and Neoptolemus drive the Trojans from the wall (FT07-07).
+  2. Neoptolemus fights from the wall and kills Meges's sons Celtus and Eubius, and many others (FT07-08); Phoenix greets Neoptolemus as Achilles's image; night ends the battle (FT07-08).
+  3. Per LIL-10, the ghost of Achilles appears to Neoptolemus at his arrival; in *Fall of Troy* the appearance is a dream after the sack (FT14-05). Mediated: at night in Achilles's tent, Neoptolemus hears and senses his father's shade; the charge to be first in valour and to bow to elders in counsel uses the words Achilles speaks in FT14-05.
+  4. The Achaeans honour Neoptolemus with gifts and a feast; Agamemnon praises him; Neoptolemus goes to Achilles's tent; Briseis is glad and sorrows at the sight of him; all sleep without sentinels (FT07-09).
+  5. In Troy (`Invented (Gap)` frame): Hecuba and Cassandra see the Achaean camp feast; the son of Achilles is reported on the wall.
+- **Chapter turn / outcome:** The son of Achilles has come and stood on the wall; Troy's reinforcements are now matched by Achilles's heir.
+- **Continuity & rule links:** T35.03; LIL-10; FT07-07–FT07-09; C-024; W-005, W-011; `scyros`, `troy`, `achaean_camp`. Under C-015 the arrival precedes Eurypylus's arrival, so the battle here is against Trojans only; Eurypylus is not yet on the field.
+- **Setups / payoffs:** Pays off SP-04 (the arms pass to Achilles's son).
+- **Divine mediation:** The ghost of Achilles is mediated through Neoptolemus's night-watch in his father's tent.
+- **Canon basis / invented:** T35.03; LIL-10; FT07-07–FT07-09. `Invented (Gap)`: Neoptolemus's first night in Achilles's tent, his encounter with the household and with Briseis, and the report of the feast.
+
+#### Chapter 17 — Eurypylus
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — days after Neoptolemus's arrival (T36.01–T36.02).
+- **POV character:** Neoptolemus
+- **Graph route:** `troy` *(Eurypylus's host comes from the off-map Caicus; no map node)*
+- **Chapter objective:** Neoptolemus wants to prove himself against the new Trojan ally; then he wants to know whether the godlike strength he meets can be beaten.
+- **Core beats:**
+  1. Eurypylus, son of Telephus and Astyoche (Priam's sister), grandson through Telephus of Heracles and Auge, comes to Troy from the land of the Caicus with a great host; he had been fostered as a babe by a hind; Paris welcomes him as kin and leads him through Troy past Assaracus's tomb, Hector's halls, Athena's shrine, and the altar of Zeus the Home-warder; Helen receives him (T36.01; FT06-04).
+  2. Eurypylus's host camps outside the city; the Trojans feast with flutes and lyres; Eurypylus sleeps in the bower where Paris had slept with Helen; at dawn he arms, with a shield wrought with the labours of Heracles (serpents, Nemean lion, Hydra with Iolaus, boar, hind, Stymphalian birds, Augeias's stable, bull, Hippolyta's girdle, Diomedes' steeds, Geryon, Hesperides, Cerberus, Prometheus, Centaurs, Nessus, Antaeus, the sea-monster and Hesione) (FT06-05).
+  3. Battle: Eurypylus kills Nireus. Machaon attacks and wounds Eurypylus in the right shoulder; Eurypylus drives his spear through Machaon's breast and kills him, saying even Asclepius could not save him; dying Machaon foretells Eurypylus's own swift death (FT06-07; LIL-21).
+  4. Teucer calls the Argives to rescue the bodies; Podaleirius, hearing his brother is dead, arms, kills Cleitus and Lassus, and the Danaans rescue the bodies of Machaon and Nireus (FT06-08). Eurypylus routs the Argives; Aias son of Oileus stabs Polydamas; Menelaus wounds Deiphobus; Agamemnon attacks Aethicus; Aias son of Oileus is stunned by a stone from Aeneas (his doom was fore-ordained at the Caphaerian rocks); Teucer, Idomeneus, Thoas, Meriones, and Thrasymedes rally (FT06-09). Night stops the battle (FT06-11); the Trojans extol Eurypylus (FT07-09).
+  5. Next day: Eurypylus kills Peneleos and routs the Argives to the rampart of the ships; Athena inspires the Argives and they hurl darts and stones from the wall (FT07-02). A Danaan embassy obtains a truce to burn the dead ("for two days did they cease from murderous fight"); the Achaeans bury Peneleos in a barrow and burn the rest together; the Trojans bury their slain; Eurypylus renews the battle (FT07-03).
+  6. Podaleirius, distraught for Machaon, tries to kill himself; Nestor consoles him, saying the souls of good men go to heaven and the wicked to darkness, and that Machaon will be among the gods through Asclepius (FT07-01).
+- **Chapter turn / outcome:** Eurypylus, Heracles' grandson, has broken the Achaean line and killed their healer; only Achilles's son may match him.
+- **Continuity & rule links:** T36.01–T36.02; LIL-11, LIL-21; FT06-04–FT06-11, FT07-01–FT07-03; C-015; W-005, W-006; `troy`, `achaean_camp`.
+- **Canon basis / invented:** T36.01–T36.02; LIL-11, LIL-21; FT06-04–FT06-11, FT07-01–FT07-03. `Invented (Gap)`: Neoptolemus's reactions on the field and in the camp; the Achaean council that decides the truce.
+
+#### Chapter 18 — The Pelian Spear
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — after the truce → the next dawn (T36.03).
+- **POV character:** Neoptolemus
+- **Graph route:** `troy` *(battle before `troy`; the divine movements of Ares and Athena are offstage and not staged as routes)*
+- **Chapter objective:** Neoptolemus wants to kill Eurypylus and end the Trojan hope.
+- **Core beats:**
+  1. Dawn: Neoptolemus arms in his father's flashing arms; Automedon brings Achilles's immortal horses; the Argives pour out from ships and wall; the Trojans also arm (FT08-01). Neoptolemus kills Melaneus, Alcidamas, Menes, Morys, Polybus, and Hippomedon; Aeneas kills Aristolochus; Diomedes kills Eumaeus; Agamemnon kills Stratus; Meriones kills Chlemus (FT08-02).
+  2. Eurypylus kills Eurytus, Menoetius, and Harpalus (Odysseus's friend); Antiphus's spear misses Eurypylus and kills Meilanion; Eurypylus misses Antiphus (FT08-03).
+  3. Duel: Eurypylus throws a huge stone at Neoptolemus's golden shield without shaking him; Neoptolemus drives the Pelian spear clear through Eurypylus's throat and kills him; the Trojans tremble as he strips the armour (FT08-04; LIL-11).
+  4. Ares descends to help the Trojans; Athena swoops to Ida to fight him; Zeus thunders and stops them both; Ares withdraws to wintry Thrace and Athena to Athens; the Argives drive the Trojans into the city (FT08-07). Under the Tier 1 order of C-024, Helenus is Odysseus's captive since Ch. 13, so the detail that Helenus rallies the Trojans (FT08-05) is not staged.
+  5. Ganymede pleads with Zeus to spare his fatherland; Zeus veils all Troy in cloud and thunders; the Danaans are awed; Calchas advises going back to the ships because Zeus protects Troy for the day, but says Calchas's prophecy still holds that Priam's city will fall in the tenth year; the Achaeans withdraw and wash off the dust and blood in the Hellespont (FT08-09). Neoptolemus feasts in the kings' tents; Thetis charms all weariness from his limbs; the Greeks sleep in the plain watched by guards, and the Trojans by gate and wall (FT08-10).
+  6. At dawn Antenor prays to Zeus to end the war; Zeus grants Troy's destruction but not the turning back of Achilles's son; Priam's herald Menoetes obtains a truce to burn the dead; the Trojans bury Eurypylus apart before the Dardanian Gate (FT09-01); Neoptolemus goes to Achilles's tomb and weeps there (FT09-02).
+- **Chapter turn / outcome:** Eurypylus is dead and the Achaeans still cannot take Troy by force; Zeus himself veils the city.
+- **Continuity & rule links:** T36.03; LIL-11; FT08-01–FT08-10, FT09-01–FT09-02; C-024; W-001, W-003, W-005, W-006, W-009; `troy`, `achaean_camp`, `mount_ida`, `thrace`, `athens`.
+- **Divine mediation:** Ares's descent, Athena's swoop, and Zeus's thunder and cloud are seen by Neoptolemus as the sudden storm and the cloud that veils Troy; no scene on Olympus.
+- **Canon basis / invented:** T36.03; LIL-11; FT08-01–FT08-10, FT09-01–FT09-02. `Invented (Gap)`: Neoptolemus's thoughts at his father's tomb and the staging of the Achaean retreat.
+
+#### Chapter 19 — The Wooden Horse
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — after Eurypylus's burial: the plan → three days of building → the night of entry (T37.01–T37.03).
+- **POV character:** Neoptolemus
+- **Graph route:** `troy` → [ship, time unstated] → `tenedos` *(Neoptolemus enters the Horse at `troy`; the main body sails to `tenedos`; timber brought from `mount_ida`, offstage)*
+- **Chapter objective:** Neoptolemus wants to take Troy face to face; he opposes the stratagem and must decide whether to obey the seer and the thunder.
+- **Core beats:**
+  1. Calchas assembles the chiefs and tells his falcon-and-dove omen (the falcon caught the dove when she left her rock cleft) and says they must not try to smite Troy by force but by cunning stratagem (T37.01; FT12-01).
+  2. Odysseus proposes that they build a great Horse, hide their mightiest men in it, burn their tents and sail to Tenedos, and leave one brave unknown man to say that the Horse is an offering to Athena for her stolen image; the signal to the fleet would be a torch, and the cry to the ambush "Come forth the Horse!" (FT12-02).
+  3. Calchas approves, citing Zeus's thunder and birds to the right. Neoptolemus objects that brave men fight face to face; Odysseus insists that Epeius build the Horse by Athena's teaching; all give ear except Neoptolemus and Philoctetes; Zeus thunders and they grudgingly obey (FT12-03).
+  4. At night Athena comes in the shape of a tender maiden and stands over Epeius in his dream, telling him to build a Horse of wood and promising to help; next dawn Epeius tells the Argives; they cut timber on Ida and drag it to the Hellespont; Epeius fashions the feet, belly, back, loins, throat, neck, mane, head, tail, ears, and eyes; "In three days, by Pallas's decree, finished was all"; Epeius prays to Athena and she hears him (FT12-04).
+  5. While Zeus is gone to Ocean, the gods fall to fighting (Ares rushes on Athena, etc.); Zeus returns and thunders; Themis stops them, warning that Zeus would tear up the hills and bury them; they scatter, some to heaven, some to sea, some to earth (T37.02; FT12-05). The gods' quarrel reaches Neoptolemus only as the storm and the thunder; no scene on Olympus.
+  6. Odysseus urges the chiefs to enter the Horse. Sinon volunteers to stay outside as the decoy; Nestor wishes to enter, but Neoptolemus tells him to go to Tenedos (FT12-06). The heroes enter: Neoptolemus first, then Menelaus, Odysseus, Sthenelus, Diomedes, Philoctetes, Menestheus, Anticlus, Thoas, Polypoetes, Aias, Eurypylus, Thrasymedes, Idomeneus, Meriones, Podaleirius, Eurymachus, Teucer, Ialmenus, Thalpius, Antimachus, Leonteus, Eumelus, Euryalus, Amphimachus, Demophoon, Agapenor, Acamas, Meges, and last Epeius, who draws up the ladders and sets himself beside the bolt (FT12-06). The rest set fire to their tents and sail to Tenedos under Nestor and Agamemnon (T37.03; LIL-15; FT12-06).
+- **Chapter turn / outcome:** The ambush is sealed in the Horse and the fleet lies at Tenedos; Troy is left alone with the gift. **Neoptolemus has bowed to the stratagem he despises and entered first.**
+- **Continuity & rule links:** T37.01–T37.03; LIL-12, LIL-15; FT12-01–FT12-06; W-001, W-003, W-006, W-011; `troy`, `tenedos`, `mount_ida`.
+- **Setups / payoffs:** Seeds SP-11 (Neoptolemus's objection; he enters first).
+- **Divine mediation:** Athena's dream to Epeius, Zeus's thunder, and the gods' battle are mediated through Neoptolemus's hearing and the storm; no scene on Olympus.
+- **Canon basis / invented:** T37.01–T37.03; LIL-12, LIL-15; FT12-01–FT12-06. `Invented (Gap)`: Neoptolemus's thoughts inside the Horse, his exchange with Nestor, and the sensory detail of the building.
+
+#### Chapter 20 — The Spy and the Image
+
+- **Target words:** 2,900
+- **Timeline stamp:** Tenth year — the night after the fleet sails to Tenedos (T38.01, T39.01).
+- **POV character:** Cassandra
+- **Graph route:** `troy` *(Odysseus's movement within `troy` and back to the fleet at `tenedos`; Diomedes with him; not Cassandra's movement)*
+- **Chapter objective:** Cassandra wants to keep the city from its last folly and to understand the presence of the beggar in the streets.
+- **Core beats:**
+  1. Odysseus disfigures himself, enters Ilium as a spy, is recognized by Helen, plots with her for the taking of the city, kills certain Trojans, and returns to the ships (T38.01; LIL-13; FT05-04; HE-13). In *Hecuba* he was saved by Hecuba when he came to Troy as a spy; here he is recognized by Helen alone (LIL-13; HE-13 confirms that Helen alone knew).
+  2. Odysseus and Diomedes, by Helenus's counsel, scale the wall, kill Alcathous the temple-warder, and carry off the Palladium copy (T39.01; LIL-06, LIL-14; SAC-13; Q-003). Hera's handmaids in *Fall of Troy* X foretell that Diomedes and Odysseus will bear away Pallas the Gracious "with her free consent" (FT10-06); under SAC-13 the true Palladium stayed hidden and the Achaeans took a copy.
+  3. Cassandra's perception: she sees the beggar in the streets and the movement at Athena's temple; the temple-warder is found dead; she remembers that her mother once spared a Greek spy and sent him away (HE-13).
+  4. The Trojans see the fleet gone to Tenedos and the Horse standing on the shore; some think the war is over; the night is quiet (`Invented (Gap)` frame).
+- **Chapter turn / outcome:** The image is gone; the last ward of Troy has been carried away while the city slept.
+- **Continuity & rule links:** T38.01, T39.01; LIL-06, LIL-13, LIL-14; SAC-13; FT05-04; FT10-06; HE-13; Q-003; W-003; `troy`, `achaean_camp`, `tenedos`.
+- **Setups / payoffs:** Seeds SP-09 (the Palladium copy stolen; the true one hidden).
+- **Canon basis / invented:** T38.01, T39.01; LIL-06, LIL-13, LIL-14; SAC-13; FT10-06; HE-13. `Invented (Gap)`: Cassandra's observation of Odysseus in the city and of the alarm at the temple; her recollection of Hecuba's earlier mercy.
+
+#### Chapter 21 — The Horse in the City
+
+- **Target words:** 3,100
+- **Timeline stamp:** Tenth year — dawn → midnight (T40.01, T41.01).
+- **POV character:** Cassandra
+- **Graph route:** `troy` *(Aeneas's followers: `troy` → [foot, time unstated] → `mount_ida`)*
+- **Chapter objective:** Cassandra wants, one last time, to make the Trojans see the truth and to burn the Horse.
+- **Core beats:**
+  1. At dawn the Trojans see the smoke and no ships; they find Sinon and question and torture him (cutting off his ears and nose and burning him); he says the Horse is an offering to Athena for the stolen image and that Odysseus had marked him for sacrifice to the sea-powers; he had fled and clasped the Horse. Some believe him; others think him a wily knave; Laocoon calls it a deadly fraud and urges burning it (T40.01; FT12-07; LIL-16; SAC-02).
+  2. The Trojans pity Sinon, drag the Horse on rollers into Troy, break down the walls to admit it, garland it, and feast (FT12-07).
+  3. The portents of FT12-09: sacrifices fail to burn; red smoke writhes; thighs fall from altars; drink-offerings turn to blood; statues weep; temple walls drip gore; groans come from unseen depths; gate-bolts slide back; night birds scream; a mist veils every star though the sky is clear; Phoebus's bays wither; wolves and jackals howl within the gates. The Trojans are crazed and do not heed.
+  4. Cassandra alone remains clear-eyed; she comes out of her bower with streaming hair, crying that Troy is passing into darkness and that the Argive Horse has brought ruin; a Trojan voice mocks her as a mad babbler; she rushes to burn the Horse with a brand and a two-edged halberd, but the Trojans tear them from her hands and turn back to the feast (FT12-10).
+  5. Two serpents from Calydna seize Laocoon and one of his two sons and destroy them; the followers of Aeneas, alarmed, withdraw to Ida (T41.01; SAC-03; C-017). The Trojans take it as a sign and feast on.
+  6. The Argives in the Horse hear the uproar of Troy's feasters setting at naught Cassandra, and marvel that she knew so well the Achaeans' purpose and device (FT12-10). At midnight sleep locks the city (FT13-01).
+- **Chapter turn / outcome:** The Horse is inside the walls and the city is feasting; Cassandra's last warning is torn from her hands. **All Is Lost.**
+- **Continuity & rule links:** T40.01, T41.01; LIL-16; SAC-02, SAC-03; FT12-07–FT12-10, FT13-01; C-017; W-001, W-003, W-010; `troy`, `mount_ida`.
+- **Setups / payoffs:** Pays off SP-07, SP-09, and SP-10 (Laocoon's warning and his death).
+- **Canon basis / invented:** T40.01, T41.01; LIL-16; SAC-02, SAC-03; FT12-07–FT12-10. `Invented (Gap)`: Cassandra's movements through the city, the voices of the feasters, and her thoughts as the brand is taken from her.
+
+#### ACT III — THE BURNING OF ILIUM (Chapters 22–30)
+
+#### Chapter 22 — The Night of the Horse
+
+- **Target words:** 3,100
+- **Timeline stamp:** Tenth year — midnight → the sack begins (T42.01).
+- **POV character:** Neoptolemus
+- **Graph route:** `troy` *(the fleet: `tenedos` → [ship, time unstated] → `troy`)*
+- **Chapter objective:** Neoptolemus wants to get out of the Horse, take Troy, and prove himself the son of Achilles.
+- **Core beats:**
+  1. Midnight: Sinon lifts a blazing torch; his heart beats lest the Trojans see it, but they lie heavy with wine; the host sees and sails from Tenedos (FT13-01; LIL-22: "It was midnight, and the clear moon was rising").
+  2. Sinon approaches the Horse and calls softly; Odysseus urges the chiefs to go out softly; Odysseus, helped by Epeius, unbarred the ribs of the Horse; he checks for waking Trojans; the heroes descend the ladders (FT13-01).
+  3. They snatch brands from dying hearths, fire temple and palace, slay the slumbering guards, and hold the gates until the host comes (FT13-01). The fleet beaches at the Hellespont and the host marches silent to Troy (FT13-01).
+  4. The slaughter in sleeping Troy: some are killed, some die under falling roofs or by their own hands, women are dragged off (FT13-02). Diomedes kills Coroebus son of Mygdon (who had come to marry Cassandra), Eurydamas (Antenor's son-in-law), and Ilioneus, and also Eurycoon; Aias kills Amphimedon; Agamemnon kills Damastor's son; Idomeneus kills Mimas; Meges kills Deiopites (FT13-03).
+  5. Neoptolemus kills Pammon and Polites (FT13-04); he presses toward Priam's house and the altar of Zeus Herceius.
+- **Chapter turn / outcome:** The ambush is loosed; Troy burns; Neoptolemus is inside Priam's house. **Plot Point 2.**
+- **Continuity & rule links:** T42.01; SAC-04; LIL-22; FT13-01–FT13-04; W-010, W-011.
+- **Canon basis / invented:** T42.01; LIL-22; SAC-04; FT13-01–FT13-04. `Invented (Gap)`: Neoptolemus's experience inside the Horse and in the first minutes of the sack; the sequence of the first fires as he sees them.
+
+#### Chapter 23 — The Altar of the Hearth
+
+- **Target words:** 2,900
+- **Timeline stamp:** Tenth year — same night (T43.01).
+- **POV character:** Neoptolemus
+- **Graph route:** `troy`
+- **Chapter objective:** Neoptolemus wants to finish the royal house and to take his father's vengeance on the sons of Priam.
+- **Core beats:**
+  1. Neoptolemus kills Antiphonus and Agenor (FT13-04).
+  2. He comes on Priam by the altar of Zeus the Hearth-lord (Zeus Herceius). Priam knew him and did not quake, for he longed to lay down his life among his sons. He asks to be killed: "Fierce-hearted son of Achilles, slay me, and pity not my misery... Oh that thy sire had slain me, ere mine eyes beheld aflame Ilium, had slain me when I brought to him ransom for Hector, whom thy father slew." Neoptolemus answers: "Fain am I, yea, in haste to grant thy prayer. A foe like thee will I not leave alive; for naught is dearer unto men than life." With one stroke he sweeps off his head; it rolls far from the body, lips still murmuring (FT13-04; SAC-05; C-002).
+  3. Around them the city burns: Aeneas's palace, Antimachus's halls, Pergamus, Apollo's temple, Athena's fane, and Zeus Herceius's altar (FT13-10).
+  4. Neoptolemus leaves the palace; the slaughter continues in the streets; women are dragged off; children are killed (FT13-02).
+- **Chapter turn / outcome:** Priam is dead; the royal line is broken; Neoptolemus is steeped in blood.
+- **Continuity & rule links:** T43.01; SAC-05; FT13-02, FT13-04, FT13-10; C-002 (Priam killed at the altar of Zeus Herceius, not at the doors); W-010, W-011.
+- **Canon basis / invented:** T43.01; SAC-05; FT13-04. `Invented (Gap)`: Neoptolemus's thoughts before and after the killing and the physical detail of the burning palace.
+
+#### Chapter 24 — The Altar of Athena
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — same night (T44.01, T45.01, T46.01).
+- **POV character:** Cassandra
+- **Graph route:** `troy`
+- **Chapter objective:** Cassandra wants to reach Athena's shrine and to keep some hold on the city; when she is seized, she wants to bear witness to what is done.
+- **Core beats:**
+  1. Cassandra at Athena's temple; the fires; the Trojans fleeing or armed; she hears that Priam is dead.
+  2. Aias son of Oileus drags Cassandra away by force and tears away with her the image of Athena; the image and the temple floor quake; Aias does not forbear (SAC-07; FT13-10). The Greeks are enraged and would stone Aias; he escapes by taking refuge at Athena's altar (SAC-07).
+  3. Elsewhere in the palace: Menelaus kills Deiphobus in Helen's bower and finds Helen; Aphrodite turns his sword aside; Agamemnon restrains him, saying Helen's fault was less than the man who broke guest-friendship and the oath; Menelaus leads Helen toward the ships (T44.01; SAC-06; FT13-09; LIL-24). Cassandra sees Helen led out.
+  4. Night-battle casualties around the city (T46.01; LIL-23): Meges is wounded in the arm by Admetus son of Augeias; Lycomedes is wounded in the wrist by Agenor; Astynous is struck by Neoptolemus with a sword; Helicaon is wounded, recognized by Odysseus, and led alive out of the fight; Eion is killed by Neoptolemus; Admetus is killed by Philoctetes; Axion son of Priam is slain by Eurypylus son of Euaemon; Agenor is butchered by Neoptolemus.
+  5. Cassandra is taken by the Greeks as a captive; she is told she is Agamemnon's prize; she is led through the burning city toward the ships.
+- **Chapter turn / outcome:** The image of Athena has been torn away, and the Greeks who won by her aid have earned her wrath (TW-08–TW-10; SAC-12); Cassandra is a captive.
+- **Continuity & rule links:** T44.01, T45.01, T46.01; SAC-06, SAC-07, SAC-12; LIL-23, LIL-24; FT13-09–FT13-10; TW-08–TW-10; W-010.
+- **Setups / payoffs:** Seeds SP-14 (Athena's storm, Book 3).
+- **Divine mediation:** Athena's quaking of the image and the temple floor (FT13-10; SAC-07) is perceived by Cassandra as the trembling of the statue and the floor.
+- **Canon basis / invented:** T44.01, T45.01, T46.01; SAC-06, SAC-07; LIL-23, LIL-24; FT13-09–FT13-10. `Invented (Gap)`: Cassandra's movements, her thoughts, and the sequence of what she sees and hears in the burning city.
+
+#### Chapter 25 — The Burning of Ilium
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — dawn after the sack (T48.01–T48.05).
+- **POV character:** Neoptolemus
+- **Graph route:** `troy` *(Aeneas is put aboard Neoptolemus's ships; Aethra is taken to the ships; no map node change)*
+- **Chapter objective:** Neoptolemus wants to secure his prize and to understand what the victory has made of the city.
+- **Core beats:**
+  1. Antenor's halls are spared because he had received and sheltered Menelaus and Odysseus when they came to claim Helen (T48.01; FT13-06).
+  2. Neoptolemus puts Aeneas aboard his ships as a prize surpassing all the Danaans (T48.02; LIL-26; C-020). The *Fall of Troy*'s escape of Aeneas with Anchises and his son and the Tiber prophecy are a Tier 2 variant ruled non-canon by C-020 and Q-002.
+  3. Demophon and Acamas find Aethra in the burning city; she identifies herself as Pittheus's daughter, Aegeus's wife, and Theseus's mother; they recognize her and take her to the ships (T48.03; SAC-11; LIL-25; FT13-11).
+  4. Laodice, Priam's daughter, prays that the earth may swallow her rather than let her do a thrall's work, and the earth opens and receives her; Electra the Pleiad hides herself in cloud and leaves her sisters when Dardanus's city falls (T48.04; FT13-11).
+  5. Troy burns; the fireglow is seen from Ida's mountain-crests, sea-girt Tenedos, and Thracian Samos; the Argives finish the sack (T48.05; FT13-10). The camp feasts and sings of Sinon (FT14-03).
+- **Chapter turn / outcome:** Troy is burning; the victors feast; Neoptolemus has Aeneas as a prize and has not yet slept when his father comes.
+- **Continuity & rule links:** T48.01–T48.05; LIL-25, LIL-26; SAC-11; FT13-06, FT13-10–FT13-11, FT14-03; C-020; Q-002; W-010.
+- **Divine mediation:** The fireglow seen by distant peoples and the gods' silence are rendered through what Neoptolemus sees and hears; no scene on Olympus.
+- **Canon basis / invented:** T48.01–T48.05; LIL-25, LIL-26; SAC-11; FT13-06, FT13-10–FT13-11, FT14-03. `Invented (Gap)`: Neoptolemus's thoughts as he looks over the burning city and the staging of Aeneas's removal to the ships.
+
+#### Chapter 26 — Polyxena
+
+- **Target words:** 3,100
+- **Timeline stamp:** Tenth year — night after the sack → dawn (T49.01, T49.02).
+- **POV character:** Neoptolemus
+- **Graph route:** `troy`
+- **Chapter objective:** Neoptolemus wants to rest with his prize, and then to obey the ghost of his father.
+- **Core beats:**
+  1. Night: the camp feasts; a harper sings the whole war from Aulis through Penthesileia, Memnon, Glaucus, Neoptolemus and Eurypylus, Philoctetes and Paris, the Horse, the fall, and the feast; the Argives pray for safe return; "But not to all the Sire vouchsafed return" (FT14-03).
+  2. That night, as the camp tells it, Menelaus in his tent speaks lovingly with Helen; Helen says that not of her will did she leave his roof and bed: Alexandrus and the sons of Troy snatched her away while he was far off; she tried to die by the noose or the sword but they stopped her; Menelaus forgives her and they embrace (FT14-04; T49.01). Hers is a character belief; canon keeps CYP-12–CYP-13.
+  3. Achilles's ghost appears to sleeping Neoptolemus: he says he sits at the feast with the Blessed Gods; he tells his son to be foremost in valour, to bow to elders in council, and to honour good men; he demands that Priam's daughter Polyxena be led to his tomb and sacrificed there as his portion of the spoil; otherwise he will stir the sea and storm-bind the fleet; the ghost goes to the Elysian Plain (FT14-05).
+  4. Neoptolemus assembles the Argives and tells Achilles's demand. A storm-blast rises on the sea; the Trojans pray to Achilles (FT14-06).
+  5. The Achaeans lead Polyxena from Troy to Achilles's tomb; Hecuba laments, recalling her dream that blood dripped from her breasts onto Achilles's tomb (FT14-06); Neoptolemus plunges the sword into Polyxena's throat; she falls face-down; the waves and wind grow calm (FT14-06). From *Hecuba* (Tier 3 texture, not the place or order): Polyxena refuses to be a slave and chooses to die free; she bares her neck, and Neoptolemus cuts the arteries "half willing and half loth, through pity for the maid" (HE-16, HE-21–HE-22).
+  6. Polyxena's corpse is taken into the city to Antenor's home (he had nurtured her as a bride for his son Eurymachus); Antenor buries her near his own house by Ganymedes' shrine, over against the temple of Pallas (FT14-07; C-031).
+- **Chapter turn / outcome:** Neoptolemus has killed a girl at his father's tomb to buy the fleet's wind; the sea calms; the price is paid.
+- **Continuity & rule links:** T49.01, T49.02; SAC-08; FT14-03–FT14-07; HE-16, HE-21–HE-22; C-028, C-031; W-010, W-011.
+- **Setups / payoffs:** Pays off SP-13 (the golden urn and the ghost); seeds the moral burden Neoptolemus carries into Book 3.
+- **Divine mediation:** Achilles's ghost appears to sleeping Neoptolemus; the storm and its calming are perceived by the host as the wind's rise and fall.
+- **Canon basis / invented:** T49.01, T49.02; SAC-08; FT14-03–FT14-07; C-028, C-031. `Invented (Gap)`: Neoptolemus's thoughts as he goes to the tomb, the reconciliation of Menelaus and Helen as Neoptolemus learns of it, and the physical staging of the sacrifice.
+
+#### Chapter 27 — The Captives
+
+- **Target words:** 2,900
+- **Timeline stamp:** Tenth year — after Polyxena's burial → the fleet leaves Troy (T47.01, T48.06).
+- **POV character:** Hecuba
+- **Graph route:** `troy` → [ship, time unstated] → `thrace` *(captives to the ships at `troy`; the fleet crosses to the Thracian Chersonesus, HE-06)*
+- **Chapter objective:** Hecuba wants to bury her dead and keep her last grandson; when he is killed, she wants at least to bury him and to know what becomes of the women of Troy.
+- **Core beats:**
+  1. The Achaeans feast and sacrifice; the spoils are divided (SAC-10; T48.06).
+  2. Astyanax: Odysseus kills Astyanax, who is hurled from the city wall (C-001; SAC-09, SAC-14; FT13-05: "those Danaan car-lords hurled the babe from a high tower"). Andromache laments, asking to be thrown down too, and is dragged into bondage with the other captive women (FT13-05; LIL-26).
+  3. Hecuba receives Astyanax's body. In *Trojan Women* (Tier 3 expansion), Talthybius brings the child on Hector's great bronze-fronted shield; Hecuba lays it down, laments, wraps the child in Phrygian raiment, performs a symbolic burial rite with linen, and the women bear out the dead child on the shield (TW-47–TW-51).
+  4. The captive allocation (T48.06; FT14-01; TW-14–TW-17; C-029): Menelaus leads Helen; Cassandra is Agamemnon's prize; Andromache has fallen to Achilles's son; Hecuba is dragged by Odysseus to his ship. Helen follows Menelaus, ashamed and afraid the Achaeans might mishandle her; the Danaans gaze on her with adoring eyes and no one reproaches her; Aphrodite stirs them (FT14-02). Xanthus, Simois, and Ida mourn Troy (FT14-03).
+  5. The fleet leaves Troy for the Thracian Chersonesus; the captive women go aboard with anguished hearts (FT14-08–FT14-09; `troy -> thrace`; HE-06).
+- **Chapter turn / outcome:** The royal house is broken and the women are allotted; Hecuba is dragged to Odysseus's ship as the fleet crosses to Thrace.
+- **Continuity & rule links:** T47.01, T48.06; SAC-09, SAC-10, SAC-14; LIL-26; FT13-05, FT14-01–FT14-03, FT14-08–FT14-09; TW-47–TW-51; C-001, C-029, C-032; `troy`, `thrace`.
+- **Setups / payoffs:** Pays off SP-12 (Astyanax) and Book 1 SP-10.
+- **Canon basis / invented:** T47.01, T48.06; SAC-09, SAC-10, SAC-14; LIL-26; FT13-05, FT14-01–FT14-02; TW-47–TW-51. `Invented (Gap)`: Hecuba's handling of Astyanax's body, her words to Andromache, and the crossing to Thrace.
+
+#### Chapter 28 — The Treasure of Priam
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — three dawns after leaving Troy (HE-06).
+- **POV character:** Hecuba
+- **Graph route:** `thrace`
+- **Chapter objective:** Hecuba wants to bury Polydore and to see his murderer pay; when Agamemnon hesitates, she wants to find a way to do it herself.
+- **Core beats:**
+  1. Three dawns after coming from Troy, the Greek fleet is anchored off the Thracian Chersonesus, awaiting wind (HE-06, HE-31). Hecuba dreams of a wolf with bloody fangs tearing a dappled hind from her arms, and of Achilles's spectre at his tomb claiming a victim (HE-08); in the dream she also sees her youngest son Polydore, who tells her of his murder (the content of Polydore's Ghost's prologue, HE-02–HE-05).
+  2. Hecuba's attendant finds the naked corpse of Polydore on the shore, cast up by the waves (HE-25). Hecuba recognizes him and concludes that Polymestor, Priam's guest-friend to whom Polydore was secretly sent with gold, has killed him for the gold (HE-03–HE-05, HE-25).
+  3. Agamemnon comes; Hecuba tells him Polydore is dead, murdered by Polymestor, and asks for vengeance (HE-26–HE-28). She invokes Cassandra's place with Agamemnon (HE-28). Agamemnon pities her and wishes to punish the host who killed a guest, but fears the Greek troops would suspect he kills the Thracian monarch for Cassandra's sake: "the host esteem him our ally, and the deceased a foe" (HE-29).
+  4. Hecuba says no man is free; she asks Agamemnon to be privy to her scheme without taking active part; when he doubts that women can overcome men, she points to the captive Trojan women and to the women who slew Aegyptus's sons and the men of Lemnos (HE-30). Agamemnon agrees; the wind holds the fleet (HE-31).
+  5. Hecuba sends her faithful servant to invite Polymestor and his children, pretending to reveal a treasure (HE-31). Polymestor comes, lamenting Priam, Hecuba, the city, and Polyxena (HE-33). Hecuba asks whether Polydore lives; Polymestor lies that he lives and the gold is safe in his own palace (HE-34). Hecuba says she will tell him where "the ancient treasures of all Priam's house" lie buried and that the gold she brought from Ilion is within the tents (HE-34–HE-35); he dismisses his attendants; she lures him and his children inside (HE-35).
+  6. Within, Polymestor cries that the light has darkened and his children are murdered; Hecuba says she has slain his sons with the noblest matrons of Troy and torn out his eyes (HE-36, HE-39). Polymestor emerges blind, groping like a beast, calling on the Thracians, the Greek troops, and both sons of Atreus (HE-37).
+- **Chapter turn / outcome:** Hecuba has taken justice into her own hands and blinded the murderer of her son; the Achaeans gather at his shrieks.
+- **Continuity & rule links:** T48.06, T49.03; HE-02–HE-10, HE-25–HE-39; C-030, C-032, C-046 (Hecuba is daughter of Dymas, not Cisseus); Q-017, Q-019; `thrace`, `troy`.
+- **Setups / payoffs:** Pays off SP-02 (the treasure of the house becomes a lure) and SP-05 (the Trojan women's hands).
+- **Divine mediation:** Polydore's message comes in Hecuba's dream; no ghost is staged as an independent speaker outside her perception.
+- **Canon basis / invented:** T48.06, T49.03; HE-02–HE-10, HE-25–HE-39. `Invented (Gap)`: the staging of Hecuba's dream, her exchanges with Odysseus's household and with the captive women, and the crossing to Thrace.
+
+#### Chapter 29 — The Hound and the Stone
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — same day (HE-37–HE-45; T49.03).
+- **POV character:** Hecuba
+- **Graph route:** `thrace` *(the stone: `thrace` → [ship, time unstated] → the far side of the Hellespont, FT14-08)*
+- **Chapter objective:** Hecuba wants Agamemnon to judge Polymestor justly and to bury her children; she does not know what the gods have left for her.
+- **Core beats:**
+  1. Agamemnon comes at Polymestor's shrieks, asks who blinded him and killed his sons, and promises to hear both (HE-37). Polymestor admits he killed Polydore (HE-38); he claims he feared Polydore would gather the scattered Trojans and stir a second Greek fleet against Thrace, and that Hecuba lured him with a false story of treasure. Hecuba refutes him: he did not kill Polydore when Troy flourished and Hector was strong, but only when Ilion's light was extinguished; gold and thirst for gain killed her son; he murdered a guest at his hearth (HE-40). She warns Agamemnon that if he assists Polymestor he will seem corrupt (HE-41).
+  2. Agamemnon rules Polymestor guilty: he did not kill Polydore out of attachment to him or to Greece, but to retain the gold; "We Greeks esteem it base" for guests to be murdered; "If I acquit thee, how shall I 'scape reproach?" (HE-42).
+  3. Polymestor, "vanquished by a female slave", foretells Hecuba's fate (HE-43; Tier 3 variant: climb the mast, become a dog, drown, a tomb — not canon under C-030); he foretells that Clytemnestra will kill Cassandra and then Agamemnon in the murderous bath on his return to Argos (HE-44). Hecuba rejects the prophecy against herself; Agamemnon calls him mad and orders him cast on a desert island (HE-44).
+  4. Agamemnon tells Hecuba to bury Polydore (in *Hecuba*, both Polydore and Polyxena) and his men to cast Polymestor on a desert island; he tells the Phrygian women to go to their lord's pavilions because gales are rising to waft them home (HE-45). Hecuba says: "My vengeance is complete" (HE-43).
+  5. Canon (FT14-08; C-030): Hecuba is changed from a woman into a pitiful hound; all gather round in wondering awe; then her body is transformed into stone; at Calchas's bidding the Achaeans carry the stone in a swift ship to the far side of the Hellespont.
+- **Chapter turn / outcome:** The queen who lived by the law of guest-friendship has taken vengeance and become stone; the Achaeans prepare to sail.
+- **Continuity & rule links:** T49.03; HE-37–HE-45; FT14-08; C-030, C-032; Book 3 T58.01–T58.03 (Agamemnon's murder).
+- **Setups / payoffs:** Pays off SP-15 (Polymestor's prophecy → Book 3); demonstrates the canonical transformation (SP-14's moral consequence continues in Book 3).
+- **Divine mediation:** The transformation into a hound and then stone is rendered through Hecuba's own diminishing senses; the Achaeans' awe is shown through what she sees as she changes.
+- **Canon basis / invented:** T49.03; HE-37–HE-45; FT14-08; C-030. `Invented (Gap)`: Hecuba's inner experience of the transformation, the exact placing of Polymestor's judgment, and the Achaeans' reactions.
+
+#### Chapter 30 — The Bride of the Spear
+
+- **Target words:** 3,000
+- **Timeline stamp:** Tenth year — the days after the transformation; the fleet makes ready to sail (T50.01 boundary; Book 3 begins with the sailing).
+- **POV character:** Cassandra
+- **Graph route:** `thrace` *(the fleet at the Thracian anchorage; departure is Book 3)*
+- **Chapter objective:** Cassandra wants to take leave of her city and her mother's house and to go to Agamemnon's ship with her eyes open.
+- **Core beats:**
+  1. The Achaean fleet at the Thracian anchorage; the ships are haled down and the spoil and captive women loaded aboard for the homeward voyage (FT14-08–FT14-09); Nestor urges sailing (FT14-08).
+  2. Cassandra, allotted to Agamemnon, is taken to his ship; she sees the shore where her mother became stone and remembers Troy, Hecuba, Priam, Hector, Paris, Helenus, Polyxena, Astyanax.
+  3. She sings the bridal hymn to Apollo, calls herself his bride, and tears off Apollo's wreaths and returns them to the god (TW-19, TW-25). She prophesies Agamemnon's murder in the bath, the House of Atreus's doom, Odysseus's ten years' wandering, and her own death at Mycenae (TW-21, TW-24–TW-26; AG01-18–AG01-23).
+  4. The captive Trojan women mourn (TW-46, TW-51); Hecuba is gone; Helen is with Menelaus; Andromache is with Neoptolemus.
+  5. The fleet is ready to sail into the Returns; the last image is Cassandra on Agamemnon's ship looking back at Ilium's smoke and the stone on the far shore.
+- **Chapter turn / outcome:** Troy is fallen, the captives are allotted, and the victors prepare to sail with a prophetess aboard who knows what waits at Mycenae; the Returns begin.
+- **Continuity & rule links:** T49.03, T50.01 (boundary); FT14-08–FT14-09; HE-45; TW-19, TW-21, TW-24–TW-26, TW-46, TW-51; AG01-18–AG01-23; W-003.
+- **Setups / payoffs:** Seeds Book 3 (Agamemnon's return and murder; the storm at Caphereus).
+- **Divine mediation:** Apollo's wreaths and Cassandra's prophetic trance are rendered through her own perception; no scene on Olympus.
+- **Canon basis / invented:** T49.03, T50.01 (boundary); FT14-08–FT14-09; HE-45; TW-19, TW-21, TW-24–TW-26. `Invented (Gap)`: the final scene at the anchorage, Cassandra's leave-taking, and her last look at the shore.
+
+### Route, timeline, and continuity audit
+
+#### 1. Route audit against `02-story-map.dot`
+
+- **Graph state:** 50 place nodes, **91 directed edges** (the same state as after the Book 1 outline; the Book 2 outline adds no node and no edge).
+- **Validation:** `cd epic_cycle && dot -Tsvg 02-story-map.dot -o /tmp/epic_cycle-map.svg` exited 0. The graph has one connected component of 50 nodes, no isolated nodes, and the 50 Node Gazetteer headings equal the 50 DOT node IDs.
+- **Multi-node routes used in Book 2:**
+
+| Chapters | Route | Edge(s) on the graph | Mode / time |
+| :--- | :--- | :--- | :--- |
+| Ch. 4 (offstage to Cassandra) | `troy` → `lesbos` → `troy` | `troy -> lesbos`, `lesbos -> troy` (AET-04) | ship / unstated |
+| Ch. 9 (offstage to Hecuba) | `troy` → `white_island`; `troy` → `lycia` | `troy -> white_island` (divine, AET-09); `troy -> lycia` (divine, FT04-01) | divine / unstated |
+| Ch. 13 (offstage to Cassandra) | `achaean_camp` → `lemnos` → `troy` | `achaean_camp -> lemnos`, `lemnos -> troy` (LIL-07; FT09-06–FT09-07) | ship / unstated |
+| Ch. 15 | `achaean_camp` → `scyros` (offstage, the envoys), then `scyros` → `troy` (Neoptolemus) | `achaean_camp -> scyros`, `scyros -> troy` (LIL-10; FT07-04–FT07-06) | ship / unstated |
+| Ch. 18 (offstage divine) | Ares to `thrace`; Athena to `athens` | No route node for a god's withdrawal is staged; the divine departure is perceived only as the storm and the thunder (FT08-07) | divine / unstated |
+| Ch. 19 | `troy` → `tenedos` (the main body); the 30 heroes remain in the Horse at `troy` | `troy -> tenedos` (LIL-15; FT12-06) | ship / unstated |
+| Ch. 21 (offstage) | Aeneas's followers: `troy` → `mount_ida` | `troy -> mount_ida` (SAC-03) | foot / unstated |
+| Ch. 22 | The fleet: `tenedos` → `troy` | `tenedos -> troy` (SAC-04; FT13-01) | ship / unstated |
+| Ch. 27 | Captives to the ships at `troy`; the fleet: `troy` → `thrace` | `troy -> achaean_camp` (captives to the ships); `troy -> thrace` (HE-06; FT14-08–FT14-09) | ship / unstated |
+| Ch. 29 (offstage) | The stone of Hecuba carried across the Hellespont | `troy -> thrace` (FT14-08; the far side of the Hellespont) | ship / unstated |
+
+- **Single-node chapters:** Ch. 1–3, 5–8, 10–12, 14, 16–17, 20, and 23–26 are staged at `troy`; Ch. 28–30 are staged at `thrace`; no movement between nodes is staged in them.
+- **Stated durations:** every edge used is `time="unstated"`. The stated durations in the Book 2 span are the tenth year of the war (FT06-02; FT08-09), the three days of building the Horse (FT12-04), the two-day burial truce (FT07-03), the seventeen days of mourning before Achilles's pyre (OD24-02), and the three dawns at the Thracian Chersonesus (HE-06). No travel duration is invented.
+- **Offstage / non-POV movements** (cited but not part of the POV's own route): Achilles `troy -> lesbos -> troy` (Ch. 4); Odysseus and Diomedes `achaean_camp -> lemnos -> troy` (Ch. 13); Odysseus and Diomedes `achaean_camp -> scyros` and Neoptolemus `scyros -> troy` (Ch. 15–16); Thetis `troy -> white_island` and Apollo `troy -> lycia` (Ch. 9); Aeneas's followers `troy -> mount_ida` (Ch. 21); the main body `troy -> tenedos` (Ch. 19) and `tenedos -> troy` (Ch. 22); the fleet `troy -> thrace` (Ch. 27); the stone across the Hellespont (Ch. 29). Each is on an existing DOT edge or explicitly noted as a divine withdrawal with no route node.
+- **No superseded or invented route is used.** The dashed `sparta -> troy` edge (C-004) is not used. No travel duration is stated that the source does not state.
+
+#### 2. Timeline coverage (T24.01–T49.03)
+
+| Timeline rows | Chapters | Notes |
+| :--- | :---: | :--- |
+| T24.01 | 1 | Penthesileia comes from Thermodon; Priam welcomes her; Athena's deceitful dream |
+| T24.02 | 2 | The Amazon's battle; eagle-and-dove omen; Achilles and Aias enter |
+| T24.03, T25.01, T24.04 | 3 | Achilles kills Penthesileia; Thersites killed; body given to the Trojans; burial beside Laomedon |
+| T25.02, T26.01 | 4 | Achilles purified on Lesbos; Memnon arrives and feasts; Polydamas advises returning Helen |
+| T27.01–T27.02 | 5 | Antilochus killed; Memnon spares Nestor; Memnon killed by Achilles |
+| T27.03, T28.01–T28.02 | 6 | Eos takes Memnon's body; Apollo warns Achilles; Achilles killed by Paris and Apollo |
+| T28.03 | 7 | Struggle for Achilles's body; Glaucus killed; Aeneas and Paris wounded |
+| T29.01 | 8 | Achilles laid out; Athena's ambrosia; Briseis; Nereids and Muses |
+| T29.02–T29.03, T30.01 | 9 | Pyre; golden vase; barrow; White Island; Glaucus buried and carried to Lycia |
+| T30.02 | 10 | Thetis sets the prizes; the funeral games |
+| T31.01 | 11 | The arms set out; Aias and Odysseus contend; Trojan captives award the arms to Odysseus; Aias mad |
+| T32.01 | 12 | Aias's madness and suicide; Teucer and Tecmessa; simple burial under C-014; *Ajax* details |
+| T33.01–T33.03 | 13 | Helenus caught and prophesies; Philoctetes brought and healed; honoured |
+| T33.04, T34.01 | 14 | Philoctetes kills Alexandrus in single combat; Menelaus outrages the body; Trojans bury it; Deiphobus marries Helen |
+| T35.01–T35.02 | 15 | Menelaus tests the host; Calchas sends Diomedes and Odysseus to Scyros; Neoptolemus leaves with twenty men |
+| T35.03 | 16 | Neoptolemus arrives; receives the arms; ghost of Achilles; kills Meges's sons; feast; Briseis sees him |
+| T36.01–T36.02 | 17 | Eurypylus arrives; kills Nireus and Machaon; routs the Achaeans; Aias son of Oileus stunned; truce; Peneleos killed |
+| T36.03 | 18 | Neoptolemus kills Eurypylus with the Pelian spear; Ares and Athena; Ganymede; Zeus veils Troy; Eurypylus buried |
+| T37.01–T37.02 | 19 | Falcon-dove omen; Odysseus proposes the Horse; Neoptolemus objects; Zeus thunders; Epeius builds it in three days; gods' quarrel |
+| T37.03 | 19 | Heroes enter the Horse; Sinon volunteers; the fleet sails to Tenedos |
+| T38.01, T39.01 | 20 | Odysseus's spy entry and Helen's help; Odysseus and Diomedes steal the Palladium copy |
+| T40.01, T41.01 | 21 | Sinon tortured; Laocoon's warning; the Horse dragged in; portents; Cassandra's firebrand torn away; Laocoon and his son destroyed; Aeneas's followers to Ida |
+| T42.01 | 22 | Sinon's torch signal; fleet from Tenedos; the Horse opens; gates opened; sack begins |
+| T43.01 | 23 | Priam killed by Neoptolemus at the altar of Zeus Herceius |
+| T44.01, T45.01, T46.01 | 24 | Menelaus and Helen; Cassandra dragged from Athena's temple; night-battle casualties |
+| T48.01–T48.05 | 25 | Antenor's halls spared; Aeneas taken as prize; Aethra found; Laodice swallowed; Troy burns |
+| T49.01, T49.02 | 26 | Menelaus and Helen reconcile; Achilles's ghost demands Polyxena; Polyxena sacrificed; Antenor buries her |
+| T47.01, T48.06 | 27 | Astyanax hurled from the wall; Andromache to Neoptolemus; spoils divided; captives led to the ships; fleet to Thrace |
+| T48.06, T49.03 (HE-02–HE-39) | 28–29 | Polydore's corpse found; Polymestor's sons killed and he is blinded; Agamemnon judges him; Polymestor foretells; Hecuba turned to hound and then stone; the stone carried across the Hellespont |
+| T49.03 → T50.01 boundary | 30 | The fleet loads spoil and captives and makes ready to sail; Book 3 begins with the sailing |
+
+#### 3. Word budget and POV audit
+
+- **Chapter word targets:** 30 chapters, sum **90,000**; minimum 2,900, maximum 3,100, average 3,000 (charter range 2,700–3,300).
+- **Act budgets:** Act I (ch. 1–9) **27,000**; Act II (ch. 10–21) **36,000**; Act III (ch. 22–30) **27,000**.
+- **POV counts:** Hecuba **10**; Cassandra **11**; Neoptolemus **9**. No non-anchor POV; one POV per chapter; no mid-chapter POV switch.
+- **Consecutive runs** (charter permits consecutive chapters when the causal thread requires): Cassandra 12–13; Neoptolemus 15–19; Cassandra 20–21; Neoptolemus 22–23; Neoptolemus 25–26; Hecuba 27–29.
+- **Overview/card agreement:** the 30 rows of the Chapter Overview table match the 30 cards in POV, target words, and turn (checked by script: 30/30).
+
+#### 4. Continuity guardrails for drafting
+
+- **Scope:** Book 2 uses the *Aethiopis*, *Little Iliad*, and *Sack of Ilium* fragments (Tier 1); *Fall of Troy* (Tier 2); Sophocles's *Ajax* and *Philoctetes*, Euripides's *Trojan Women* and *Hecuba* (Tier 3 accepted expansions). The *Aeneid* and Seneca's *Daughters of Troy* are reference only and never supply plot events. No Book 3 event is staged: Agamemnon's murder is foretold only (HE-44), and the storm at Caphereus is foreshadowed only (TW-08–TW-10; SAC-12).
+- **Divine mediation:** every divine action reaches the page through the chapter POV's perception, omen, ritual, or prophecy (charter; W-001). Examples: Athena's dream to Penthesileia is told by her (Ch. 1); Ares's aborted descent is heard as thunder (Ch. 3); Eos's taking of Memnon is seen by Cassandra (Ch. 6); Thetis and the Muses are seen in Cassandra's sight (Ch. 8); Athena's madness of Aias is reported and seen in Cassandra's sight (Ch. 12); Athena's dream to Epeius and Zeus's thunder are heard by Neoptolemus (Ch. 19); Ares and Athena's divine duel is seen as the storm and the thunder (Ch. 18); Athena's quaking of her image is felt by Cassandra (Ch. 24); Achilles's ghost appears to sleeping Neoptolemus (Ch. 16, 26); Hecuba's transformation is rendered through her own senses (Ch. 29). No chapter enters Olympus as a scene.
+- **Live rulings to respect:** C-001 (Odysseus kills Astyanax, who is hurled from the city wall; Neoptolemus takes Andromache); C-002 (Neoptolemus kills Priam at the altar of Zeus Herceius); C-013 (Achilles killed by Paris and Apollo; Apollo's ankle wound allowed); C-014 (Aias buried simply in a coffin because of the king's anger); C-015 (Tier 1 order: Helenus → Philoctetes → Machaon heals → Philoctetes kills Alexandrus → Deiphobus marries Helen → Odysseus brings Neoptolemus → Eurypylus arrives → Neoptolemus kills Eurypylus; Machaon is the healer); C-016 (Philoctetes kills Alexandrus in single combat; Menelaus outrages the body; Trojans recover and bury it); C-017 (two serpents destroy Laocoon and one of his two sons; Aeneas's followers withdraw to Ida); C-018 (Eos obtains immortality for Memnon; the Aesopus burial is Tier 2 texture); C-019 (Thetis takes Achilles from the pyre to the White Island; the Hellespont barrow is a memorial; the Euxine island is the White Island); C-020 / Q-002 (Aeneas is Neoptolemus's prize; the Tiber escape is not canon); C-021 (Hector killed Protesilaus, not Cycnus); C-022 (*Iliad* VII gift exchange: Aias gave Hector the sword, Hector gave Aias the girdle); C-023 (Aias's wound is through the throat, per FT05-07); C-024 (Tier 1 order and Diomede as bringer of Philoctetes; Q-015 keeps Odysseus and Diomedes on the Scyros mission); C-025 (Machaon heals Philoctetes); C-026 (Tenedos snakebite); C-027 (Thersites is already dead at Philoctetes's dramatic date); C-028 (Polyxena is sacrificed after the city is burned); C-029 (Tier 1 order after the burning: Polyxena → Astyanax → Andromache → spoils); C-030 (Hecuba turned to hound then stone, the stone carried across the Hellespont); C-031 (Antenor buries Polyxena at Troy); C-032 (Hecuba's captor is Odysseus; the Thracian anchorage and the Polymestor episode are Tier 3 expansion); C-046 (Hecuba's father is Dymas, not Cisseus); Q-003 (the true Palladium stays hidden; the Achaeans take a copy); Q-012 (Eurysaces is heir of Aias's shield; the rest of his arms are brought for burial); Q-016 (Menelaus's condemnation of Helen in *Trojan Women* is not followed on stage; FT14-04's reconciliation is canon); Q-017 (Trojan Women and Hecuba are competing dramatic versions); Q-018 (Aegisthus and Clytemnestra kill Agamemnon; Cassandra's words are prophecy and bridal imagery); Q-019 (Polydore, son of Hecuba, is distinct from the *Iliad*'s Polydorus son of Laothoë, IL20-06).
+- **Future-book guard:** Book 2 ends when the fleet is ready to sail. The quarrel between Agamemnon and Menelaus (T51), the sailing (T50.01), and the storm at Caphereus (T50.02–T50.05, including the destruction of the Achaean wall, the payoff of Book 1 SP-08) belong to Book 3.
+- **Forbidden material:** no *Aeneid*-only events (Aeneas's escape with Anchises, the Tiber prophecy) or Seneca's Roman additions; no Oenone's pyre as canon; no blind, surviving Laocoon; no Neoptolemus as Astyanax's killer; no modern idiom, psychology jargon, or modern medicine; no omniscient god POV; no softening of fixed deaths (Penthesileia, Memnon, Achilles, Priam, Polyxena, Astyanax).
+
+#### 5. Outline Gate Checklist (Book 2)
+
+- [x] Total words, chapter count, and act budget add up and fit the genre. (90,000 words; 30 chapters; 27,000 / 36,000 / 27,000; 2,900–3,100 per chapter.)
+- [x] Causal spine names protagonist, want, need, opposition, stakes, clock, and dramatic question. (See Spine.)
+- [x] Each act has its job and its turning point. (Act I ends with Achilles dead and buried, Ch. 6–9; Act II turns on Neoptolemus's arrival and Eurypylus's death, Ch. 16–18, and bottoms at the Horse dragged in, Ch. 21; Act III turns on the sack and the outrage on Cassandra, Ch. 22–24, and resolves through Polyxena, Astyanax, and Hecuba, Ch. 26–29.)
+- [x] Every chapter card has POV, timeline, graph route, objective, beats, turn, and continuity links.
+- [x] Every route traces on the story map; access, cost, limits, and travel time check out.
+- [x] Every subplot intersects the main plot and resolves.
+- [x] Each major character has a four-beat arc.
+- [x] Information plan is fair; clues and red herrings are seeded.
+- [x] Setup/payoff ledger covers every climax solution.
+- [x] Pre-draft blueprint audit passes before Chapter 1 begins.
+
+#### 6. Follow-on
+
+Book 3 — *The Returns* — follows under its own heading, using this template and audit. It opens at the Thracian anchorage with the quarrel of Agamemnon and Menelaus, the sailing, and the storm at Caphereus (T51, T50.01–T50.05), then follows the Returns, the *Odyssey*, and the *Telegony*.
