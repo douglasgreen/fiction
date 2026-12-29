@@ -304,9 +304,10 @@ Actions: Add / Corroborate / Rule now (C-###) / Gap only (G-###) / Watch in P## 
 
 ## Step 4 — Contradictions and clarifications on contact
 
-### Q-004 — Chryseis's reason for being at Hypoplacian Thebes (Resolved in P02)
+### Q-004 — Chryseis's reason for being at Hypoplacian Thebes (Resolved in P02; author ruling 2026-12-29)
 - **Evidence:** *Iliad* I, line 106: "We went to Thebe the strong city of Eetion, sacked it, and brought hither the spoil. The sons of the Achaeans shared it duly among themselves, and chose lovely Chryseis as the meed of Agamemnon." *Iliad* I, line 44: Chryses, priest of Apollo, comes to free his daughter. *Iliad* VI, line 686: Eetion ruled in Thebe under Mt. Placus.
 - **Resolution:** Chryseis was taken from Thebe, city of Eetion (the city the *Cypria* fragment calls Hypoplacian Thebes). Her father is Chryses, priest of Apollo at Chryse. The *Iliad* does not say why she was in Thebe; it therefore does not settle the *Cypria* Fr. 18 dispute, and no canon claim is made about her reason for being there.
+- **Author ruling (2026-12-29, `Invented (Gap)`):** Chryseis had gone to Thebe to visit Eetion's sister **Iphinoe** on the occasion of a sacrifice to Artemis. Iphinoe is an invented character; neither the visit nor the festival is stated in any surviving source. Propagated to Story Bible Q-004, Characters (Chryseis, Eetion, new Iphinoe), `thebe_placia`, Master Timeline T21, Book 1 outline Ch. 8, and the Drift Log.
 
 ### Q-005 — Helen's mother (Resolved in P02: no conflict)
 - **Evidence:** *Iliad* III, line 396 calls Helen "Helen, daughter of aegis-bearing Jove." *Iliad* III, line 364 says Castor and Polydeuces are "children of my mother, and own brothers to myself" but does not name the mother. "Leda" does not occur in the *Iliad* (search: 0 hits), and "Nemesis" does not occur either.

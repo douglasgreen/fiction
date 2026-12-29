@@ -4,6 +4,7 @@
 - **Date:** 2026-12-28
 - **Bible version:** v0.20 (R2)
 - **Result:** Complete. All 24 `Q-###` entries were reviewed; none is Open. Four cannot be decided from the available sources and are listed in §1 for author research/decision. All 46 `C-###` rulings were checked for both sides; one new ruling was added (`C-046`, Hecuba's father). Character, object, place-access, and Tier 4 variant-translation checks are recorded in §§3–6. No map node or edge changed: **50 nodes / 88 edges**.
+- **Update 2026-12-29:** Q-004, Q-020, and Q-022 were resolved by author ruling (see Story Bible Q-004, Q-020, Q-022 and Drift Log); Q-001 remains for author decision.
 
 ## 1. Q-### questions that cannot be resolved from the available information
 

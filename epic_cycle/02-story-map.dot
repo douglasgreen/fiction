@@ -148,8 +148,9 @@ digraph StoryMap {
     // Aegisthus is away, then Aegisthus; Tier 2 Oresteia order is canonical and Sophocles's
     // reversal is a Tier 3 variant). C-037 (Orestes first reveals himself to Electra at
     // Agamemnon's tomb in the Oresteia; Sophocles stages the first recognition at the
-    // palace with the urn and signet, a Tier 3 variant only). Q-022 (Clytemnestra's serpent dream in the Oresteia and
-    // sceptre dream in Sophocles are both retained as two dreams of the same night).
+    // palace with the urn and signet, a Tier 3 variant only). Q-022 (author ruling 2026-12-29: Clytemnestra's
+    // only canonical dream is the Oresteia's serpent dream; Sophocles's sceptre-and-shoot vision is a Tier 3
+    // variant and its "two-fold apparition" is one ambiguous dream, not two).
     // Q-023 (Erinyes called "Daughters of Heaven" in Sophocles; Tier 2 parentage as daughters
     // of Night stands). Q-006 and Q-020 receive P12 evidence.
     // Place set after P12: still 49 nodes and 85 edges. P12 adds no node and no edge:
@@ -226,6 +227,10 @@ digraph StoryMap {
     // R5 (2026-12-29, Step 3 Book 3 outline): added 4 edges to connect the Book 2 Thracian
     // anchorage to the Returns and the Telegony: thrace -> capherides, capherides -> maronea,
     // maronea -> ismarus, and circe_island -> ithaca. Current count: 50 nodes / 95 directed edges.
+    // R5 (2026-12-29, author rulings on Q-004, Q-020, Q-022): no node or edge changed. Q-004 adds an
+    // invented visit (Chryseis at Thebe visiting Eetion's sister Iphinoe at a sacrifice to Artemis);
+    // Q-020 retains the Orestes route and corrects the P12 Phanoteus/Strophius report and the P13
+    // "from the god's mysteries" reading; Q-022 keeps only the Oresteia's serpent dream canonical.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,

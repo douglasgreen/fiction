@@ -57,7 +57,7 @@ The read-through covered `01-story-bible.md` in document order through every sto
 - **Book 3 parallel strands:** Agamemnon's return and murder (`T58.01–T58.04`), Odysseus's wanderings (`T60.01–T60.08`), Orestes's eighth-year vengeance and Menelaus's same-day return (`T58.05–T58.08`, `T59`), Furies and Athenian trial (`T58.09–T58.12`), post-trial Tauris (`T58.13–T58.14`), the Ithaca frame in year 20 (`T60.10`, `T60.09`, `T60.11–T60.20`), and the *Telegony* (`T61–T67`). The year labels were corrected as finding 12 above.
 - **Source maps:** 50 DOT nodes equal the 50 Node Gazetteer headings; every backticked timeline node and every object-holder node is valid; all 50 nodes are in one connected component; no isolated node exists. The only map change in the final revision sequence remains R3's `aulis -> tauris` edge.
 - **Reference quarantine:** `S17-01`–`S17-11` (Seneca's *Daughters of Troy*) and `A18-01`–`A18-16` (Virgil's *Aeneid*) appear only in the Tier 5 quarantine register; no canonical entry cites them. P17 and P18 added no node or edge.
-- **Question register:** all 24 `Q-###` entries are `Resolved`. The four source-undecidable defaults reported in R2 remain: Q-001 (authorship attributions), Q-004 (why Chryseis was at Hypoplacian Thebes), Q-020 (Orestes's exact route, durations, and age), Q-022 (Clytemnestra's two dreams). No new `Q` entry was raised by the R4 read-through.
+- **Question register:** all 24 `Q-###` entries are `Resolved`. Of the four source-undecidable defaults reported in R2, Q-004, Q-020, and Q-022 were resolved by author ruling on 2026-12-29 (see Story Bible Q-004, Q-020, Q-022); Q-001 (authorship attributions) remains. No new `Q` entry was raised by the R4 read-through.
 
 ## 3. Validation commands and results
 
