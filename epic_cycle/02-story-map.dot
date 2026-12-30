@@ -243,6 +243,9 @@ digraph StoryMap {
     // households, and Athena's temple on Pergamus are all local to troy (Iliad VI).
     // Hector, the field messengers, the matrons and their offering, and Helen move
     // within this node; no new edge is needed.
+    // Step 4, Book 1 Ch. 15: Idaeus takes the burial terms to the ships and back
+    // on existing foot edges. Adds lemnos -> achaean_camp for Eueneus's wine
+    // shipment (Iliad VII; 50 nodes / 102 directed edges).
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -604,15 +607,20 @@ digraph StoryMap {
         label="Apollo carries Sarpedon's body; Death and Sleep set him down in the rich\nland of Lycia, where his kinsmen bury him (Iliad XVI, lines 1586–1588)",
         mode="divine", time="unstated"
     ];
+    lemnos -> achaean_camp [
+        label="Eueneus son of Jason sends wine from Lemnos to the ships\nfor the feast on the burial day (Iliad VII, line 772; IL07-08)",
+        mode="ship", time="unstated",
+        note="Book 1 Ch. 15: offstage cargo voyage; the shipment is at the ships in time for the feast after the wall is built."
+    ];
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
-        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 the Achaeans march onto the plain (IL02-08–IL02-13; Book 1 Ch. 11), and Diomedes returns to the field after having his shoulder dressed (Book 1 Ch. 13, Invented (Gap) staging). These movements do not enter the city."
+        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 the Achaeans march onto the plain (IL02-08–IL02-13; Book 1 Ch. 11), and Diomedes returns to the field after having his shoulder dressed (Book 1 Ch. 13, Invented (Gap) staging). On the burial day Idaeus returns to the city with the Achaean reply (IL07-07; Book 1 Ch. 15)."
     ];
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
-        note="Also used in War Year 1: Achilles returns to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 a scout returns with news of the Trojan muster (IL02-12–IL02-13; Book 1 Ch. 11); Talthybius, bearers, and Diomedes bring news from the field (IL04-04–IL05-10; Book 1 Ch. 13). These returns are Invented (Gap) staging."
+        note="Also used in War Year 1: Achilles returns to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 a scout returns with news of the Trojan muster (IL02-12–IL02-13; Book 1 Ch. 11); Talthybius, bearers, and Diomedes bring news from the field (IL04-04–IL05-10; Book 1 Ch. 13). These returns are Invented (Gap) staging. At dawn on the burial day Idaeus goes to the ships with Priam's terms (IL07-06–IL07-07; Book 1 Ch. 15)."
     ];
     troy -> achaean_camp [
         label="Priam, guided by Hermes, drives from Troy to Achilles's hut by night\nto ransom Hector's body (Iliad XXIV, lines 2284–2334)",
@@ -639,7 +647,7 @@ digraph StoryMap {
     olympus -> troy [
         label="Athena descends to the field before Troy to break the truce; later Hera and\nAthena come to help the Achaeans against Ares (IL04-01–IL04-02; IL05-10)",
         mode="divine", time="unstated",
-        note="Battle Day 1, Book 1 Ch. 13. Achilles sees the first descent as a sign; the second reaches him by Diomedes's account."
+        note="Battle Day 1, Book 1 Ch. 13: Achilles sees the first descent as a sign; the second reaches him by Diomedes's account. Later Athena descends to meet Apollo at Zeus's oak on the plain (IL07-02; Book 1 Ch. 15), mediated by Helenus's report and the two vultures Helen sees."
     ];
     troy -> olympus [
         label="Iris takes the wounded Aphrodite to Olympus; later the wounded Ares goes to\nOlympus, and Hera and Athena return (IL05-07; IL05-10)",

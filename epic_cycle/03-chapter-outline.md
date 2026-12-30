@@ -29,6 +29,8 @@
 
 The sources give no absolute dates. Labels follow the Master Timeline's cycle-phase labels; "Iliad Y10" is the tenth year of the war, about the twentieth year since Helen left Sparta (IL24-13; Q-009).
 
+Battle Day labels count days of fighting. The burial truce and wall-building in Ch. 15 occupy the day between Battle Days 1 and 2 (T23.11).
+
 | Phase | Relative time | Canon events | Chapters |
 | :--- | :--- | :--- | :---: |
 | Pre-war, Year 0 | Helen leaves Sparta | T01–T08 (T01 backstory; T02–T03 divine prelude; T04–T07 Alexandrus in Sparta; T08 flight, Sidon, Troy) | 1–2 |
@@ -120,7 +122,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | 12 | Helen | Iliad Y10 — Battle Day 1, morning | `troy` | 3,100 | Duel; Helen at the wall; Aphrodite takes Helen to Paris | Payoff: SP-01; Setup: SP-04 |
 | 13 | Achilles | Iliad Y10 — Battle Day 1, afternoon | `achaean_camp` | 2,900 | Truce broken; Diomedes's aristeia; gods wounded; Achaeans gain ground without Achilles | Setup: SP-16 |
 | 14 | Helen | Iliad Y10 — Battle Day 1, afternoon | `troy` | 3,000 | Hector sends Hecuba to Athena; Hector and Andromache; Hector rebukes Paris | Setup: SP-10 |
-| 15 | Helen | Iliad Y10 — Battle Day 1, evening | `troy` | 3,000 | Hector–Aias duel; Trojan council refuses to return Helen; Achaean wall built | Setup: SP-08 |
+| 15 | Helen | Iliad Y10 — Battle Day 1, evening → burial day, nightfall | `troy` | 3,000 | Hector–Aias duel; Trojan council refuses to return Helen; Achaean wall built | Setup: SP-08 |
 | 16 | Briseis | Iliad Y10 — Battle Day 2 | `achaean_camp` | 2,900 | Trojans win the day; a thousand watchfires; Achaeans behind the wall | Midpoint pressure |
 | 17 | Achilles | Iliad Y10 — night after Battle Day 2 | `achaean_camp` | 3,100 | Embassy offers all restitution; Achilles refuses; "three days to Phthia" | Midpoint reversal |
 | 18 | Helen | Iliad Y10 — night after Battle Day 2 → dawn | `troy` | 3,000 | Rhesus arrives; night raid kills him; Troy mourns at dawn | Setup: SP-11 |
@@ -417,22 +419,24 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 #### Chapter 15 — The Duel and the Wall
 
 - **Target words:** 3,000
-- **Timeline stamp:** Iliad Y10 — Battle Day 1, evening → nightfall.
+- **Timeline stamp:** Iliad Y10 — Battle Day 1, evening → nightfall on the following burial day.
 - **POV character:** Helen
-- **Graph route:** `troy`
+- **Graph route:** `troy` (Andromache's house → Scaean tower → Andromache's house → Priam's court and Helen's rooms → gate and palace court → Scaean tower → palace feast, on foot). Offstage at dawn, Idaeus takes the offer to the ships and returns with the reply on `troy` ↔ `achaean_camp` [foot]. Athena descends on `olympus` → `troy` [divine]; Apollo moves from Pergamus to the oak within `troy`. The wine shipment uses `lemnos` → `achaean_camp` [ship]. Travel times are unstated; Idaeus's round trip fits the burial morning, and the wine is at the ships when he arrives.
+- **Handoff from Ch. 14:** Helen is at Andromache's house after the lament; Hector and Alexandrus have gone back to the fighting.
 - **Chapter objective:** Helen wants to know whether the Trojans will give her back to end the war; she must listen while they decide.
 - **Core beats:**
   1. Opening kills: Alexandrus kills Menesthius; Hector kills Eioneus; Glaucus kills Iphinous (IL07-01). Athena and Apollo agree to stop the fighting; Helenus tells Hector to challenge the Achaeans to single combat; the two gods perch on Zeus's oak in the likeness of vultures (IL07-02).
   2. Hector challenges; Menelaus volunteers; Agamemnon restrains him; nine men rise; the lot chooses Aias son of Telamon (IL07-03).
   3. Duel: Aias's seven-fold shield made by Tychius of Hyle; Aias wounds Hector's neck; Apollo raises Hector; heralds Talthybius and Idaeus part them; Aias gives Hector a silver-studded sword with baldric; Hector gives Aias a purple girdle (IL07-04).
-  4. Trojan council (reported to Helen by the palace): Antenor advises returning Helen; Paris refuses but offers to restore the treasure and add more; Priam sends Idaeus to propose a burial truce (IL07-06). Diomedes rejects returning Helen or the treasure; Agamemnon grants the burial truce (IL07-07).
-  5. Both sides bury their dead; the Achaeans build the wall and trench by nightfall; wine from Lemnos is sold by Eueneus son of Jason (IL07-07–IL07-09). The Trojans feast; Zeus thunders.
+  4. Laodice reports the evening council: Antenor advises returning Helen and the treasure; Alexandrus refuses to give Helen up but offers to restore the treasure and add more; Priam sends Idaeus at daybreak to carry the offer and propose a burial truce (IL07-06). Diomedes urges the Achaeans to accept neither Helen nor the treasure; Agamemnon grants the burial truce (IL07-07). Idaeus brings back the answer.
+  5. Both sides burn their dead; the Achaeans build a common barrow and finish the wall and trench by sunset, following Nestor's advice. Idaeus reports that Eueneus son of Jason sent wine from Lemnos to the sons of Atreus and that the men buy it with metal, hides, cattle, and captives (IL07-05, IL07-07–IL07-09). The Trojans feast; Zeus thunders.
   6. Helen's response: Antenor would have given her back; Paris and the war will keep her.
 - **Chapter turn / outcome:** The chance to end the war by returning Helen is refused; both sides entrench for a long siege.
-- **Continuity & rule links:** IL07-01–IL07-09; T23.11; C-022 (gift exchange: Aias gives the sword, Hector gives the girdle).
+- **Continuity & rule links:** IL07-01–IL07-09; T23.11; C-022 (Aias gives the sword, Hector gives the girdle); W-001; W-010–W-011. The treasure remains in Troy; Helen leaves the Spartan silver cup on her chest.
 - **Setups / payoffs:** Seeds SP-08 (the Achaean wall).
-- **Canon basis / invented:** T23.11; IL07-01–IL07-09. `Invented (Gap)`: Helen's hearing of the council's decision and her private response.
-- **POV mediation:** The duel and the burial are seen from the Trojan wall and the palace; the council's words and the Achaean reply reach Helen only by report (Idaeus and the household), not as a staged scene outside her POV.
+- **Canon basis / invented:** T23.11; IL07-01–IL07-09; C-022. `Invented (Gap)`: Andromache sends Helen to watch; the field report, the return to Hector's house, the council and camp reports, and Helen's handling of the silver cup and exchange with Alexandrus at the feast.
+- **POV mediation:** Helen sees the duel, pyres, and line of the wall from the Scaean tower. Hector identifies the gifts; Laodice relays the council, and Idaeus relays the Achaean answer, Nestor's plan, and the wine shipment. Helen sees the vultures and Hector rise, then hears Helenus's account of Athena and Apollo. The divine conversation about the wall stays offstage.
+- **Draft:** [Chapter 15 — The Duel and the Wall](chapters/book-1/chapter-15.md), 3,091 words. Helen remains at Priam's feast after the refusal; the Achaean wall stands by the ships, and the burial truce ends before the next morning of fighting.
 
 #### Chapter 16 — A Thousand Fires
 
@@ -440,6 +444,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Timeline stamp:** Iliad Y10 — Battle Day 2, dawn → nightfall.
 - **POV character:** Briseis
 - **Graph route:** `achaean_camp`
+- **Handoff from Ch. 15:** The burial day has ended; the wall and trench now stand before the Achaean ships. Briseis remains in Agamemnon's household.
 - **Chapter objective:** Briseis wants to survive the day and read what the battle means for the women of the camp.
 - **Core beats:**
   1. Zeus forbids the gods to help either side, threatening Tartarus; the armies fight through the morning (IL08-01).
@@ -751,7 +756,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | T23.07 | 12 | Duel; Helen at the wall |
 | T23.08–T23.09 | 13 | Truce broken; Diomedes's aristeia |
 | T23.10 | 14 | Hector and Andromache |
-| T23.11 | 15 | Hector–Aias duel; wall built |
+| T23.11 | 15 | Hector–Aias duel and Trojan council; following day: burial truce and wall built |
 | T23.12 | 16 | Battle Day 2; watchfires |
 | T23.13 | 17 | Embassy to Achilles |
 | T23.14.01–T23.14.09 | 18 | Rhesus and the night raid |
