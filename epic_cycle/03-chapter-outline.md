@@ -530,18 +530,20 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, midday → afternoon.
 - **POV character:** Briseis
-- **Graph route:** `achaean_camp` *(Trojans: `troy` → [foot, time unstated] → `achaean_camp`)*
+- **Graph route:** `achaean_camp` (compound lane → shelter between the rows of ships ↔ water's edge, on foot). Trojans advance `troy` → [foot; Asius uses the chariot approach; times unstated] → `achaean_camp`. Wounded Trojan leaders are carried back to their teams and driven towards Troy on the reverse foot and chariot routes; Hector stops at the Xanthus ford. Offstage: Hera and the girdle go `olympus` → [divine] → `lemnos` → [divine] → `mount_ida`; Sleep leaves Ida for `achaean_camp` [divine]. Divine travel times are unstated.
 - **Handoff from Ch. 19:** Briseis and the other captive are at the lane junction outside Agamemnon's compound, where the wounded have been coming in. Patroclus remains with Eurypylus. The gate is still standing, but footmen and chariots crowd the opening.
 - **Chapter objective:** Briseis wants to survive the Trojan assault and to keep the women in her care from panic.
 - **Core beats:**
-  1. Trojans breach the Achaean wall: Polydamas advises leaving the horses by the trench and crossing on foot; Hector agrees; five companies (IL12-02). Asius attacks the gates; Polypoetes and Leontes defend (IL12-03). An eagle with a live serpent is seen on the left; Polydamas advises retreat; Hector rejects the omen (IL12-04). Sarpedon and Glaucus attack; Sarpedon tears down the battlement; Teucer wounds Glaucus in the shoulder (IL12-05). Hector lifts a huge stone, breaks the double gates, and leaps inside; the Trojans pour in; the Danaans flee toward the ships (IL12-06). Briseis sees the fighting reach the ships and the wounded streaming back.
-  2. Poseidon encourages the Achaeans; Idomeneus's aristeia; Teucer kills Imbrius; the Aiases strip him; Deiphobus and Helenus are wounded (IL13-01–IL13-08).
-  3. The turn: Hera borrows Aphrodite's embroidered girdle, enlists Sleep, and lies with Zeus on Gargarus under a golden cloud (IL14-02–IL14-03). From the ships the Achaeans see a strange golden cloud on Ida; Poseidon in the likeness of an old man encourages Agamemnon (IL14-01); Aias son of Telamon hits Hector with a stone; Hector is carried out vomiting blood; the Achaeans press forward (IL14-04–IL14-05).
-  4. In the camp the wounded are tended and the captive women whisper; Briseis sees Hector carried out and the Achaeans rally.
+  1. Polydamas advises leaving the horses by the trench and crossing on foot; Hector agrees and the Trojans form five companies (IL12-02). Asius attacks the open chariot gate; Polypoetes and Leontes hold it (IL12-03). The eagle drops its live serpent; Polydamas advises retreat and Hector rejects the omen (IL12-04). Teucer wounds Glaucus in the shoulder and Sarpedon tears away the battlement (IL12-05). Hector breaks the low gate with a stone and leaps inside (IL12-06). Briseis leads the other captives to the ships and makes room for the wounded.
+  2. Poseidon encourages the Achaeans; the Locrians shoot and sling from behind the heavier men. Teucer kills Imbrius; the two Aiases strip him. Idomeneus kills four men and Antilochus takes Asius's black horses; Meriones wounds Deiphobus and Menelaus wounds Helenus. Hector regroups with Polydamas and Alexandrus (IL13-01–IL13-08).
+  3. Nestor meets the wounded kings. Odysseus rebukes Agamemnon's suggestion to launch the ships and Diomedes has them go to encourage the men. Poseidon approaches Agamemnon in the likeness of an old man (IL14-01). Offstage, Hera borrows Aphrodite's embroidered girdle, enlists Sleep on Lemnos, and lies with Zeus on Gargarus under a golden cloud. Sleep carries word to Poseidon (IL14-02–IL14-03).
+  4. Briseis returns from the water's edge to the women. Aias son of Telamon hits Hector with a stone; the Trojans carry him away under cover of their shields and the Achaeans press forward. Hector vomits blood at the Xanthus ford offstage (IL14-04–IL14-05). The women leave their shelter to reach the wounded.
 - **Chapter turn / outcome:** The wall is breached and the Trojans reach the ships, but Hector is felled; the Achaeans rally.
 - **Continuity & rule links:** IL12-01–IL14-05; T23.17–T23.19; W-001; W-005.
-- **Divine mediation:** Hera's seduction of Zeus and Poseidon's aid are not staged on Olympus; they reach Briseis as the strange golden cloud on Mount Ida, the sudden Achaean rally, and the men's reports (`Invented (Gap)`).
-- **Canon basis / invented:** T23.17–T23.19; IL12-01–IL14-05. `Invented (Gap)`: Briseis's care of the captive women, the camp's panic, and the exact observation of the golden cloud.
+- **POV and divine mediation:** Defenders relay the Trojan counsels, the fighting in the other lanes and the encounter with the man who looked like Calchas. Briseis sees Poseidon in the guise of an old man, the golden cloud and the rally, with no knowledge of the girdle, Sleep's errand or Zeus's slumber. From between the hulls she witnesses Hector's fall and removal; the ford is outside her sight.
+- **Setups / payoffs:** Demonstrates SP-08 (the Achaean wall is breached); the surviving wall will be battered again in Ch. 21.
+- **Canon basis / invented:** T23.17–T23.19; IL12-01–IL14-05. `Invented (Gap)`: the sightlines from the lane, the reports, Briseis's care for the captives and wounded, the roll of cloth left at the fence, and the view from the water's edge.
+- **Draft:** [Chapter 20 — The Broken Wall](chapters/book-1/chapter-20.md), 3,001 words. Hector is carried off, the Achaeans rally, and Briseis and the women go out to tend the wounded between the ships. The fleet is still beached.
 
 #### Chapter 21 — The Armour of Patroclus
 
@@ -549,6 +551,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, afternoon → evening.
 - **POV character:** Achilles
 - **Graph route:** `achaean_camp` *(Trojans: `troy` → [foot, time unstated] → `achaean_camp`; Sarpedon's body: `troy` → [divine, time unstated] → `lycia`, offstage to Achilles)*
+- **Handoff from Ch. 20:** Aias has felled Hector and the Achaeans have driven the Trojans back from the ships. The low gate is broken and the ships are still beached. Patroclus remains with Eurypylus; Achilles has not heard Nestor's advice from him.
 - **Chapter objective:** Achilles wants Patroclus safe and the ships saved; then he wants to know what has happened to Patroclus.
 - **Core beats:**
   1. Zeus wakes on Ida, sees Hector fallen, and threatens Hera; she swears by the Styx; he sends her to call Iris and Apollo (IL15-01). Ares wants to avenge Ascalaphus; Athena restrains him; Poseidon yields to Zeus's order; Thoas advises falling back on the ships; Apollo heals Hector and gives him strength (IL15-03).
