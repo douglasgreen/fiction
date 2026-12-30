@@ -270,6 +270,10 @@ digraph StoryMap {
     // Step 4, Book 1 Ch. 23: the compound, assembly, shore and Myrmidon yard
     // are local to achaean_camp. Thetis delivers the armour; Athena comes and
     // goes on the existing divine routes (50 nodes / 108 edges).
+    // Step 4, Book 1 Ch. 25: the Xanthus ford, plain, Scaean gates and Agenor's
+    // decoy route back towards the river are all within troy (IL21-01–IL21-07).
+    // The captives and spoils take the existing foot return; the gods who leave
+    // the field use troy -> olympus. The graph remains at 50 nodes / 108 edges.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -473,6 +477,9 @@ digraph StoryMap {
         label="Achilles returns to the war at Troy\n(return route not stated) (Aethiopis Fr.1)",
         mode="ship", time="unstated"
     ];
+    // Also used in Lycaon's account (Ch. 25, IL21-02): Eetion of Imbros sends
+    // him to Arisbe (off-map), whence he returns to Troy. Travel time is unstated;
+    // the eleven complete days are spent at home, after arrival.
     lemnos -> troy [
         label="Diomede brings Philoctetes from Lemnos; Machaon heals him;\nhe kills Alexandrus (Little Iliad Fr.1). P05: Diomedes and Odysseus\nfetch Philoctetes in Fall of Troy IX, and Podaleirius heals him\n(non-canon healer under C-015). P07: Sophocles's Philoctetes ends with\nPhiloctetes sailing to Troy at Heracles's command; C-024 rules Tier 1\norder and bringer, C-025 rules Machaon as healer over Asclepius",
         mode="ship", time="unstated"
@@ -654,6 +661,10 @@ digraph StoryMap {
         mode="foot", time="unstated",
         note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 the Achaeans march onto the plain (IL02-08–IL02-13; Book 1 Ch. 11), and Diomedes returns to the field after having his shoulder dressed (Book 1 Ch. 13, Invented (Gap) staging). On the burial day Idaeus returns to the city with the Achaean reply (IL07-07; Book 1 Ch. 15). On Battle Day 2 the Achaeans march out at dawn and rally after the eagle omen (IL08-01–IL08-02, IL08-05; Book 1 Ch. 16). On Battle Day 3 Agamemnon leads the footmen out at dawn (IL11-01; Book 1 Ch. 19); the Trojans carry Hector back to the chariots on the plain after Aias fells him (IL14-04; Book 1 Ch. 20). The Myrmidons pursue and Achilles sends a runner after Patroclus (IL16-06–IL16-10; Book 1 Ch. 21, runner is Invented (Gap))."
     ];
+    // Book 1 Ch. 25 uses this foot return for Eudorus's escort with the twelve
+    // youths and for two bearers with Asteropaeus's spoils (IL21-01, IL21-03).
+    // It also covers the earlier move from Priam's vineyard to Achilles's
+    // quarters, recalled before Patroclus's voyage with Lycaon (IL21-02).
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
@@ -719,7 +730,7 @@ digraph StoryMap {
     troy -> olympus [
         label="Iris takes the wounded Aphrodite to Olympus; later the wounded Ares goes to\nOlympus, and Hera and Athena return (IL05-07; IL05-10)",
         mode="divine", time="unstated",
-        note="Battle Day 1, Book 1 Ch. 13. Only Ares's departure reaches Achilles by report; the healings on Olympus stay offstage."
+        note="Battle Day 1, Book 1 Ch. 13. Only Ares's departure reaches Achilles by report; the healings on Olympus stay offstage. In Book 1 Ch. 25 Artemis, Leto and the other gods who leave the Trojan plain take this route offstage (IL21-06–IL21-07). Apollo stays at Troy."
     ];
     // ---------- EDGES: The Rhesus (P04) ----------
     achaean_camp -> troy [
@@ -736,6 +747,8 @@ digraph StoryMap {
         label="Odysseus and Diomedes sail from the Achaean ships to Scyros to bring\nAchilles' son Neoptolemus; he returns with them and is given Achilles' arms\n(Fall of Troy VI–VII, lines 4678–4731, 5551–5617; Little Iliad Fr.1);\nroute and duration not stated",
         mode="ship", time="unstated"
     ];
+    // Patroclus's earlier voyage with Lycaon from Achilles's quarters is
+    // recalled in Book 1 Ch. 25 (CYP-37; IL21-02).
     achaean_camp -> lemnos [
         label="Diomedes and Odysseus sail from the Achaean ships to Lemnos and bring back\nPhiloctetes; he is healed at the ships (Fall of Troy IX, lines 7147–7280;\nLittle Iliad Fr.1); route and duration not stated. P07: Sophocles's\nPhiloctetes stages Odysseus and Neoptolemus on Lemnos; C-024 rules the\nTier 1 order and Diomede as bringer keep this edge's canon",
         mode="ship", time="unstated"

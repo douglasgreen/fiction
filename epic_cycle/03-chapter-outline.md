@@ -640,29 +640,33 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, midday.
 - **POV character:** Achilles
-- **Graph route:** `troy` *(at the ford of the Xanthus and Simois before Troy)*
+- **Graph route:** Within `troy`, Automedon drives to the Xanthus ford and withdraws with the team above it. Achilles goes on foot between the banks and flooded plain, then to the Scaean gates and back towards the river after the apparent Agenor. Simois is addressed, not crossed. The escort and bearers take `troy` → [foot, time unstated] → `achaean_camp`; the departing gods use `troy` → [divine, time unstated] → `olympus` offstage. Lycaon's earlier capture and voyage are recalled via `troy` → `achaean_camp` → `lemnos`; his return from `lemnos` to `troy` is reported via off-map Arisbe, with time in transit unstated.
 - **Handoff from Ch. 24:** Achilles and Automedon are in the chariot, pursuing the Trojans towards the ford. Achilles has the Pelian spear and the new armour; he has not confirmed Lycaon's return. Hector escaped in the first armour.
 - **Chapter objective:** Achilles wants to kill until the Trojans are penned in the city and to take revenge for Patroclus.
 - **Core beats:**
-  1. Achilles divides the Trojans at the ford of the Xanthus; half are driven toward the city and half into the river; he takes twelve Trojan youths alive to sacrifice for Patroclus (IL21-01).
-  2. He kills Lycaon son of Priam (sold to Lemnos, ransomed by Eetion of Imbros, home eleven days, killed on the twelfth); Lycaon pleads for his life; Achilles refuses and throws him into the river (IL21-02).
-  3. He kills Asteropaeus son of Pelegon, son of the river Axius, and boasts of his own descent from Zeus (IL21-03).
+  1. Achilles divides the Trojans at the Xanthus ford; half run towards the city through mist and half go into the river. He leaves the Pelian spear by a tamarisk, goes in with his sword and takes twelve Trojan youths alive for Patroclus's sacrifice. Eudorus sends the twelve towards the ships under guard (IL21-01).
+  2. Lycaon son of Priam and Laothoe pleads for his life. He was sold on Lemnos, freed by Eetion of Imbros and sent to Arisbe; after returning to Troy he spent eleven days at home and meets Achilles on the twelfth. Achilles refuses ransom, kills him and throws his body into the river (IL21-02).
+  3. Asteropaeus, son of Pelegon and grandson of the Axius, grazes Achilles's right elbow. Achilles kills him, boasts of his own descent from Zeus and retrieves the Pelian spear. The Myrmidons take the spoils after the captives (IL21-03).
   4. The river Xanthus in human form asks Achilles to stop; Achilles refuses; the river rises against him and sweeps him down; Poseidon and Athena reassure him (IL21-04). Xanthus calls Simois to help; Hera sends Hephaestus; Hephaestus burns the plain and the river; Xanthus yields and swears not to save the Trojans again; Hephaestus quenches his flames (IL21-05).
-  5. The gods fight: Athena knocks Ares down with a stone; Athena strikes Aphrodite down; Poseidon and Apollo decline to fight; Hera beats Artemis with Artemis's own bow; Hermes declines to fight Leto; Leto gathers Artemis's bow and arrows (IL21-06).
-  6. Apollo enters Troy; Priam orders the gates open; Agenor challenges Achilles; Apollo hides Agenor in mist and lures Achilles away in the likeness of Agenor; the Trojans crowd into the city (IL21-07).
+  5. The gods fight: Athena knocks Ares down with a boundary stone and strikes Aphrodite as she leads him away. Poseidon challenges Apollo, recalling their unpaid work for Laomedon; Apollo declines. Hera beats Artemis with her own bow; Hermes declines to fight Leto; Leto gathers Artemis's bow and arrows (IL21-06).
+  6. Apollo enters Troy; Priam orders the gates open for the fugitives. Agenor challenges Achilles, but his spear fails to pierce the new greave. Apollo hides Agenor in mist and lures Achilles towards the river in his likeness; the Trojans crowd into the city and the gates close (IL21-07).
 - **Chapter turn / outcome:** Achilles's slaughter is checked by a river and the gods; the Trojans are penned inside, and Hector alone remains outside to face him.
-- **Continuity & rule links:** IL21-01–IL21-09; T23.26; W-001, W-005, W-011; CYP-37 (Lycaon sold at Lemnos).
-- **Canon basis / invented:** T23.26; IL21-01–IL21-09. `Invented (Gap)`: Achilles's physical struggle in the water and his interior monologue.
+- **Continuity & rule links:** IL21-01–IL21-09; T23.26; W-001, W-005, W-010, W-011; CYP-37 (Patroclus sells Lycaon on Lemnos).
+- **Setups / payoffs:** Fulfils Achilles's vow to take twelve Trojan sons (Ch. 22); the captives and Asteropaeus's sword and breastplate reach Patroclus's funeral in Ch. 27. Lycaon's rejected ransom anticipates Priam's appeal.
+- **POV mediation:** Achilles hears Lycaon's account of the return. He sees the mist without knowing Hera sent it, identifies Poseidon and Athena by voice and sight, and hears Xanthus's appeal and Hera's commands on the plain. He witnesses the gods' fighting and hears Priam's order. The actual rescue of Agenor and the gods' return to Olympus stay outside his view; the disguise is not disclosed to him until Ch. 26.
+- **Canon basis / invented:** T23.26; IL21-01–IL21-09. `Invented (Gap)`: Automedon's orders at the ford, Eudorus's dispatch of the guard, the exchanges around the captives, Achilles's memories of the fig shoot and Patroclus giving Lycaon bread, the spoils escort, Achilles's physical and emotional experience in the flood, and his recognition of Hector's loose crest.
+- **Draft:** [Chapter 25 — The River](chapters/book-1/chapter-25.md), 3,010 words. Achilles ends on foot near the Xanthus with his armour and Pelian spear and a graze on his right elbow. Hector stands outside the closed gates in the first armour. Automedon and the team have not rejoined Achilles.
 
 #### Chapter 26 — The Scales of Zeus
 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, afternoon → evening.
 - **POV character:** Achilles
-- **Graph route:** `troy` *(before the Scaean gates)*
+- **Graph route:** `troy` *(from the plain near the Xanthus to the Scaean gates and around the walls)*
+- **Handoff from Ch. 25:** Achilles has pursued the apparent Agenor back towards the Xanthus and sees Hector alone outside the Scaean gates. Achilles is on foot with his new armour and Pelian spear; his right elbow is grazed. Automedon and the team were last seen withdrawing above the ford.
 - **Chapter objective:** Achilles wants Hector's life.
 - **Core beats:**
-  1. The Trojans in the city wipe sweat and drink; Hector stays outside; Priam and Hecuba plead with him from the wall to come inside; Hector deliberates and decides to fight (IL22-01–IL22-02). Achilles chases Hector three times round Troy past the warm and cold springs of the Scamander and the stone washing-troughs (IL22-01).
+  1. Apollo reveals the deception to Achilles, who turns back towards the city (*Iliad* XXII, lines 2044–2046). The Trojans in the city wipe sweat and drink; Hector stays outside; Priam and Hecuba plead with him from the wall to come inside; Hector deliberates and decides to fight (IL22-01–IL22-02). Achilles chases Hector three times round Troy past the warm and cold springs of the Scamander and the stone washing-troughs (IL22-01).
   2. Zeus weighs the golden scales; Hector's doom falls to Hades; Apollo leaves Hector; Athena in the guise of Deiphobus lures Hector to stand and fight (IL22-03).
   3. Hector proposes a covenant about the bodies; Achilles refuses (there can be no covenants between men and lions); Achilles's spear misses and Athena returns it; Hector's spear rebounds from Achilles's shield; Hector calls for Deiphobus and finds no one (IL22-04).
   4. Achilles kills Hector at the throat; Hector begs for his body; Achilles refuses; Hector foretells Achilles's death by Paris and Apollo at the Scaean gates; Hector dies (IL22-05).
@@ -687,7 +691,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
    4. Funeral games: chariot race (Diomedes first with the team captured from Aeneas, SP-16; Antilochus second; Menelaus third; Meriones fourth; Eumelus last but given Asteropaeus's breastplate; Achilles gives the two-handled urn to Nestor) (IL23-07); boxing (Epeius son of Panopeus beats Euryalus son of Mecisteus) (IL23-08); wrestling (Aias son of Telamon vs Odysseus; equal prizes) (IL23-09); foot race (Odysseus first, Athena helps; Aias son of Oileus slips in dung; Antilochus third; extra half-talent of gold) (IL23-10); armed combat (Aias son of Telamon vs Diomedes; Diomedes receives the Thracian sword taken from Asteropaeus) (IL23-11); quoit (Polypoetes wins); archery (Teucer hits the string and the pigeon escapes; Meriones kills the pigeon and receives ten double axes; Teucer takes ten single axes) (IL23-12); javelin (Agamemnon wins by acclamation; he gives the spear to Meriones and the cauldron to Talthybius) (IL23-13).
   5. Briseis's view (`Invented (Gap)`): from the women's side of the hut she sees the pyre's light on the ships and the men competing for prizes while Patroclus lies dead; she remembers his promise; she watches Achilles give prizes.
 - **Chapter turn / outcome:** Patroclus is buried and honoured; Achilles remains alive and unburied; the games show the men's world already closing over the dead.
-- **Continuity & rule links:** IL23-01–IL23-13; T23.28; C-019 (Achilles's later funeral; the golden urn); W-010, W-011.
+- **Continuity & rule links:** IL23-01–IL23-13; T23.26 and Ch. 25 (the twelve youths and Asteropaeus's spoils); T23.28; C-019 (Achilles's later funeral; the golden urn); W-010, W-011.
 - **Setups / payoffs:** Pays off SP-14 (the golden urn and the ghost's request) and SP-16 (the captured team); seeds Achilles's death.
 - **Canon basis / invented:** T23.28; IL23-01–IL23-13. `Invented (Gap)`: Briseis's vantage and thoughts during the games.
 
