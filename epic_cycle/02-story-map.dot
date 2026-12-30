@@ -289,6 +289,9 @@ digraph StoryMap {
     // Step 4, Book 1 Ch. 29: Helen stays within troy. The offstage round trip
     // to Ida for Hector's pyre adds two edges (IL24-11, IL24-14; 50 nodes /
     // 112 directed edges). The ransom party arrives on the existing chariot edge.
+    // Step 4, Book 1 Ch. 30: The barrow, strand, Myrmidon hut, yard and gatehouse
+    // are local to achaean_camp. Troy is visible across the plain (T23.33,
+    // Invented (Gap)); the coda uses no inter-node route.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,

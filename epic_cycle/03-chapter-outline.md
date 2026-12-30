@@ -38,7 +38,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | War, first year | War Year 1 (year 11 after Helen left Sparta) | T16–T22: Tenedos and Philoctetes, landing and Protesilaus, Cycnus, envoys refused, Achilles's meeting with Helen, raids and Lyrnessus, Briseis and Chryseis awarded, Palamedes | 6–8 |
 | War, years 1–9 | War Years 1–9 | Siege and raids; compressed as transition at the end of Ch. 8 | 8–9 |
 | War, tenth year | Iliad Y10, ~51 days | T23.01–T23.32 | 9–29 |
-| After Hector's burial | Next dawn | After T23.32 | 30 |
+| After Hector's burial | Night of the feast → next dawn | T23.33 (`Invented (Gap)`) | 30 |
 
 ### Spine
 
@@ -137,7 +137,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | 27 | Briseis | Iliad Y10 — night after Battle Day 4 → games | `achaean_camp` | 2,900 | Patroclus's ghost; pyre; funeral games | Payoffs: SP-14, SP-16 |
 | 28 | Achilles | Iliad Y10 — twelfth day after Hector's death, night | `achaean_camp` | 3,000 | Priam comes; Achilles weeps; Hector's body restored | Payoff: SP-15 |
 | 29 | Helen | Iliad Y10 — dawn after the ransom → eleventh day | `troy` | 3,100 | Hector's body returned; laments; burial and funeral feast | Payoff: SP-04, SP-10, SP-15 |
-| 30 | Briseis | After Hector's burial — next dawn | `achaean_camp` | 2,900 | Wrath spent, Hector buried; Achilles's death unpaid; the war not won | Setup for Book 2 |
+| 30 | Briseis | After Hector's burial — night of the feast → next dawn | `achaean_camp` | 2,900 | Wrath spent, Hector buried; Achilles's death unpaid; the war not won | Setup for Book 2 |
 
 ### Chapter Cards
 
@@ -745,20 +745,22 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 #### Chapter 30 — What Remains
 
 - **Target words:** 2,900
-- **Timeline stamp:** After Hector's burial — the night of the funeral feast → next dawn. The framing is `Invented (Gap)`; the *Aethiopis* begins after Hector's burial (AET-12), but no Book 2 event is shown.
+- **Timeline stamp:** T23.33 (`Invented (Gap)`) — the night of Hector's funeral feast → next dawn. The *Aethiopis* begins after Hector's burial (AET-12), but no Book 2 event is shown.
 - **POV character:** Briseis
-- **Graph route:** `achaean_camp`
+- **Graph route:** Within `achaean_camp`: Myrmidon yard gate, hut and gatehouse on foot; Achilles walks back from Patroclus's barrow along the shore.
 - **Handoff from Ch. 29:** Hector is buried at Troy and the truce holds through the night of the funeral feast. Fighting can resume at dawn; Achilles, Briseis, and Patroclus's urn were last seen at the ships in Ch. 28.
 - **Chapter objective:** Briseis wants to understand what Patroclus's death and Priam's visit have made of Achilles, and what is left for her.
 - **Core beats:**
-  1. The Achaean camp during the truce: the Myrmidons sharpen weapons; the truce holds for the days Priam asked; the funeral fires of Troy are visible across the plain.
+  1. The Myrmidons sharpen weapons as Priam's truce runs down. Briseis remembers the light of Hector's pyre on the previous night; tonight she sees the lights of Troy beyond the dark pyre site.
   2. Achilles returns from Patroclus's barrow and does not sleep; Briseis sees him standing in the doorway looking toward Troy. He speaks of Priam, of his father Peleus, of Patroclus, and of his own death (without naming a plan).
-  3. Briseis thinks of Lyrnessus, of Patroclus's promise, of Agamemnon's compound, of Rhesus's white horses, of the man whose house she keeps. She is not a wife; she is alive; she chooses to stay by him.
+  3. The talk of ransom prompts Briseis to ask about the boys at Patroclus's pyre, then to take down Mynes's silver flask and ask about his body. Achilles cannot tell her what happened to it. She recalls Lyrnessus, Rhesus's white horses, Patroclus's promise and Agamemnon's compound. Iphis has made room for her to sleep, but she chooses to sit beside Achilles until dawn.
   4. Final image: the Greek fires and the walls of Troy; Hector is buried; the war will go on; Achilles's wrath is spent but his death is not, and Troy has not fallen.
 - **Chapter turn / outcome:** The book closes with wrath spent and Hector buried, but the debt unpaid and the war not won.
-- **Continuity & rule links:** After T23.32; AET-12 (Penthesileia follows; not staged); IL24-12; W-010, W-011; charter Book 1 ending contract.
-- **Setups / payoffs:** Hands the series forward to Book 2 (*The Burning of Ilium*).
-- **Canon basis / invented:** After T23.32; IL24-12; AET-12 (boundary only). `Invented (Gap)`: the entire coda scene and Briseis's reflections.
+- **Continuity & rule links:** T23.32–T23.33; IL24-12–IL24-14; AET-12 (boundary only); W-010, W-011; charter Book 1 ending contract.
+- **Setups / payoffs:** Echoes SP-06 (the promised wedding) and SP-13–SP-15 (Achilles's death, the shared urn, and Priam's plea). The flask remains with Achilles for Book 2 Ch. 10.
+- **POV mediation:** Briseis sees light across the plain and infers the feast from the truce schedule with Iphis. Achilles tells her what Priam did and said. Her knowledge of his death is limited to what she heard from Xanthus and Achilles, including Achilles's account of Patroclus.
+- **Canon basis / invented:** After T23.32; IL24-12–IL24-14; AET-12 (boundary only). `Invented (Gap)`: the coda (T23.33), the household vigil, Achilles's recollection of Peleus, and Briseis's questions and choice.
+- **Draft:** [Chapter 30 — What Remains](chapters/book-1/chapter-30.md), 2,912 words. The burial truce expires at dawn with Achilles and Briseis at the hut. The covered urn and silver flask remain there, and Troy still stands.
 
 ### Route, timeline, and continuity audit
 
@@ -777,7 +779,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Stated durations:** every edge used is `time="unstated"`, except the threatened but not taken `achaean_camp -> phthia` edge (“3 days”, IL09-05, Ch. 17) and the superseded `sparta -> troy` edge (“3 days”, C-004, not used). No travel duration is invented in the outline.
 - **Offstage / non-POV movements** (cited but not part of the POV's own route): Chryseis `achaean_camp -> chryse -> achaean_camp` (Ch. 9–10); Philoctetes `tenedos -> lemnos` (Ch. 6); Achilles `achaean_camp -> troy -> achaean_camp` (Ch. 7); the Achaean attack `achaean_camp -> troy -> lyrnessus` (Ch. 8); the Trojans `troy -> achaean_camp` (Ch. 20–21); Sarpedon `troy -> lycia` (divine, Ch. 21); Priam `troy -> achaean_camp -> troy` (chariot, Ch. 28–29); Iphigeneia `aulis -> tauris` (divine, Ch. 5). Each is on an existing DOT edge.
 
-#### 2. Timeline coverage (T01–T23.32)
+#### 2. Timeline coverage (T01–T23.33)
 
 | Timeline rows | Chapters | Notes |
 | :--- | :---: | :--- |
@@ -815,7 +817,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | T23.28 | 27 | Patroclus's funeral and games |
 | T23.29–T23.30 | 28 | Twelfth day; Priam at Achilles's hut |
 | T23.31–T23.32 | 29 | Hector's body returned; laments; burial |
-| After T23.32 | 30 | Coda; AET-12 boundary only (no Book 2 event staged) |
+| T23.33 | 30 | Invented coda; burial truce ends at dawn before AET-12 |
 
 #### 3. Word budget and POV audit
 
@@ -848,7 +850,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 
 #### 6. Follow-on
 
-Book 2 — *The Burning of Ilium* — follows below under its own heading, using this template and audit; Book 3 — *The Returns* — follows under its own heading.
+Book 1's Step 4 draft is complete. Book 2 — *The Burning of Ilium* — opens in Troy after Hector's burial (T24.01).
 
 ---
 
