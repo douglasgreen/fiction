@@ -662,7 +662,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, afternoon → evening.
 - **POV character:** Achilles
-- **Graph route:** `troy` *(from the plain near the Xanthus to the Scaean gates and around the walls)*
+- **Graph route:** `troy` (Xanthus rise → Scaean gates → three circuits past the springs and Dardanian gates, on foot; the team rejoins at the wall and starts back by chariot). Offstage, Athena takes `olympus` → [divine, time unstated] → `troy`. At the handoff the car and footmen use the existing `troy` → [chariot/foot, time unstated] → `achaean_camp` returns.
 - **Handoff from Ch. 25:** Achilles has pursued the apparent Agenor back towards the Xanthus and sees Hector alone outside the Scaean gates. Achilles is on foot with his new armour and Pelian spear; his right elbow is grazed. Automedon and the team were last seen withdrawing above the ford.
 - **Chapter objective:** Achilles wants Hector's life.
 - **Core beats:**
@@ -670,12 +670,14 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
   2. Zeus weighs the golden scales; Hector's doom falls to Hades; Apollo leaves Hector; Athena in the guise of Deiphobus lures Hector to stand and fight (IL22-03).
   3. Hector proposes a covenant about the bodies; Achilles refuses (there can be no covenants between men and lions); Achilles's spear misses and Athena returns it; Hector's spear rebounds from Achilles's shield; Hector calls for Deiphobus and finds no one (IL22-04).
   4. Achilles kills Hector at the throat; Hector begs for his body; Achilles refuses; Hector foretells Achilles's death by Paris and Apollo at the Scaean gates; Hector dies (IL22-05).
-  5. The Achaeans stab Hector's body; Achilles strips the armour, pierces the heels, ties the body to his chariot, and drags it; dust covers Hector's head (IL22-06).
-  6. Priam, Hecuba, and Andromache lament; Andromache at her loom foresees Astyanax's orphanhood; the women join (IL22-07).
+  5. Achilles strips the first armour; the Achaeans stab Hector's body. Automedon brings up Xanthus and Balius. Achilles loads the armour, pierces Hector's heels, ties him behind the chariot, and drags him away; dust covers Hector's head (IL22-06).
+  6. Priam and Hecuba lament from the wall. Andromache comes from her loom to the battlements, sees Hector being dragged and foresees Astyanax's orphanhood; the women join (IL22-07).
 - **Chapter turn / outcome:** Hector is dead; Achilles has won his vengeance; Troy is doomed—and Achilles's own death is now fixed by Hector's prophecy. **Climax.**
-- **Continuity & rule links:** IL22-01–IL22-07; T23.27; W-003, W-005, W-009, W-011.
-- **Setups / payoffs:** Pays off SP-10 (Andromache's fear); seeds SP-13's confirmation (Hector's prophecy).
-- **Canon basis / invented:** T23.27; IL22-01–IL22-07. `Invented (Gap)`: Achilles's thoughts before and after the kill.
+- **Continuity & rule links:** IL22-01–IL22-07; T23.27; C-013; W-001, W-003, W-005, W-009, W-010, W-011.
+- **Setups / payoffs:** Pays off SP-10 (Andromache's fear); Hector's prophecy names the man and god of SP-13. Priam's call to be let out to plead anticipates the ransom (SP-15).
+- **POV mediation:** Achilles hears Apollo disclose the disguise, hears Hector answer his parents and learns of Zeus's scales and Apollo's departure from Athena. He sees the likeness of Deiphobus and receives the spear back. From the car he hears the family's laments, including Andromache's words about the loom and bath. Zeus and the interior of Andromache's house stay offstage.
+- **Canon basis / invented:** T23.27; IL22-01–IL22-07. `Invented (Gap)`: Hector's reply about Polydamas, Achilles's memories at the springs and during the duel, Athena's report of the weighing, Automedon's reunion below the wall, and the family's words as the car passes.
+- **Draft:** [Chapter 26 — The Scales of Zeus](chapters/book-1/chapter-26.md), 3,019 words. Hector is dead. Achilles rides towards the ships with his new armour and Pelian spear, the first armour aboard, and Hector's body tied behind the car.
 
 #### Chapter 27 — The Games for Patroclus
 
@@ -683,6 +685,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — night after Battle Day 4; the funeral day; the day of the games.
 - **POV character:** Briseis
 - **Graph route:** `achaean_camp` *(the wood is gathered from `mount_ida` per IL23-03, reported to Briseis at the camp; not her movement)*
+- **Handoff from Ch. 26:** Automedon brings Achilles, the first armour and Hector's body to the ships on the existing chariot return. Patroclus is still laid out at Achilles's quarters. The twelve Trojan youths and Asteropaeus's spoils were sent ahead in Ch. 25.
 - **Chapter objective:** Briseis wants to mourn Patroclus and to understand what the rites and games mean to the men who won her.
 - **Core beats:**
   1. Night after Battle Day 4: the Myrmidons mourn Patroclus; Achilles vows that dogs shall eat Hector and that twelve Trojan sons will be slain before Patroclus's pyre (IL23-01). Achilles refuses to wash. Achilles is heard speaking in the dark to Patroclus; from what he says, and from the Myrmidons' talk, Briseis learns that Patroclus's ghost asked for burial, foretold Achilles's death at Troy, recalled being brought from Opoeis after killing the son of Amphidamas over dice, and asked that their bones be placed together in the golden two-handled urn given by Thetis (IL23-02).
