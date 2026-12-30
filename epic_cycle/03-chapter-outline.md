@@ -115,7 +115,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | 8 | Briseis | War Y1 → opening of War Y10 | `lyrnessus` → `achaean_camp` | 3,000 | Lyrnessus falls; Briseis becomes Achilles's prize; nine years of war pass | Setup: SP-06; plague handoff |
 | 9 | Achilles | Iliad Y10 — Chryses's appeal; plague days 1–9; day 10 | `achaean_camp` | 3,000 | Quarrel; Briseis demanded; Achilles withdraws | Setup: SP-02; Plot Point 1 |
 | 10 | Briseis | Iliad Y10 — day 10 → night twelve days later | `achaean_camp` | 3,000 | Briseis taken; Chryseis returned; Thetis goes to ask Zeus | Payoff: SP-02; Setup: SP-09 |
-| 11 | Briseis | Iliad Y10 — night → Battle Day 1 dawn | `achaean_camp` | 3,000 | Lying dream; assembly; Thersites; the armies march out | |
+| 11 | Briseis | Iliad Y10 — night after the twelfth day → Battle Day 1 muster | `achaean_camp` | 3,000 | Lying dream; assembly; Thersites; the armies march out | Payoff: nine-year transition; Battle Day 1 handoff |
 | 12 | Helen | Iliad Y10 — Battle Day 1, morning | `troy` | 3,100 | Duel; Helen at the wall; Aphrodite takes Helen to Paris | Payoff: SP-01; Setup: SP-04 |
 | 13 | Achilles | Iliad Y10 — Battle Day 1, afternoon | `achaean_camp` | 2,900 | Truce broken; Diomedes's aristeia; gods wounded; Achaeans win without Achilles | |
 | 14 | Helen | Iliad Y10 — Battle Day 1, afternoon | `troy` | 3,000 | Hector sends Hecuba to Athena; Hector and Andromache; Hector rebukes Paris | Setup: SP-10 |
@@ -334,20 +334,22 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 #### Chapter 11 — Nine Years Gone
 
 - **Target words:** 3,000
-- **Timeline stamp:** Iliad Y10 — night after the twelfth day (Zeus's lying dream) → Battle Day 1 dawn.
+- **Timeline stamp:** Iliad Y10 — night after the twelfth day (Zeus's lying dream) → Battle Day 1 muster.
 - **POV character:** Briseis
-- **Graph route:** `achaean_camp`
+- **Graph route:** `achaean_camp` *(Agamemnon's compound → Nestor's ship → assembly by Odysseus's ships → Agamemnon's compound; on foot, within the camp)*. The Achaeans march onto the plain along `achaean_camp` → `troy`; the scout returns on the reverse foot edge. The Dream and Athena reach the camp offstage along `olympus` → `achaean_camp` [divine]. Travel times are unstated.
+- **Handoff from Ch. 10:** Briseis is with Agamemnon's women that same night. She knows what Achilles asked of Zeus and has heard no answer.
 - **Chapter objective:** Briseis wants to see how the war is decided and whether the Achaeans will sail home.
 - **Core beats:**
-  1. Night: Zeus sends a lying dream in the likeness of Nestor to Agamemnon (IL02-01). Agamemnon wakes, summons the council, tells them of the dream, and proposes testing the army by proposing to sail home; the elders are to restrain them (IL02-02). Briseis sees the compound stirring and the chiefs gathering.
-  2. Dawn assembly: Agamemnon says "Nine of Jove's years are gone" and proposes sailing home; the host rushes to launch the ships (IL02-04). Hera sends Athena; Athena prompts Odysseus; Odysseus takes Agamemnon's sceptre, restrains the kings, and strikes and rebukes the common men (IL02-05).
-  3. Thersites abuses Agamemnon; Odysseus rebukes and beats him with the sceptre; the people laugh (IL02-06).
-  4. Odysseus recalls the Aulis omen (a serpent eats eight young sparrows and their mother, nine in all; Calchas: nine years of fighting and Troy taken in the tenth) (IL02-07); Nestor advises dividing the host by tribes; Agamemnon sacrifices a five-year-old bull; Athena puts courage into the army (IL02-08).
-  5. The Achaean contingents (IL02-09) and the Trojan allies (IL02-11) array. On the Trojan side, Iris, in the likeness of Polites, warns the Trojans; Hector breaks up the assembly; the Trojans arm and open the gates (IL02-12–IL02-13). The armies face each other.
-- **Chapter turn / outcome:** The Achaeans turn from flight to war; the first battle day is joined.
-- **Continuity & rule links:** IL02-01–IL02-13; T23.06; C-006 (the *Iliad* catalogue controls); W-011.
+  1. Night: Zeus sends a lying dream in the likeness of Nestor to Agamemnon (IL02-01). Sent to carry water, Briseis overhears Agamemnon tell the elders about the dream and instruct them to stop the men when he tests their resolve by proposing to sail home (IL02-02).
+  2. Dawn assembly: Agamemnon says nine of Zeus's years are gone and proposes sailing home; the host rushes to launch the ships (IL02-04). Hera sends Athena to prompt Odysseus (IL02-05). Briseis hears him speak Athena's name, then sees him take Agamemnon's sceptre, reason with the chiefs, and strike and rebuke a common man.
+  3. Thersites abuses Agamemnon; Odysseus rebukes and beats him with the sceptre; the people laugh (IL02-06). Briseis gives Thersites water.
+  4. Odysseus recalls the Aulis omen (a serpent eats eight young sparrows and their mother, nine in all; Calchas: nine years of fighting and Troy taken in the tenth) (IL02-07). Nestor advises grouping the host by tribes and kin. Agamemnon sacrifices a five-year-old bull; the soldiers' renewed courage at the muster conveys Athena's intervention (IL02-08).
+  5. The Achaean contingents muster without the Myrmidons (IL02-09–IL02-10). A returning scout reports seeing someone he took for Polites warning the Trojan assembly and Hector sending the men to arms. Iris's disguise remains outside Briseis's knowledge. The Trojan contingents gather at Batieia; Briseis sees the armies face each other from the camp (IL02-11–IL02-13).
+- **Chapter turn / outcome:** The ships stay on the beach. Briseis remains with Agamemnon's women as the armies draw up for the first battle day.
+- **Continuity & rule links:** IL02-01–IL02-13; T23.06; C-006 (the *Iliad* catalogue controls); W-001, W-011. Odysseus uses Agamemnon's ancestral sceptre (IL02-03, IL02-05); Achilles's oath sceptre remains at the Myrmidon hut.
 - **Setups / payoffs:** Pays off the nine-year transition of Ch. 8; sets up Battle Day 1 (Ch. 12–15).
-- **Canon basis / invented:** T23.06; IL02-01–IL02-13. `Invented (Gap)`: Briseis's exact vantage in the camp and her interactions with the captive women.
+- **Canon basis / invented:** T23.06; IL02-01–IL02-13. `Invented (Gap)`: the water errand that gives Briseis access to the council and assembly, her exchanges with the other captive, the water she gives Thersites, and the scout's report at the compound. The dream and divine interventions reach Briseis through mortal speech and observable effects.
+- **Draft:** [Chapter 11 — Nine Years Gone](chapters/book-1/chapter-11.md), 3,018 words. The Achaeans and Trojans face each other across the plain. Ch. 12 takes up the challenge and duel from Helen's side of the field.
 
 #### Chapter 12 — At the Scaean Gates
 

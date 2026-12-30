@@ -601,12 +601,12 @@ digraph StoryMap {
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
-        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). He stays outside the city wall."
+        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 the Achaeans march onto the plain to face the Trojans (IL02-08–IL02-13; Book 1 Ch. 11). Neither movement enters the city."
     ];
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
-        note="Also used in War Year 1: Achilles returns on foot to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging)."
+        note="Also used in War Year 1: Achilles returns to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 a scout returns from the ground outside Troy with news of the Trojan muster (IL02-12–IL02-13; Book 1 Ch. 11, Invented (Gap) staging)."
     ];
     troy -> achaean_camp [
         label="Priam, guided by Hermes, drives from Troy to Achilles's hut by night\nto ransom Hector's body (Iliad XXIV, lines 2284–2334)",
@@ -627,7 +627,8 @@ digraph StoryMap {
     ];
     olympus -> achaean_camp [
         label="Hephaestus makes new armour for Achilles on Olympus; Thetis brings it to him at\ndawn (Iliad XVIII, lines 1776–1814; XIX, lines 1820–1826)",
-        mode="divine", time="unstated"
+        mode="divine", time="unstated",
+        note="On the night before Battle Day 1 Zeus sends the lying Dream to Agamemnon; at dawn Hera sends Athena to turn the army back from the ships (IL02-01, IL02-05; Book 1 Ch. 11, mediated through Briseis's POV)."
     ];
     // ---------- EDGES: The Rhesus (P04) ----------
     achaean_camp -> troy [
