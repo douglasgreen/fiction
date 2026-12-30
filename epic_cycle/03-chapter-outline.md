@@ -1062,7 +1062,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — days after Penthesileia's burial; Memnon's arrival and feast (T25.02, T26.01).
 - **POV character:** Cassandra
-- **Graph route:** `troy` *(offstage to Cassandra: Achilles `troy` → [ship, time unstated] → `lesbos` → [ship, time unstated] → `troy`, AET-04; Memnon comes from off-map Aethiopia)*
+- **Graph route:** Within `troy`: Priam's palace → Scaean tower and gate → palace hall and Priam's chamber → outer door, on foot. The Greek herald brings news to the plain on the existing `achaean_camp` → [foot, time unstated] → `troy` edge; Idaeus carries it up from the gates. Offstage: Achilles takes `troy` → [ship, time unstated] → `lesbos` → [ship, time unstated] → `troy` (AET-04); Memnon comes from off-map Aethiopia by an unstated route and enters at the Scaean gates while his host stays on the plain.
 - **Chapter objective:** Cassandra wants to know what the purification of Achilles and the coming of Memnon mean for Troy; she watches her father stake the house on another stranger.
 - **Core beats:**
   1. Word from the Achaean camp: Achilles sails to Lesbos, sacrifices to Apollo, Artemis, and Leto, and is purified by Odysseus from the blood of Thersites (AET-04; W-007). The man who killed Hector is clean to fight again.
@@ -1074,7 +1074,8 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Continuity & rule links:** T25.02, T26.01; AET-04, AET-05; FT02-01–FT02-03; W-001, W-003, W-006, W-007, W-010; `troy`, `lesbos`.
 - **Setups / payoffs:** Seeds SP-02 (the golden cup of Dardanus).
 - **Divine mediation:** Achilles's purification is reported from the camp; Zeus's warning comes to Cassandra as prophetic sight and a roll of thunder; no scene on Olympus.
-- **Canon basis / invented:** T25.02, T26.01; AET-04, AET-05; FT02-01–FT02-03. `Invented (Gap)`: Cassandra's observations of the feast and of Priam's gift, her exchanges with Helen and Polyxena, and the staging of the Trojans' reaction to Polydamas.
+- **Canon basis / invented:** T25.02, T26.01; AET-04, AET-05; FT02-01–FT02-03. `Invented (Gap)`: Idaeus's report from the plain, Memnon's reception at the gates, Cassandra's exchanges with Polydamas and Helen, the debate at the feast (before Memnon's arrival in FT02-01), the cup's return to Priam's chamber, and Cassandra's glimpse and exchange with Polyxena.
+- **Draft:** [Chapter 4 — The Cup of Dardanus](chapters/book-2/chapter-04.md), 2,964 words. Memnon has gone to rest and his host is camped outside Troy. Cassandra has heard Zeus tell the gods to stand aside and begins to tell Polyxena. Ch. 5 opens with Hecuba on the morning of the battle.
 
 #### Chapter 5 — The Son of Dawn
 
