@@ -286,6 +286,9 @@ digraph StoryMap {
     // local to achaean_camp. Priam's chariot and Idaeus's mule-waggon use the
     // existing crossings. Thetis, Iris and Hermes use existing divine edges
     // (IL24-02–IL24-07, IL24-12; 50 nodes / 110 directed edges).
+    // Step 4, Book 1 Ch. 29: Helen stays within troy. The offstage round trip
+    // to Ida for Hector's pyre adds two edges (IL24-11, IL24-14; 50 nodes /
+    // 112 directed edges). The ransom party arrives on the existing chariot edge.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -512,6 +515,16 @@ digraph StoryMap {
         label="An Ida shepherd brings Hector word that Rhesus and his host are coming\n(Rhesus, Murray lines 637–713; RH-11; T23.14.03)",
         mode="foot", time="unstated",
         note="Book 1 Ch. 18: starts on the lower slopes and reaches the Trojan lines before the Thracians arrive; Helen hears him at the Scaean gate."
+    ];
+    troy -> mount_ida [
+        label="Under Achilles's truce, Trojan woodcutters go to the mountain for Hector's pyre\n(Iliad XXIV, lines 2336, 2354–2356; IL24-11, IL24-14)",
+        mode="foot with ox and mule teams", time="unstated",
+        note="Book 1 Ch. 29: Ida is the mountain in the draft (Invented (Gap)); the cutting is offstage."
+    ];
+    mount_ida -> troy [
+        label="The teams bring wood back for Hector's pyre (Iliad XXIV, line 2356; IL24-14)",
+        mode="foot with ox and mule teams", time="unstated",
+        note="Book 1 Ch. 29: Helen sees the returning loads at Troy. Nine days is the whole gathering period, not the time of one journey."
     ];
     mount_ida -> troy [
         label="Iris carries Zeus's order to Hector in the Trojan lines\n(Iliad XI, lines 1058–1062; IL11-03)",

@@ -101,7 +101,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | SP-12 | Thetis's promise of new armour from Hephaestus (IL18-02, IL18-05–IL18-07) | Ch. 22 | Ch. 23 (Thetis brings it) | Ch. 24–26 (worn in battle) | |
 | SP-13 | Xanthus's prophecy: Achilles's death by a man and a god (IL19-09) | Ch. 23 | Ch. 26 (Hector's prophecy, IL22-05) | Ch. 30 (coda; unpaid in Book 1) | Paid in Book 2. |
 | SP-14 | Patroclus's ghost asks for his bones to share the golden urn with Achilles (IL23-02) | Ch. 27 (the golden urn, IL23-02) | Ch. 27 (ghost, pyre, urn) | Book 2 (Achilles's death and burial) | Seed only in Book 1. |
-| SP-15 | Priam's ransom and the twelve-day truce (IL24) | Ch. 26 (Hector's body dragged; Apollo and Aphrodite preserve it, IL24-01) | Ch. 28 (Priam's visit) | Ch. 29 (burial) | |
+| SP-15 | Priam's ransom and truce until the morning of the twelfth day (IL24) | Ch. 26 (Hector's body dragged; Apollo and Aphrodite preserve it, IL24-01) | Ch. 28 (Priam's visit) | Ch. 29 (burial) | |
 | SP-16 | Aeneas's captured chariot team (IL05-05) | Ch. 13 (Deipylus brings the team to the Argive ships) | Ch. 16 (Diomedes rescues Nestor, IL08-03) | Ch. 27 (Diomedes wins the chariot race, IL23-07) | One horse has a white heel (`Invented (Gap)`). |
 
 ### Chapter Overview
@@ -727,18 +727,20 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — dawn after the ransom → ninth day, tenth-day pyre, eleventh-day burial and funeral feast.
 - **POV character:** Helen
-- **Graph route:** `troy` *(Priam: `achaean_camp` → [chariot, time unstated] → `troy`)*
+- **Graph route:** Within `troy`: Helen's rooms → Scaean gates → Priam's house; later between the houses, gate, pyre and barrow, and back to the tower, on foot. Priam and Idaeus: `achaean_camp` → [chariot and mule-waggon, time unstated] → `troy`. Offstage: Hermes leaves them at the Xanthus ford via `troy` → [divine, time unstated] → `olympus`; the woodcutters take `troy` → `mount_ida` → `troy` on foot with ox and mule teams (times unstated, during the nine days).
 - **Handoff from Ch. 28:** Priam and Idaeus are already away from the ships with Hector on the mule-waggon when Achilles wakes. Hermes's predawn escort precedes what Helen can witness. Priam has Achilles's word that there will be no attack before the morning of the twelfth day.
 - **Chapter objective:** Helen wants to mourn Hector honestly and to know what remains for Troy.
 - **Core beats:**
-  1. Hermes wakes Priam and guides him out; at dawn Cassandra first sees Priam bringing Hector's body and cries out through the city (IL24-12).
+  1. Hermes wakes Priam and guides him out, leaving him at the Xanthus ford. At dawn Cassandra first sees the teams from Pergamus and calls the city to the Scaean gates. Andromache and Hecuba meet the waggon there; Priam has the body taken to his house (IL24-12–IL24-13).
   2. Andromache, Hecuba, and Helen lament Hector (IL24-13). Helen says twenty years have passed since she left her home and came over the sea (IL24-13; Q-009). Hecuba gives thanks that Hector's body is fresh; Andromache foresees Astyanax's fate; Helen says Hector was dearest of her brothers-in-law, that she never heard an unkind word from him, and that he rebuked others for her.
-  3. Priam tells the people to bring wood, fearing no ambush: Achilles gave his word until the morning of the twelfth day (IL24-13). Nine days they gather wood; on the tenth day they burn Hector; on the eleventh day they gather the bones, wrap them in purple robes, lay them in a golden urn, bury them, raise a barrow, and hold the funeral feast in Priam's house (IL24-14; T23.32).
+  3. Priam tells the people to bring wood, fearing no ambush: Achilles gave his word until the morning of the twelfth day. Nine days they gather wood; on the tenth they burn Hector; on the eleventh they quench the pyre with wine, wrap the bones in purple robes, lay them in a golden urn, bury it, raise a barrow under guard, and hold the funeral feast in Priam's house (IL24-14; T23.32).
   4. Helen's final reflection: the city still stands, Achilles is still alive across the plain, and the war is not won.
 - **Chapter turn / outcome:** Hector is buried; Troy has no defender like him; the truce will end and the war remains.
-- **Continuity & rule links:** IL24-12–IL24-14; T23.31–T23.32; Q-009; W-010.
+- **Continuity & rule links:** IL24-12–IL24-15; T23.31–T23.32; Q-009; W-001, W-002, W-010.
 - **Setups / payoffs:** Pays off SP-04, SP-10, and SP-15.
-- **Canon basis / invented:** T23.31–T23.32; IL24-12–IL24-14. `Invented (Gap)`: Helen's movements and thoughts during the nine days, and her vantage on the burial.
+- **POV mediation:** Helen hears Cassandra and sees the returning teams at the gate. Idaeus tells her how Hermes got them past the Achaean watch and left them at the ford. Priam announces Achilles's pledge; Helen never sees the negotiation or the escort. The woodcutting reaches her through the loads at the gate.
+- **Canon basis / invented:** T23.31–T23.32; IL24-12–IL24-15. `Invented (Gap)`: Helen's movements, her plain admission in the lament, the unfinished web, and her help with the separate burial robes. The wood comes from Ida, and the pyre and barrow stand on open ground beyond the Scaean gate road.
+- **Draft:** [Chapter 29 — The Burial of Hector](chapters/book-1/chapter-29.md), 3,117 words. Hector's urn is under the finished barrow; the feast ends with Troy still standing. The truce expires at dawn.
 
 #### Chapter 30 — What Remains
 
@@ -746,6 +748,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** After Hector's burial — the night of the funeral feast → next dawn. The framing is `Invented (Gap)`; the *Aethiopis* begins after Hector's burial (AET-12), but no Book 2 event is shown.
 - **POV character:** Briseis
 - **Graph route:** `achaean_camp`
+- **Handoff from Ch. 29:** Hector is buried at Troy and the truce holds through the night of the funeral feast. Fighting can resume at dawn; Achilles, Briseis, and Patroclus's urn were last seen at the ships in Ch. 28.
 - **Chapter objective:** Briseis wants to understand what Patroclus's death and Priam's visit have made of Achilles, and what is left for her.
 - **Core beats:**
   1. The Achaean camp during the truce: the Myrmidons sharpen weapons; the truce holds for the days Priam asked; the funeral fires of Troy are visible across the plain.
