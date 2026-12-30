@@ -111,7 +111,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | 4 | Achilles | Pre-war Y10, second Aulis | `scyros` → `aulis` | 3,000 | Achilles learns the "marriage" is a snare for Iphigeneia | Setup: SP-03 |
 | 5 | Achilles | Pre-war Y10, afternoon–evening | `aulis` | 3,000 | Iphigeneia vanishes; a stag lies on the altar; the fleet is released | Payoff: SP-03 |
 | 6 | Achilles | Pre-war Y10 → War Y1 | `aulis` → `tenedos` → `troy` | 2,900 | Landing; Protesilaus killed; Cycnus killed; envoys refused | |
-| 7 | Helen | War Y1 | `troy` | 3,000 | Achilles secretly visits Helen; raids begin (Lyrnessus, Pedasus, Troilus) | Setup: SP-05 |
+| 7 | Helen | War Y1 | `troy` | 3,000 | Achilles secretly meets Helen; raids widen to Pedasus and Lyrnessus; Troilus is killed | Setup: SP-05 |
 | 8 | Briseis | War Y1 → War Y9 | `lyrnessus` → `achaean_camp` | 3,000 | Lyrnessus falls; Briseis becomes Achilles's prize; nine years pass | Setup: SP-06 |
 | 9 | Achilles | Iliad Y10 — plague days 1–9; day 10 | `achaean_camp` | 3,000 | Quarrel; Briseis demanded; Achilles withdraws | Setup: SP-02; Plot Point 1 |
 | 10 | Briseis | Iliad Y10 — day 10 → twelfth day, night | `achaean_camp` | 3,000 | Briseis taken; Chryseis returned; Thetis goes to ask Zeus | Payoff: SP-02; Setup: SP-09 |
@@ -257,17 +257,18 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Target words:** 3,000
 - **Timeline stamp:** War Year 1 (the first year of fighting at Troy).
 - **POV character:** Helen
-- **Graph route:** `troy` *(Achilles's approach and return, offstage to Helen's own movement: `achaean_camp` → [foot, time unstated] → `troy` → [foot, time unstated] → `achaean_camp`)*
+- **Graph route:** `troy` *(Priam's palace → Scaean gates → cold spring and troughs outside the wall → back through the gates; later the parapet, all within `troy`)*. Achilles's private round trip uses `achaean_camp` → [foot, time unstated] → `troy` → [foot, time unstated] → `achaean_camp` in one night; he does not enter the city, and Helen does not see the full crossing. The named raids use `troy -> lyrnessus` and `troy -> pedasus` offstage.
 - **Chapter objective:** Helen wants to see the Greeks' best man face to face and to learn what the war sees when it looks at her.
 - **Core beats:**
-  1. Troy under siege in the war's first year: Priam's household, Hecuba, Andromache, Hector, Alexandrus, and Cassandra's true warnings ignored (CYP-09).
-  2. Achilles desires to see Helen; Aphrodite and Thetis contrive a meeting (CYP-35; T19). Helen is prompted by a sign and a compulsion she recognizes; Achilles comes secretly by night from the Achaean camp. They meet and speak of the war, of her leaving Sparta, of glory and the gods; he leaves without harm (`Invented (Gap)` for the dialogue and staging).
-  3. The war widens: the Achaeans desire to return home, but Achilles restrains them; he drives off the cattle of Aeneas, and the host turns against Lyrnessus, Pedasus, and many neighbouring cities; Troilus is killed (CYP-36; T20). The Trojan royal house mourns Troilus; Helen sees the costs arriving at the palace. (Ch. 8 continues the same raid from inside Lyrnessus; the events are not reordered.)
-  4. Helen watches from the walls as the Greek raiders burn and take; she knows that the man who came to look at her is the one stripping the city.
+  1. Priam's household takes in people displaced by the first raids. Helen carries bread to the Scaean gates, which Hector keeps open under guard for the last carts and walkers. Cassandra repeats her warning about women taken away in the Greek ships; Hector attends to the people arriving now (CYP-09).
+  2. Achilles desires to see Helen; Aphrodite and Thetis contrive a meeting (CYP-35; T19). Helen recognizes Aphrodite's warmth and goes down to the cold spring. Achilles says Thetis told him where to wait. He tells Helen that Menelaus asked to see her, as Odysseus reported in Ch. 6. They speak of the war, of her leaving Sparta and Hermione, of glory and the gods. He leaves without harm.
+  3. Hector relays a captured oarsman's report that Achilles stopped the Greeks sailing home. Helen hears that Achilles drove off Aeneas's cattle and that the host has turned against Lyrnessus, Pedasus, and neighbouring towns (CYP-36; T20). Troilus's body comes home, and his companion names Achilles as the killer. The royal house mourns.
+  4. Helen watches from the wall as the Greeks burn nearby farms and take captives towards the ships. She understands that the man who came to look at her is the one stripping the city.
 - **Chapter turn / outcome:** The war has come into Helen's sight; the man who wanted her face is now taking Troy's dependencies, and she can neither leave nor stop it.
 - **Continuity & rule links:** CYP-35–CYP-36; T19–T20; IL24-17 (Troilus is Priam's son); `troy`, `achaean_camp`, `lyrnessus`, `pedasus`; W-001, W-011.
 - **Setups / payoffs:** Seeds SP-05.
-- **Canon basis / invented:** T19–T20; CYP-35–CYP-36. `Invented (Gap)`: the entire dialogue and staging of the meeting; Helen's sensory signs.
+- **Canon basis / invented:** T19–T20; CYP-09, CYP-35–CYP-36; IL22-01 (springs and troughs), IL24-17 (Troilus). `Invented (Gap)`: the shelter and the late gate opening, the meeting's place, dialogue and divine signs, the reports by the oarsman and the witness to the cattle raid, Troilus's return and mourning, and the captives in sight of the wall.
+- **Draft:** [Chapter 7 — The Face of the Cause](chapters/book-1/chapter-07.md), 3,048 words. Helen ends on Troy's wall as the raiders lead captives down to the ships. News of the attack on Lyrnessus has reached Troy during the same campaign. Chapter 8 takes up that raid from Briseis's side.
 
 #### Chapter 8 — The Prize of Lyrnessus
 
@@ -275,6 +276,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Timeline stamp:** War Year 1 — the sack of Lyrnessus; then a compressed transition through War Years 1–9 to the eve of the tenth year.
 - **POV character:** Briseis
 - **Graph route:** `lyrnessus` → [unspecified, time unstated; R5 edge] → `achaean_camp` *(Achilles's attack route: `achaean_camp` → [foot, time unstated] → `troy` → [unspecified, time unstated] → `lyrnessus`)*
+- **Handoff from Ch. 7:** Open inside Lyrnessus as the same campaign reaches Briseis's household. Ch. 7 gives Helen news of the attack and shows its wider effects around Troy; the fall of Lyrnessus and Briseis's capture are staged here.
 - **Chapter objective:** Briseis wants to keep her city and her family alive; when the city falls, she wants to stay alive and to understand what has become of her.
 - **Core beats:**
   1. Lyrnessus before the attack: Briseis, daughter of Briseus, wife of Mynes son of Evenor, with her three brothers; the household, the loom, and the household rites (`Invented (Gap)` detail).

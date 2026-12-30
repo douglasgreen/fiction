@@ -591,11 +591,13 @@ digraph StoryMap {
     ];
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
-        mode="foot", time="unstated"
+        mode="foot", time="unstated",
+        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). He stays outside the city wall."
     ];
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
-        mode="foot", time="unstated"
+        mode="foot", time="unstated",
+        note="Also used in War Year 1: Achilles returns on foot to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging)."
     ];
     troy -> achaean_camp [
         label="Priam, guided by Hermes, drives from Troy to Achilles's hut by night\nto ransom Hector's body (Iliad XXIV, lines 2284–2334)",
