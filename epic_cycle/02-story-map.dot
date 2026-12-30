@@ -647,6 +647,8 @@ digraph StoryMap {
         mode="ship", time="unstated",
         note="Book 1 Ch. 15: offstage cargo voyage; the shipment is at the ships in time for the feast after the wall is built."
     ];
+    // Ch. 24: Achilles dismounts inside the breach and crosses on foot
+    // with the Myrmidons; Automedon follows on the chariot edge below.
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
@@ -665,6 +667,8 @@ digraph StoryMap {
     // Book 1 Ch. 22 uses the two returns above: on foot for Antilochus,
     // witnesses and Patroclus's bearers (IL17-08, IL18-03), and by chariot
     // for Idomeneus and the immortal team (IL17-06–IL17-07).
+    // Book 1 Ch. 24: Automedon takes this outward edge with Xanthus and
+    // Balius, then picks up Achilles on the plain (Iliad XX, line 1956).
     achaean_camp -> troy [
         label="Priam returns with Hector's body at dawn; Cassandra sees him first from Pergamus\n(Iliad XXIV, lines 2342–2358)",
         mode="chariot", time="unstated",
@@ -700,6 +704,8 @@ digraph StoryMap {
         mode="divine", time="unstated",
         note="Book 1 Ch. 10: offstage, reported by Patroclus. The twelve days are the wait for Zeus's return, not travel time. In Ch. 22 Thetis leaves the ships to ask Hephaestus for armour (IL18-02, IL18-05); Achilles hears her promise and sees her leave. In Ch. 23 Athena returns to Olympus after sustaining the fasting Achilles (IL19-07); the journey is offstage."
     ];
+    // In Book 1 Ch. 24 the gods descend to the camp and field on these
+    // two edges (IL20-01–IL20-02); Achilles hears Athena from the camp.
     olympus -> achaean_camp [
         label="Hephaestus makes new armour for Achilles on Olympus; Thetis brings it to him at\ndawn (Iliad XVIII, lines 1776–1814; XIX, lines 1820–1826)",
         mode="divine", time="unstated",

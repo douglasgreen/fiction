@@ -131,7 +131,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | 21 | Achilles | Iliad Y10 — Battle Day 3, afternoon → evening | `achaean_camp` | 3,100 | Patroclus wears Achilles's armour; kills Sarpedon; is killed by Hector | All Is Lost |
 | 22 | Achilles | Iliad Y10 — Battle Day 3, evening → night | `achaean_camp` | 2,900 | Achilles learns of Patroclus's death; chooses vengeance; Thetis promises armour | Dark night |
 | 23 | Briseis | Iliad Y10 — Battle Day 4, dawn → early morning | `achaean_camp` | 3,000 | New armour; reconciliation; Briseis returned; laments Patroclus; Xanthus speaks | Payoff: SP-06; Setup: SP-13; Plot Point 2 |
-| 24 | Achilles | Iliad Y10 — Battle Day 4, morning | `achaean_camp` → `troy` | 3,000 | Gods join the battle; Aeneas saved; Polydorus killed | |
+| 24 | Achilles | Iliad Y10 — Battle Day 4, morning | `achaean_camp` → `troy` | 3,000 | Poseidon saves Aeneas; Achilles kills Polydorus; Apollo denies him Hector | Payoff: SP-12 |
 | 25 | Achilles | Iliad Y10 — Battle Day 4, midday | `troy` | 3,000 | River Xanthus; gods fight; Apollo lures Achilles away as Agenor; Trojans penned in | |
 | 26 | Achilles | Iliad Y10 — Battle Day 4, afternoon → evening | `troy` | 3,100 | Hector killed before the Scaean gates; body dragged; Troy laments | Climax |
 | 27 | Briseis | Iliad Y10 — night after Battle Day 4 → games | `achaean_camp` | 2,900 | Patroclus's ghost; pyre; funeral games | Payoffs: SP-14, SP-16 |
@@ -620,18 +620,20 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, morning.
 - **POV character:** Achilles
-- **Graph route:** `achaean_camp` → [foot, time unstated] → `troy` *(total: unstated)*
+- **Graph route:** Achilles dismounts at the breach and takes `achaean_camp` → [foot] → `troy` with the Myrmidons. Automedon follows on the existing chariot edge and picks him up on the plain. The pursuit towards the Xanthus and Poseidon's removal of Aeneas to the edge of the field stay within `troy`. Offstage descents use `olympus` → [divine] → `achaean_camp` and `troy`. Between-node times are unstated.
 - **Handoff from Ch. 23:** Achilles has put on the second armour and taken up the Pelian spear. Automedon drives him towards the ranks with Xanthus and Balius. The team is still inside the camp. Hector still wears the first armour, and Briseis remains with Patroclus.
 - **Chapter objective:** Achilles wants to reach Hector and kill him.
 - **Core beats:**
-  1. Zeus calls the gods to council and allows them to help either side; the gods split: Hera, Athena, Poseidon, Hermes, Hephaestus for the Achaeans; Ares, Apollo, Artemis, Leto, Xanthus, Aphrodite for the Trojans (IL20-01). The gods pair off; Zeus thunders, Poseidon shakes the earth, Hades fears (IL20-02).
-  2. Apollo as Lycaon incites Aeneas; Aeneas recites his genealogy (IL20-04). Achilles and Aeneas fight; Achilles's shield withstands Aeneas's spear; Poseidon decides to save Aeneas, saying “Aeneas shall reign over the Trojans, he and his children's children”; Poseidon blinds Achilles, carries Aeneas away, and tells him not to fight Achilles until Achilles is dead (IL20-05).
-  3. Achilles kills Iphition, Demoleon, Hippodamas, and Polydorus (youngest son of Priam, son of Laothoe) (IL20-06); kills Dryops, Demouchus, Laogonus and Dardanus (sons of Bias), Tros, Mulius, Echeclus, Deucalion, Rhigmus, and Areithous (IL20-07).
-  4. Apollo warns Hector not to face Achilles; Hector withdraws; when Hector attacks anyway, Athena turns his spear aside and Apollo hides Hector in thick darkness while Achilles charges three times in vain (IL20-08).
-- **Chapter turn / outcome:** Achilles is unopposed among mortals, but the gods will not let him reach Hector yet; Aeneas is promised a future beyond Troy.
-- **Continuity & rule links:** IL20-01–IL20-08; T23.25; W-001, W-005, W-008.
-- **Divine mediation:** The gods' council and pairing are not staged; their effects are: earthquake and storm, Aeneas's sudden removal, Apollo's darkness hiding Hector.
-- **Canon basis / invented:** T23.25; IL20-01–IL20-08. `Invented (Gap)`: Achilles's private exchanges with the Myrmidons before the battle.
+  1. Achilles takes the Myrmidons across the trench. Offstage, Zeus permits the gods to intervene and they take sides: Hera, Athena, Poseidon, Hermes and Hephaestus for the Achaeans; Ares, Apollo, Artemis, Leto, the river Xanthus and Aphrodite for the Trojans. Athena and Ares call from either side; Zeus thunders and Poseidon shakes the earth (IL20-01–IL20-02).
+  2. Apollo as Lycaon incites Aeneas, who recites his genealogy before fighting Achilles. The new shield withstands Aeneas's spear. Poseidon foretells Aeneas and his descendants will rule the Trojans, blinds Achilles, returns the Pelian spear and carries Aeneas away. His warning to Aeneas to give way to Achilles stays offstage (IL20-03–IL20-05).
+  3. Apollo warns Hector off. Achilles kills Iphition, Demoleon, Hippodamas and Polydorus (Priam's youngest son, by Laothoe). Hector comes out for his brother; Athena turns his spear back to his feet and Apollo hides him in thick darkness. Achilles charges three times in vain and calls out to Apollo on the fourth rush (IL20-06, IL20-08).
+  4. Achilles turns on Dryops, Demouchus, Laogonus and Dardanus (sons of Bias), Tros, Mulius, Echeclus, Deucalion, Rhigmus and Areithous, killing them all. Automedon takes him up for the pursuit (IL20-07; *Iliad* XX, line 1956).
+- **Chapter turn / outcome:** Achilles can break the Trojan ranks, but the gods deny him Hector. With Aeneas's future promised and Hector still beyond reach, he turns his pursuit towards the river.
+- **Continuity & rule links:** IL20-01–IL20-08; T23.25; C-020 (scope of Aeneas's prophecy); W-001, W-002, W-005, W-006, W-008.
+- **Setups / payoffs:** SP-12 (the new shield withstands Aeneas's spear); recalls SP-13 when Achilles identifies Apollo as Hector's protector.
+- **POV mediation:** The council and pairing stay offstage. Achilles hears Athena and Ares, feels the earthquake and sees the clouds over Heracles's barrow and Callicolone. He sees the apparent Lycaon, hears Poseidon's prophecy before losing his sight, and finds his spear at his feet and Aeneas gone. He hears the warning to Hector and experiences Athena's deflection and Apollo's darkness.
+- **Canon basis / invented:** T23.25; IL20-01–IL20-08. `Invented (Gap)`: the exchanges at the breach, Achilles overhearing the gods, his reply about Aeacus, the drill and armour memories, the bystander at Polydorus's fall, Tros's words, and the chariot handoff during the pursuit.
+- **Draft:** [Chapter 24 — The Gods Join Battle](chapters/book-1/chapter-24.md), 3,031 words. Achilles retains the new armour and Pelian spear; Hector has the first armour. Automedon drives Achilles towards the Xanthus with the retreat still ahead of them.
 
 #### Chapter 25 — The River
 
@@ -639,6 +641,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, midday.
 - **POV character:** Achilles
 - **Graph route:** `troy` *(at the ford of the Xanthus and Simois before Troy)*
+- **Handoff from Ch. 24:** Achilles and Automedon are in the chariot, pursuing the Trojans towards the ford. Achilles has the Pelian spear and the new armour; he has not confirmed Lycaon's return. Hector escaped in the first armour.
 - **Chapter objective:** Achilles wants to kill until the Trojans are penned in the city and to take revenge for Patroclus.
 - **Core beats:**
   1. Achilles divides the Trojans at the ford of the Xanthus; half are driven toward the city and half into the river; he takes twelve Trojan youths alive to sacrifice for Patroclus (IL21-01).
