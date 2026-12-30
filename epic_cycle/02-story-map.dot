@@ -260,6 +260,9 @@ digraph StoryMap {
     // Step 4, Book 1 Ch. 20: adds Hera's route to Ida via Lemnos and Sleep's
     // message from Ida to the ships (IL14-02–IL14-03; 50 nodes / 108 directed edges).
     // The breach and retreat use existing foot and chariot routes; Briseis stays in camp.
+    // Step 4, Book 1 Ch. 21: annotates the existing foot and chariot crossings for
+    // Hector's return, Patroclus's pursuit and the men who bring news and spoils.
+    // The divine journeys use existing edges; Achilles stays in camp.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -487,7 +490,7 @@ digraph StoryMap {
     mount_ida -> troy [
         label="Iris carries Zeus's order to Hector in the Trojan lines\n(Iliad XI, lines 1058–1062; IL11-03)",
         mode="divine", time="unstated",
-        note="Book 1 Ch. 19: offstage; Hector waits until Agamemnon is wounded and withdraws, then leads the advance."
+        note="Offstage in Book 1 Ch. 19, before Hector's advance. In Ch. 21 Apollo descends to Hector at the Xanthus ford (IL15-03), leads him towards the ships, and later descends again to take Sarpedon from the field (IL16-09)."
     ];
     troy -> capherides [
         label="Greeks sail from Troy; storm at the rocks called Capherides;\nend of Locrian Aias (Returns Fr.1; cf. Sack of Ilium Fr.1).\nP05 (Fall of Troy XIV): Athena, avenging Cassandra, releases the winds\nthrough Aeolus; Poseidon aids; Aias son of Oileus is crushed by the\nGyraean Rock; Nauplius's false beacon lures the fleet (FT14-10–FT14-12).\nP08 (Trojan Women prologue): Poseidon and Athena plan the storm;\nPoseidon shall stir the Aegean and storm-driven Caphereus with drowned\nmen's bones (lines 289–310); route and duration still unstated",
@@ -628,8 +631,9 @@ digraph StoryMap {
         note="pre-war voyage"
     ];
     troy -> lycia [
-        label="Apollo carries Sarpedon's body; Death and Sleep set him down in the rich\nland of Lycia, where his kinsmen bury him (Iliad XVI, lines 1586–1588)",
-        mode="divine", time="unstated"
+        label="Apollo removes Sarpedon's body from the field and prepares it;\nDeath and Sleep carry it to Lycia for burial (Iliad XVI, lines 1586–1588)",
+        mode="divine", time="unstated",
+        note="Offstage in Book 1 Ch. 21. The Achaeans have already taken the armour towards the ships by the foot route."
     ];
     lemnos -> achaean_camp [
         label="Eueneus son of Jason sends wine from Lemnos to the ships\nfor the feast on the burial day (Iliad VII, line 772; IL07-08)",
@@ -639,27 +643,27 @@ digraph StoryMap {
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
-        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 the Achaeans march onto the plain (IL02-08–IL02-13; Book 1 Ch. 11), and Diomedes returns to the field after having his shoulder dressed (Book 1 Ch. 13, Invented (Gap) staging). On the burial day Idaeus returns to the city with the Achaean reply (IL07-07; Book 1 Ch. 15). On Battle Day 2 the Achaeans march out at dawn and rally after the eagle omen (IL08-01–IL08-02, IL08-05; Book 1 Ch. 16). On Battle Day 3 Agamemnon leads the footmen out at dawn (IL11-01; Book 1 Ch. 19); the Trojans carry Hector back to the chariots on the plain after Aias fells him (IL14-04; Book 1 Ch. 20)."
+        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 the Achaeans march onto the plain (IL02-08–IL02-13; Book 1 Ch. 11), and Diomedes returns to the field after having his shoulder dressed (Book 1 Ch. 13, Invented (Gap) staging). On the burial day Idaeus returns to the city with the Achaean reply (IL07-07; Book 1 Ch. 15). On Battle Day 2 the Achaeans march out at dawn and rally after the eagle omen (IL08-01–IL08-02, IL08-05; Book 1 Ch. 16). On Battle Day 3 Agamemnon leads the footmen out at dawn (IL11-01; Book 1 Ch. 19); the Trojans carry Hector back to the chariots on the plain after Aias fells him (IL14-04; Book 1 Ch. 20). The Myrmidons pursue and Achilles sends a runner after Patroclus (IL16-06–IL16-10; Book 1 Ch. 21, runner is Invented (Gap))."
     ];
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
-        note="Also used in War Year 1: Achilles returns to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 a scout returns with news of the Trojan muster (IL02-12–IL02-13; Book 1 Ch. 11); Talthybius, bearers, and Diomedes bring news from the field (IL04-04–IL05-10; Book 1 Ch. 13). These returns are Invented (Gap) staging. At dawn on the burial day Idaeus goes to the ships with Priam's terms (IL07-06–IL07-07; Book 1 Ch. 15). On Battle Day 2 the Achaeans retreat through the gates and Teucer's bearers bring him in; the pursuing Trojans stay outside the wall (IL08-02, IL08-06; Book 1 Ch. 16). On Battle Day 3 the wounded Eurypylus comes in on foot, and returning men bring reports to the compound (IL11-02, IL11-05, IL11-07–IL11-08; Book 1 Ch. 19)."
+        note="Also used in War Year 1: Achilles returns to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 a scout returns with news of the Trojan muster (IL02-12–IL02-13; Book 1 Ch. 11); Talthybius, bearers, and Diomedes bring news from the field (IL04-04–IL05-10; Book 1 Ch. 13). These returns are Invented (Gap) staging. At dawn on the burial day Idaeus goes to the ships with Priam's terms (IL07-06–IL07-07; Book 1 Ch. 15). On Battle Day 2 the Achaeans retreat through the gates and Teucer's bearers bring him in; the pursuing Trojans stay outside the wall (IL08-02, IL08-06; Book 1 Ch. 16). On Battle Day 3 the wounded Eurypylus comes in on foot, and returning men bring reports to the compound (IL11-02, IL11-05, IL11-07–IL11-08; Book 1 Ch. 19). After Hector's renewed assault, Myrmidons return with Sarpedon's armour and later reports of Patroclus's fall (IL16-08, IL16-10–IL16-13; Book 1 Ch. 21, delivery staging is Invented (Gap))."
     ];
     troy -> achaean_camp [
         label="Priam, guided by Hermes, drives from Troy to Achilles's hut by night\nto ransom Hector's body (Iliad XXIV, lines 2284–2334)",
         mode="chariot", time="unstated",
-        note="Also used on Battle Day 2: Nestor and Diomedes retreat to the ships in Diomedes's chariot pulled by Aeneas's captured team (IL08-03; Book 1 Ch. 16). On Battle Day 3 Agamemnon, Diomedes and Odysseus come in wounded, and Nestor drives Machaon to his hut (IL11-04–IL11-06; Book 1 Ch. 19). Asius drives up to the open chariot gate; his team is later captured by Antilochus (IL12-03, IL13-04; Book 1 Ch. 20)."
+        note="Also used on Battle Day 2: Nestor and Diomedes retreat to the ships in Diomedes's chariot pulled by Aeneas's captured team (IL08-03; Book 1 Ch. 16). On Battle Day 3 Agamemnon, Diomedes and Odysseus come in wounded, and Nestor drives Machaon to his hut (IL11-04–IL11-06; Book 1 Ch. 19). Asius drives up to the open chariot gate; his team is later captured by Antilochus (IL12-03, IL13-04; Book 1 Ch. 20). Hector's chariots cross where Apollo fills the trench (IL15-04; Book 1 Ch. 21). Automedon drives clear of Hector but has not entered the camp at the close of Ch. 21 (IL16-13)."
     ];
     achaean_camp -> troy [
         label="Priam returns with Hector's body at dawn; Cassandra sees him first from Pergamus\n(Iliad XXIV, lines 2342–2358)",
         mode="chariot", time="unstated",
-        note="Also used on Battle Day 2: the Achaean chariots go out at dawn; Diomedes leads the sortie after the eagle omen (IL08-01, IL08-05; Book 1 Ch. 16). On Battle Day 3 the teams follow the footmen to the trench, where they are held ready (Iliad XI, line 1040; Book 1 Ch. 19). Deiphobus and Hector are carried to chariots behind the fighting, then driven towards Troy; Hector is taken as far as the Xanthus ford on the plain (IL13-04, IL14-04; Book 1 Ch. 20)."
+        note="Also used on Battle Day 2: the Achaean chariots go out at dawn; Diomedes leads the sortie after the eagle omen (IL08-01, IL08-05; Book 1 Ch. 16). On Battle Day 3 the teams follow the footmen to the trench, where they are held ready (Iliad XI, line 1040; Book 1 Ch. 19). Deiphobus and Hector are carried to chariots behind the fighting, then driven towards Troy; Hector is taken as far as the Xanthus ford on the plain (IL13-04, IL14-04; Book 1 Ch. 20). Automedon drives Patroclus in pursuit of the Trojans across the trench and to the city wall (IL16-06–IL16-10; Book 1 Ch. 21)."
     ];
     olympus -> mount_ida [
         label="Zeus seats himself on Mount Ida (Gargarus) to watch the battle\n(Iliad VIII, line 784; XI, lines 1058–1060)",
         mode="divine", time="unstated",
-        note="Also used offstage on Battle Day 3 before Zeus sends Iris to Hector (Book 1 Ch. 19). Hera reaches him by way of Lemnos (Iliad XIV, lines 1344–1352)."
+        note="Also used offstage on Battle Day 3 before Zeus sends Iris to Hector (Book 1 Ch. 19), and when Hera summons Iris and Apollo to Ida (IL15-01–IL15-03; Book 1 Ch. 21). Hera reaches Zeus earlier by way of Lemnos (Iliad XIV, lines 1344–1352)."
     ];
     olympus -> lemnos [
         label="Hera carries Aphrodite's borrowed girdle to Lemnos to enlist Sleep\n(Iliad XIV, lines 1330–1352; IL14-02)",
@@ -674,12 +678,12 @@ digraph StoryMap {
     mount_ida -> achaean_camp [
         label="Sleep carries word from Ida to Poseidon at the ships that Zeus is asleep\n(Iliad XIV, line 1364; IL14-03)",
         mode="divine", time="unstated",
-        note="Offstage in Book 1 Ch. 20; Briseis sees the golden cloud and the rally."
+        note="Offstage in Book 1 Ch. 20; Briseis sees the golden cloud and the rally. In Ch. 21 Iris takes Zeus's order from Ida to Poseidon at the fighting; he withdraws into the sea off the camp (IL15-03)."
     ];
     mount_ida -> olympus [
         label="Zeus sends Iris to intercept Hera and Athena at the approaches to Olympus;\nZeus returns there himself (Iliad VIII, lines 840–848; IL08-07–IL08-08)",
         mode="divine", time="unstated",
-        note="Book 1 Ch. 16: offstage. Iris turns the goddesses back before they reach the field."
+        note="Offstage in Book 1 Ch. 16, when Iris turns the goddesses back before they reach the field, and in Ch. 21, when Hera returns to summon Iris and Apollo (IL15-01–IL15-03)."
     ];
     achaean_camp -> olympus [
         label="Thetis rises from the sea by the Achaean ships and goes to Zeus on Olympus\nto plead for Achilles (Iliad I, lines 124–132)",
