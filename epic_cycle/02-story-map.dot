@@ -252,6 +252,9 @@ digraph StoryMap {
     // Step 4, Book 1 Ch. 17: the embassy walks along the strand and back within
     // achaean_camp; Phoenix stays at the hut and Odius relays the council's decision
     // along the same strand. The stated voyage to Phthia is not taken.
+    // Step 4, Book 1 Ch. 18: adds mount_ida -> troy for the shepherd who brings
+    // news of Rhesus (RH-11; 50 nodes / 104 directed edges). The raid and the
+    // return with the horses use the existing P04 edges; Helen stays within troy.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -470,6 +473,11 @@ digraph StoryMap {
     troy -> mount_ida [
         label="Followers of Aeneas withdraw to Ida after the Laocoon portent\n(Sack of Ilium Fr.1)",
         mode="foot", time="unstated"
+    ];
+    mount_ida -> troy [
+        label="An Ida shepherd brings Hector word that Rhesus and his host are coming\n(Rhesus, Murray lines 637–713; RH-11; T23.14.03)",
+        mode="foot", time="unstated",
+        note="Book 1 Ch. 18: starts on the lower slopes and reaches the Trojan lines before the Thracians arrive; Helen hears him at the Scaean gate."
     ];
     troy -> capherides [
         label="Greeks sail from Troy; storm at the rocks called Capherides;\nend of Locrian Aias (Returns Fr.1; cf. Sack of Ilium Fr.1).\nP05 (Fall of Troy XIV): Athena, avenging Cassandra, releases the winds\nthrough Aeolus; Poseidon aids; Aias son of Oileus is crushed by the\nGyraean Rock; Nauplius's false beacon lures the fleet (FT14-10–FT14-12).\nP08 (Trojan Women prologue): Poseidon and Athena plan the storm;\nPoseidon shall stir the Aegean and storm-driven Caphereus with drowned\nmen's bones (lines 289–310); route and duration still unstated",

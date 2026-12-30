@@ -97,7 +97,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | SP-08 | The Achaean wall built after Battle Day 1 (IL07-05–IL07-07) | Ch. 15 | Ch. 20 (breached, IL12-06) | After the war (IL12-01; not in Book 1) | Seed only in Book 1. |
 | SP-09 | Thetis's prayer to Zeus (IL01-11; T23.05) | Ch. 10 | Ch. 16 (Zeus favours the Trojans, IL08-02) | Ch. 22 (Achilles's choice) | Mediated: Achilles's prayer, Thetis's promise, the Achaeans' losses. |
 | SP-10 | Astyanax, son of Hector, and Andromache's fear (IL06-10) | Ch. 14 | Ch. 26 (Andromache's lament, IL22-07) | Ch. 29 (Hector's burial) | Foreshadows Book 2's sack (IL24-15). |
-| SP-11 | Hector refuses Polydamas's advice to retreat (IL18-04) | Ch. 18 (after the raid) | Ch. 26 (Hector stands outside) | Ch. 29 (burial) | |
+| SP-11 | Hector refuses Polydamas's advice to retreat | Ch. 18 (keeps the allies on the plain after the raid) | Ch. 22 (refuses the retreat, IL18-04); Ch. 26 (stands outside) | Ch. 29 (burial) | |
 | SP-12 | Thetis's promise of new armour from Hephaestus (IL18-02, IL18-05–IL18-07) | Ch. 22 | Ch. 23 (Thetis brings it) | Ch. 24–26 (worn in battle) | |
 | SP-13 | Xanthus's prophecy: Achilles's death by a man and a god (IL19-09) | Ch. 23 | Ch. 26 (Hector's prophecy, IL22-05) | Ch. 30 (coda; unpaid in Book 1) | Paid in Book 2. |
 | SP-14 | Patroclus's ghost asks for his bones to share the golden urn with Achilles (IL23-02) | Ch. 27 (the golden urn, IL23-02) | Ch. 27 (ghost, pyre, urn) | Book 2 (Achilles's death and burial) | Seed only in Book 1. |
@@ -486,7 +486,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — night after Battle Day 2, midnight → dawn.
 - **POV character:** Helen
-- **Graph route:** `troy` *(the raid, offstage to Helen's own movement: `achaean_camp` → [foot, time unstated] → `troy` → [horses, time unstated] → `achaean_camp`; the Thracian route: `thrace` → [ship, time unstated] → `troy`)*
+- **Graph route:** `troy` (Scaean tower ↔ gate, on foot; the field reports reach the gate from the plain within `troy`). Offstage: the shepherd comes `mount_ida` → [foot, time unstated; Step 4 edge] → `troy`; Rhesus arrives on `thrace` → [ship, time unstated; inland stages reported] → `troy`. Dolon sets out on foot towards `achaean_camp` but never reaches the ships. The raiders follow `achaean_camp` → [foot, time unstated] → `troy` → [horses, time unstated] → `achaean_camp` within the night.
 - **Handoff from Ch. 17:** The embassy has failed. The Achaean ships are still beached and Hector's watchfires remain on the plain.
 - **Chapter objective:** Helen wants to know whether the Trojans' new ally can break the Achaeans and save Troy.
 - **Core beats:**
@@ -496,10 +496,12 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
   4. The night raid (news reaches Troy by dawn): Odysseus and Diomedes enter the Trojan camp after killing Dolon, find Hector's tent empty, Athena turns Paris away in the guise of Cypris, Athena directs them to Rhesus; Diomedes kills Rhesus and twelve Thracians while Odysseus takes the horses (RH-23–RH-27; IL10-05–IL10-07; C-012). They escape by giving the watchword "Phoebus" (RH-27); Apollo wakes Hippocoon (IL10-08); the Trojans discover the slaughter.
   5. Dawn in Troy: the wounded Thracian Charioteer reports that the king is slain and the camp surprised; he accuses Hector, who rejects the charge and blames Odysseus; Hector orders the wounded man housed and the Thracian dead buried where the cart-road branches (RH-28–RH-33; T23.14.07). The Muse of the Mountains appears in the air holding Rhesus's body, laments, curses Odysseus, Diomedes, and Helen, and speaks of Rhesus's spirit dwelling under Pangaion (RH-34–RH-40; T23.14.08) — mediated through Helen's sight and hearing from the Trojan wall (`Invented (Gap)` for her exact vantage). Hector orders the allies to arm at dawn (RH-41; T23.14.09).
 - **Chapter turn / outcome:** The Thracian reinforcement is destroyed in one night; Helen hears her name in the Muse's curse; Troy's hope turns to grief, and the Achaeans have struck back from the darkness.
-- **Continuity & rule links:** (Tier 1 *Iliad* X; Tier 3 *Rhesus* expansion; C-007–C-012.) IL10-01–IL10-09; RH-02–RH-41; T23.14.01–T23.14.09; C-007, C-008, C-009, C-010, C-011, C-012; `troy`, `achaean_camp`, `thrace`, `mount_ida`.
+- **Continuity & rule links:** Tier 1 *Iliad* X (IL10-01–IL10-09); Tier 3 *Rhesus* expansion (RH-02–RH-41); T23.14.01–T23.14.09; C-007–C-012; W-001–W-003; `troy`, `achaean_camp`, `thrace`, `mount_ida`. Rhesus's white team ends at the Achaean ships; Achilles's horses never change hands.
 - **Continuity guardrails:** do not use the Tier 3 wolf-skin in Hector's tent (C-010), the white armour (C-008), the Strymon/Muse parentage (C-007), the unguarded Thracian camp (C-011), or the Muse's attribution of the killing to Odysseus (C-012). Under C-009, Hector's claim that Odysseus had already stolen Athena's image is a Tier 3 variant; in Helen's POV it may be reported as Hector's belief, never as fact.
-- **Setups / payoffs:** Seeds SP-11 (Hector's resolve after the raid).
-- **Canon basis / invented:** T23.14.01–T23.14.09; IL10-01–IL10-09; RH-02–RH-41. `Invented (Gap)`: Helen's vantage on the wall, her conversations with the palace, and the sensory mediation of the Muse's lament.
+- **POV mediation:** Idaeus relays the pickets' report and Dolon's bargain. Helen sees the Thracians from the tower and hears Rhesus at the gate. Alexandrus takes Athena for Aphrodite; the guard and wounded Charioteer report the attack, and the Muse names the raiders and Athena's part. Helen learns nothing of the embassy to Achilles.
+- **Setups / payoffs:** Seeds SP-11 when Polydamas advises bringing the allies inside the walls and Hector orders them to arm instead.
+- **Canon basis / invented:** T23.14.01–T23.14.09; IL10-01–IL10-09; RH-02–RH-41. `Invented (Gap)`: the gate welcome, Helen's bread offering, the reports and the Muse as Helen hears them, Polydamas's advice, and Helen telling Eumedes about Dolon.
+- **Draft:** [Chapter 18 — The White Horses](chapters/book-1/chapter-18.md), 3,019 words. At dawn the raiders have escaped with the white team. Hector orders the allies to arm, and Helen tells Eumedes what she heard of Dolon.
 
 #### Chapter 19 — The Wounded Camp
 
@@ -507,6 +509,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, dawn → midday.
 - **POV character:** Briseis
 - **Graph route:** `achaean_camp`
+- **Handoff from Ch. 18:** The raiders have returned with Rhesus's horses, and the Trojans are preparing to fight again. Briseis still belongs to Agamemnon's household; she was last with the wounded by Odysseus's ship.
 - **Chapter objective:** Briseis wants to tend the wounded and to know whether the Achaean camp will fall.
 - **Core beats:**
   1. Dawn; Agamemnon arms and leads (IL11-01); his breastplate was a guest-gift from Cinyras of Cyprus (IL11-01).
