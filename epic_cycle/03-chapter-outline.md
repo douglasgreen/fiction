@@ -114,7 +114,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | 7 | Helen | War Y1 | `troy` | 3,000 | Achilles secretly meets Helen; raids widen to Pedasus and Lyrnessus; Troilus is killed | Setup: SP-05 |
 | 8 | Briseis | War Y1 → opening of War Y10 | `lyrnessus` → `achaean_camp` | 3,000 | Lyrnessus falls; Briseis becomes Achilles's prize; nine years of war pass | Setup: SP-06; plague handoff |
 | 9 | Achilles | Iliad Y10 — Chryses's appeal; plague days 1–9; day 10 | `achaean_camp` | 3,000 | Quarrel; Briseis demanded; Achilles withdraws | Setup: SP-02; Plot Point 1 |
-| 10 | Briseis | Iliad Y10 — day 10 → twelfth day, night | `achaean_camp` | 3,000 | Briseis taken; Chryseis returned; Thetis goes to ask Zeus | Payoff: SP-02; Setup: SP-09 |
+| 10 | Briseis | Iliad Y10 — day 10 → night twelve days later | `achaean_camp` | 3,000 | Briseis taken; Chryseis returned; Thetis goes to ask Zeus | Payoff: SP-02; Setup: SP-09 |
 | 11 | Briseis | Iliad Y10 — night → Battle Day 1 dawn | `achaean_camp` | 3,000 | Lying dream; assembly; Thersites; the armies march out | |
 | 12 | Helen | Iliad Y10 — Battle Day 1, morning | `troy` | 3,100 | Duel; Helen at the wall; Aphrodite takes Helen to Paris | Payoff: SP-01; Setup: SP-04 |
 | 13 | Achilles | Iliad Y10 — Battle Day 1, afternoon | `achaean_camp` | 2,900 | Truce broken; Diomedes's aristeia; gods wounded; Achaeans win without Achilles | |
@@ -314,21 +314,22 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 #### Chapter 10 — The Heralds
 
 - **Target words:** 3,000
-- **Timeline stamp:** Iliad Y10 — day 10 afternoon → the twelfth day after (night).
+- **Timeline stamp:** Iliad Y10 — day 10 afternoon → night twelve days after the seizure.
 - **POV character:** Briseis
-- **Graph route:** `achaean_camp` *(Briseis is moved from Achilles's compound to Agamemnon's compound within the camp; no map node changes)*
+- **Graph route:** `achaean_camp` *(Briseis is moved on foot from Achilles's compound to Agamemnon's within the camp)*. Offstage: Odysseus's voyage uses the existing `achaean_camp` → `chryse` → `achaean_camp` ship edges; Thetis travels `achaean_camp` → `olympus` by the divine edge. Durations are unstated.
 - **Handoff from Ch. 9:** Odysseus and Chryseis are already on the water when the heralds reach Achilles's hut. Briseis learns what happened at Chryse through camp report.
 - **Chapter objective:** Briseis wants to survive being taken from Achilles's protection and to understand what will become of her.
 - **Core beats:**
   1. The camp in the plague's grip: the assembly's shouting, the smell of burning offerings, the women's rumours. Then Talthybius and Eurybates come to Achilles's hut; Patroclus hands her over (IL01-08).
   2. Briseis remembers Lyrnessus and Patroclus's promise (IL19-06; SP-06). She is led through the camp to Agamemnon's compound and given a place among his captive women; Agamemnon barely looks at her (`Invented (Gap)`).
-  3. Achilles goes apart by the grey sea and weeps; Thetis hears him, comes with the Nereids, and he asks her to ask Zeus to honour him. She says Zeus went to the Ethiopians yesterday and will return to Olympus in twelve days, and then she will beseech him (IL01-09; IL01-11).
+  3. Achilles goes apart by the grey sea and weeps. He asks Thetis to petition Zeus to honour him. She says Zeus went to the Ethiopians yesterday and will return to Olympus in twelve days, and then she will beseech him. Briseis sees Achilles from a distance and learns of Thetis's visit from Patroclus (IL01-09).
   4. Word comes back to the camp that Odysseus has restored Chryseis to her father and offered the hecatomb at Chryse. Apollo accepts the sacrifice, and the plague lifts (T23.03–T23.04; IL01-10).
   5. Twelve days pass; Briseis hears Patroclus say that Thetis has gone to Olympus; the night before the battle falls (T23.05). Briseis watches the Achaean fires and wonders what Achilles's anger will cost.
 - **Chapter turn / outcome:** Briseis is Agamemnon's prize now, and Achilles's prayer has set the gods in motion; the camp sleeps before the battle, not knowing what will come.
-- **Continuity & rule links:** IL01-08–IL01-12, IL01-15, IL19-06; T23.03–T23.05; W-001, W-002, W-010.
+- **Continuity & rule links:** IL01-08–IL01-12, IL01-14–IL01-15, IL19-06; T23.03–T23.05; W-001, W-002, W-010.
 - **Setups / payoffs:** Pays off SP-02; seeds SP-09.
-- **Canon basis / invented:** T23.03–T23.05; IL01-08–IL01-12, IL01-15, IL19-06. `Invented (Gap)`: Briseis's movements inside the camp, her interactions with the captive women, her distant view of Achilles on the shore, and how she hears about the voyage to Chryse. Divine mediation: Thetis appears to Achilles, not to Briseis; Briseis learns it through Patroclus's report.
+- **Canon basis / invented:** T23.03–T23.05; IL01-08–IL01-12, IL01-14–IL01-15, IL19-06. `Invented (Gap)`: Briseis works on Chryseis's unfinished cloth among Agamemnon's captive women, sees Achilles weeping from afar, and hears about the voyage from a returning oarsman. Divine mediation: the shore visit and petition reach Briseis through Patroclus; Zeus's answer stays offstage.
+- **Draft:** [Chapter 10 — The Heralds](chapters/book-1/chapter-10.md), 2,956 words. Briseis is with Agamemnon's women when the camp settles for the night. She knows what Achilles has asked of Zeus and has heard no answer. Ch. 11 opens that night in the same compound.
 
 #### Chapter 11 — Nine Years Gone
 

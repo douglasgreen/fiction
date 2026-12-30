@@ -235,6 +235,8 @@ digraph StoryMap {
     // "from the god's mysteries" reading; Q-022 keeps only the Oresteia's serpent dream canonical.
     // Step 4 (Book 1 Ch. 8): adds thebe_placia -> achaean_camp for Chryseis and
     // the spoils of Thebe before their division at the ships (50 nodes / 98 directed edges).
+    // Step 4, Book 1 Ch. 10: added achaean_camp -> olympus for Thetis's offstage petition
+    // to Zeus after the seizure of Briseis (50 nodes / 99 directed edges).
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -617,6 +619,11 @@ digraph StoryMap {
     olympus -> mount_ida [
         label="Zeus seats himself on Mount Ida (Gargarus) to watch the battle; Hera comes to\nhim there and lulls him to sleep (Iliad VIII, line 784; XIV, lines 1352–1364; XV)",
         mode="divine", time="unstated"
+    ];
+    achaean_camp -> olympus [
+        label="Thetis rises from the sea by the Achaean ships and goes to Zeus on Olympus\nto plead for Achilles (Iliad I, lines 124–132)",
+        mode="divine", time="unstated",
+        note="Book 1 Ch. 10: offstage, reported by Patroclus. The twelve days are the wait for Zeus's return, not travel time."
     ];
     olympus -> achaean_camp [
         label="Hephaestus makes new armour for Achilles on Olympus; Thetis brings it to him at\ndawn (Iliad XVIII, lines 1776–1814; XIX, lines 1820–1826)",
