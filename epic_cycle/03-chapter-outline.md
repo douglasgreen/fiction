@@ -71,7 +71,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | :--- | :--- | :--- | :--- | :--- |
 | **Achilles** | A man is his honour, and glory is worth a short life (the two fates, IL09-06); he brings fifty ships to win it | His name used to lure Iphigeneia; Agamemnon takes Briseis; the Achaeans lose without him; the failed embassy; Patroclus's death | Patroclus's death: he chooses to avenge him though Thetis warns his own death follows (IL18-02). Then Priam's clasping of his knees and their shared tears (IL24-08) | Wrath spent; he restores Hector's body and weeps with his enemy; still a mortal under sentence of death, with Troy standing |
 | **Helen** | She is the most beautiful woman and the gods' plaything; Aphrodite willed it, and she has been carried from one house to another | Ten years at Troy before the Greeks arrive; the war's losses; Achilles's visit; Aphrodite's compulsion in Book III; Hector's kindness and death | Book III: Aphrodite brings her to Paris and she rebukes the goddess; Hector's household and death show what the city has paid | Remains in Troy; laments Hector; says twenty years have passed since she left Sparta; no absolution, still the prize the Greeks demand |
-| **Briseis** | As a captive she must be useful and invisible; Patroclus's promise that Achilles will marry her is her one hope | Lyrnessus's fall; Agamemnon's heralds; life as a prize; Patroclus's death; being returned among gifts | Sees Patroclus's body and laments him before the assembly (IL19-06), saying aloud what Patroclus had promised her | Sleeps beside Achilles in the hut where Priam comes; keeper of a household under sentence |
+| **Briseis** | As a captive she must be useful and invisible; Patroclus's promise that Achilles will marry her is her one hope | Lyrnessus's fall; Agamemnon's heralds; life as a prize; Patroclus's death; being returned among gifts | Sees Patroclus's body in the Myrmidon yard and laments him before Achilles and the household (IL19-06), saying aloud what Patroclus had promised her | Sleeps beside Achilles in the hut where Priam comes; keeper of a household under sentence |
 | **Patroclus** | Achilles's dear comrade and the household's kindness to Briseis | The Achaean rout; Achilles's refusal; Nestor's counsel | Asks to wear Achilles's armour, leads the Myrmidons, kills Sarpedon, and is killed by Hector (IL16-01–IL16-12) | Dead; his ghost asks for burial and for his bones to share the golden urn with Achilles (IL23-02) |
 | **Hector** | Troy's defender, a man of his city and his household | Achilles's return; the wall; Priam and Hecuba's plea; Athena's deception | Goes out to meet Achilles and dies at the Scaean gates (IL22-05), foretelling Achilles's death | Killed, dragged, ransomed, and buried by his city |
 | **Agamemnon** | King of men; his honour is the host's order | Must appease Apollo; takes Achilles's prize to replace Chryseis; later must bribe Achilles; wounded in battle | Admits his folly (IL09-01) and swears the boar oath (IL19-05) | Reconciled with Achilles; still king; sails for Mycenae in Book 3 |
@@ -130,7 +130,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | 20 | Briseis | Iliad Y10 — Battle Day 3, midday → afternoon | `achaean_camp` | 3,000 | Wall breached; ships attacked; Hector felled by Aias's stone | |
 | 21 | Achilles | Iliad Y10 — Battle Day 3, afternoon → evening | `achaean_camp` | 3,100 | Patroclus wears Achilles's armour; kills Sarpedon; is killed by Hector | All Is Lost |
 | 22 | Achilles | Iliad Y10 — Battle Day 3, evening → night | `achaean_camp` | 2,900 | Achilles learns of Patroclus's death; chooses vengeance; Thetis promises armour | Dark night |
-| 23 | Briseis | Iliad Y10 — dawn after Battle Day 3 | `achaean_camp` | 3,000 | New armour; reconciliation; Briseis returned; laments Patroclus; Xanthus speaks | Payoff: SP-06; Plot Point 2 |
+| 23 | Briseis | Iliad Y10 — Battle Day 4, dawn → early morning | `achaean_camp` | 3,000 | New armour; reconciliation; Briseis returned; laments Patroclus; Xanthus speaks | Payoff: SP-06; Setup: SP-13; Plot Point 2 |
 | 24 | Achilles | Iliad Y10 — Battle Day 4, morning | `achaean_camp` → `troy` | 3,000 | Gods join the battle; Aeneas saved; Polydorus killed | |
 | 25 | Achilles | Iliad Y10 — Battle Day 4, midday | `troy` | 3,000 | River Xanthus; gods fight; Apollo lures Achilles away as Agenor; Trojans penned in | |
 | 26 | Achilles | Iliad Y10 — Battle Day 4, afternoon → evening | `troy` | 3,100 | Hector killed before the Scaean gates; body dragged; Troy laments | Climax |
@@ -596,22 +596,24 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 #### Chapter 23 — The Boar's Oath
 
 - **Target words:** 3,000
-- **Timeline stamp:** Iliad Y10 — dawn after Battle Day 3 (the dawn of Battle Day 4).
+- **Timeline stamp:** Iliad Y10 — Battle Day 4, dawn → early morning.
 - **POV character:** Briseis
-- **Graph route:** `achaean_camp`
+- **Graph route:** Within `achaean_camp`, Briseis walks from Agamemnon's compound to the Myrmidon yard gate, then to the assembly near Odysseus's ship. She returns the jar to the compound and goes back to the assembly with the gifts, then follows them to the Myrmidon yard. Achilles's chariot takes the lane towards the breach but does not cross it. Thetis takes the existing `olympus` → [divine, time unstated] → `achaean_camp` edge with the armour; Athena uses that edge and its reverse.
 - **Handoff from Ch. 22:** Briseis is still with Agamemnon's women. At the other end of the camp, Patroclus lies washed and unburied in the Myrmidon yard; Achilles expects Thetis with the new armour at dawn. Xanthus and Balius are back with Automedon.
 - **Chapter objective:** Briseis wants to know what will happen to her now that Patroclus is dead; then she is brought back to Achilles and must face him and her own grief.
 - **Core beats:**
   1. Dawn; Thetis brings the armour; she drops ambrosia and red nectar into Patroclus's wounds so that his body will not decay (IL19-01).
   2. Achilles calls the assembly and renounces his anger against Agamemnon; he says he took Briseis after sacking Lyrnessus and wishes Artemis had killed her then (IL19-02). Agamemnon blames Zeus, Fate, Erinys, and Folly (Ate) (IL19-03); Odysseus insists the host eat first; Agamemnon agrees to bring the gifts and swear the oath over a boar (IL19-04).
-  3. Agamemnon's gifts are brought: seven tripods, twenty cauldrons, twelve horses, seven skilled women and Briseis (eight women), ten talents of gold; he cuts a boar's throat and swears he never touched Briseis; the boar is thrown into the sea (IL19-05).
-  4. Briseis, seeing the mangled body of Patroclus, flings herself on it and laments: Achilles killed her husband Mynes and her three brothers in Lyrnessus; Patroclus told her not to weep, promised that Achilles would marry her and take her to Phthia, and that they would have a wedding feast among the Myrmidons; the captive women weep (IL19-06).
-  5. Achilles fasts; Zeus sends Athena to put nectar and ambrosia in his breast; he arms in the new armour (IL19-07). He thinks of Peleus in Phthia and of Neoptolemus in Scyros (IL19-08).
+   3. Agamemnon's gifts are brought: seven tripods, twenty cauldrons, twelve horses, seven skilled women and Briseis (eight women), ten talents of gold. Agamemnon swears he never touched Briseis and cuts the boar's throat; Talthybius throws it into the sea. The Myrmidons collect the gifts and the women go to the Myrmidon yard (IL19-05).
+   4. In the yard Briseis sees Patroclus's body, flings herself on it and laments: Achilles killed her husband Mynes and her three brothers in Lyrnessus. Patroclus tried to comfort her and promised that Achilles would marry her and take her to Phthia, where they would have a wedding feast among the Myrmidons. The captive women mourn with her and for their own dead (IL19-06).
+   5. Achilles refuses food and speaks to Patroclus about Peleus in Phthia and Neoptolemus in Scyros (IL19-08). Zeus sends Athena to put nectar and ambrosia in Achilles's breast. He arms in the new armour and takes up the Pelian spear (IL19-07, IL19-09).
   6. Achilles speaks to Xanthus and Balius; Hera gives Xanthus human speech; Xanthus foretells Achilles's death by a man and a god; the Erinyes silence him; Achilles accepts his fate (IL19-09).
 - **Chapter turn / outcome:** Briseis is returned not as a bride but as restitution; she names what Patroclus's kindness meant; Achilles arms for the battle that will kill Hector and, he knows, himself. **Plot Point 2.**
-- **Continuity & rule links:** IL19-01–IL19-09; T23.24; W-002, W-003, W-010, W-011.
-- **Setups / payoffs:** Pays off SP-06 (Patroclus's promise); seeds SP-13 (Xanthus's prophecy).
-- **Canon basis / invented:** T23.24; IL19-01–IL19-09. `Invented (Gap)`: Briseis's thoughts during the assembly and her first sight of the new armour.
+- **Continuity & rule links:** IL18-06; IL19-01–IL19-09; T23.24; W-001–W-003, W-006, W-010, W-011.
+- **Setups / payoffs:** Pays off SP-06 (Patroclus's promise), delivers the armour promised in SP-12, and seeds SP-13 (Xanthus's prophecy).
+- **Canon basis / invented:** T23.24; IL19-01–IL19-09. `Invented (Gap)`: the watchman's report, Briseis's water errand and first sight of the shield's wedding, her exchanges at the two gates and the assembly, Iphis uncovering Patroclus, and the captive women's individual laments.
+- **POV mediation:** Briseis sees Thetis arrive and tend the body from the gate; she first sees Patroclus's face upon her return. She hears Achilles speak of his father and son, and senses Athena through a birdlike cry, a passing figure and the scent she associates with Thetis's visit. Zeus's orders and Athena's journeys are offstage. Xanthus names Hera as the source of his speech; Briseis hears the voice cut off and recalls the oath's invocation of the Erinyes.
+- **Draft:** [Chapter 23 — The Boar's Oath](chapters/book-1/chapter-23.md), 2,900 words. Briseis stays with Patroclus. Achilles leaves the yard with the new armour and the Pelian spear, riding with Automedon towards the ranks.
 
 #### Chapter 24 — The Gods Join Battle
 
@@ -619,6 +621,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, morning.
 - **POV character:** Achilles
 - **Graph route:** `achaean_camp` → [foot, time unstated] → `troy` *(total: unstated)*
+- **Handoff from Ch. 23:** Achilles has put on the second armour and taken up the Pelian spear. Automedon drives him towards the ranks with Xanthus and Balius. The team is still inside the camp. Hector still wears the first armour, and Briseis remains with Patroclus.
 - **Chapter objective:** Achilles wants to reach Hector and kill him.
 - **Core beats:**
   1. Zeus calls the gods to council and allows them to help either side; the gods split: Hera, Athena, Poseidon, Hermes, Hephaestus for the Achaeans; Ares, Apollo, Artemis, Leto, Xanthus, Aphrodite for the Trojans (IL20-01). The gods pair off; Zeus thunders, Poseidon shakes the earth, Hades fears (IL20-02).

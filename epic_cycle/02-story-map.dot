@@ -267,6 +267,9 @@ digraph StoryMap {
     // return on existing edges. Achilles stops on the camp side of the trench;
     // the Nereids emerge and return offshore at the Myrmidon ships (local).
     // Thetis, Iris and Athena use existing divine routes (50 nodes / 108 edges).
+    // Step 4, Book 1 Ch. 23: the compound, assembly, shore and Myrmidon yard
+    // are local to achaean_camp. Thetis delivers the armour; Athena comes and
+    // goes on the existing divine routes (50 nodes / 108 edges).
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -695,12 +698,12 @@ digraph StoryMap {
     achaean_camp -> olympus [
         label="Thetis rises from the sea by the Achaean ships and goes to Zeus on Olympus\nto plead for Achilles (Iliad I, lines 124–132)",
         mode="divine", time="unstated",
-        note="Book 1 Ch. 10: offstage, reported by Patroclus. The twelve days are the wait for Zeus's return, not travel time. In Ch. 22 Thetis leaves the ships to ask Hephaestus for armour (IL18-02, IL18-05); Achilles hears her promise and sees her leave."
+        note="Book 1 Ch. 10: offstage, reported by Patroclus. The twelve days are the wait for Zeus's return, not travel time. In Ch. 22 Thetis leaves the ships to ask Hephaestus for armour (IL18-02, IL18-05); Achilles hears her promise and sees her leave. In Ch. 23 Athena returns to Olympus after sustaining the fasting Achilles (IL19-07); the journey is offstage."
     ];
     olympus -> achaean_camp [
         label="Hephaestus makes new armour for Achilles on Olympus; Thetis brings it to him at\ndawn (Iliad XVIII, lines 1776–1814; XIX, lines 1820–1826)",
         mode="divine", time="unstated",
-        note="On the night before Battle Day 1 Zeus sends the lying Dream to Agamemnon; at dawn Hera sends Athena to turn the army back from the ships (IL02-01, IL02-05; Book 1 Ch. 11, mediated through Briseis's POV). In Ch. 22 Hera sends Iris to Achilles (IL18-03); the armour arrives at dawn in Ch. 23."
+        note="On the night before Battle Day 1 Zeus sends the lying Dream to Agamemnon; at dawn Hera sends Athena to turn the army back from the ships (IL02-01, IL02-05; Book 1 Ch. 11, mediated through Briseis's POV). In Ch. 22 Hera sends Iris to Achilles (IL18-03). In Ch. 23 Briseis sees Thetis arrive at the Myrmidon yard with the armour; Athena's later arrival at Zeus's order is mediated by what Briseis senses (IL19-01, IL19-07)."
     ];
     olympus -> troy [
         label="Athena descends to the field before Troy to break the truce; later Hera and\nAthena come to help the Achaeans against Ares (IL04-01–IL04-02; IL05-10)",
