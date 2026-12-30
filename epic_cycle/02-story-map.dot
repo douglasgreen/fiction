@@ -249,6 +249,9 @@ digraph StoryMap {
     // Step 4, Book 1 Ch. 16: the sorties and retreats use existing foot and chariot
     // edges. Iris's dispatch and Zeus's return add the reverse divine edge from
     // Ida to Olympus (Iliad VIII; 50 nodes / 103 directed edges).
+    // Step 4, Book 1 Ch. 17: the embassy walks along the strand and back within
+    // achaean_camp; Phoenix stays at the hut and Odius relays the council's decision
+    // along the same strand. The stated voyage to Phthia is not taken.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -574,7 +577,7 @@ digraph StoryMap {
     thebe_placia -> achaean_camp [
         label="Chryseis and the spoils of Thebe are brought to the ships\nbefore the division (Iliad I, line 106; T21)",
         mode="unspecified", time="unstated",
-        note="Step 4, Book 1 Ch. 8: source-implied return; offstage in Briseis's chapter"
+        note="Step 4, Book 1 Ch. 8: source-implied return; offstage in Briseis's chapter. The lyre Achilles plays in Ch. 17 (IL09-04) came from Thebe with the spoils."
     ];
     phthia -> troy [
         label="Achilles brings the Myrmidons of Phthia and Hellas to Troy in fifty ships\n(Iliad II, lines 258–278); route and duration not stated",
@@ -584,7 +587,7 @@ digraph StoryMap {
     achaean_camp -> phthia [
         label="Achilles threatens to sail home: 'if great Neptune vouchsafes me a fair passage,\nin three days I shall be in Phthia' (Iliad IX, line 900)",
         mode="ship", time="3 days",
-        note="Achilles's stated estimate; not an inferred duration"
+        note="Achilles's stated estimate with fair passage; threatened at the embassy in Book 1 Ch. 17, not taken"
     ];
     salamis -> troy [
         label="Ajax son of Telamon brings twelve ships from Salamis\n(Iliad II, lines 230, 278); route and duration not stated",

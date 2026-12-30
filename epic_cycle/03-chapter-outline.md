@@ -465,20 +465,21 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — night after Battle Day 2, evening → midnight.
 - **POV character:** Achilles
-- **Graph route:** `achaean_camp` *(threatened route `achaean_camp` → [ship, 3 days] → `phthia`, not taken)*
+- **Graph route:** `achaean_camp` (Achilles's ship → Myrmidon hut and yard → inner chamber). The envoys go on foot along the strand from Agamemnon's quarters and back; Phoenix stays, and Odius later brings the council's decision down the line. These trips are within the camp, with time unstated. Achilles's threatened route is `achaean_camp` → [ship, 3 days with fair passage] → `phthia`; he does not leave.
 - **Handoff from Ch. 16:** The Achaeans are behind their wall and the Trojans' watchfires cover the plain. Achilles remains at the Myrmidon end of the camp; Briseis belongs to Agamemnon's household and is with the wounded by Odysseus's ship.
 - **Chapter objective:** Achilles wants to be honoured, and to decide whether to accept the offered compensation or sail home.
 - **Core beats:**
-  1. The Achaean council: Agamemnon weeps and proposes sailing home; Diomedes rebukes him; Nestor advises an embassy to Achilles (IL09-01).
-  2. Agamemnon's offer: seven tripods, ten talents of gold, twenty cauldrons, twelve race-winning horses, seven Lesbian women, Briseis (swearing he never touched her), twenty Trojan women after the sack, one of his three daughters (Chrysothemis, Laodice, Iphianassa), and seven cities (IL09-02). (Agamemnon's three daughters are named here; the *Iphigenia in Aulis* count is a Tier 3 variant — Q-006.)
-  3. Envoys: Phoenix, Aias son of Telamon, Odysseus, with heralds Odius and Eurybates (IL09-03). They find Achilles playing a lyre taken from Eetion's city and singing of heroes, with Patroclus opposite (IL09-04).
-  4. Odysseus delivers the offer; Achilles refuses and says he will sail home; he has taken twelve cities by sea and eleven by land; "if great Neptune vouchsafes me a fair passage, in three days I shall be in Phthia" (IL09-05). He tells of Thetis's two fates: stay and die with glory, or go home and live long (IL09-06). He says Agamemnon's gifts are hateful to him.
-  5. Phoenix tells his own story and the story of Meleager of Calydon; he urges Achilles to accept (IL09-07). Achilles invites Phoenix to stay.
-  6. Aias rebukes him; the envoys return (IL09-08). Achilles sleeps with Diomede daughter of Phorbas; Patroclus with Iphis, whom Achilles gave him when he took Scyros (IL09-09). Diomedes advises letting him be (IL09-10).
+  1. Offstage: Agamemnon weeps and proposes sailing home; Diomedes rebukes him; Nestor sets the watch and advises making amends to Achilles (IL09-01).
+  2. Phoenix, Aias son of Telamon and Odysseus, with heralds Odius and Eurybates, find Achilles singing of heroes and playing the silver-barred lyre taken from Eetion's Thebe, with Patroclus opposite (IL09-03–IL09-04). Over supper Eurybates tells Achilles where Briseis is, and Odysseus relays the council and Hector's threat.
+  3. Odysseus relays Agamemnon's admission and offer: seven tripods, ten talents of gold, twenty cauldrons, twelve race-winning horses, seven Lesbian women, and Briseis, with the oath that he never lay with her. After the sack he offers as much gold and bronze as Achilles can ship, twenty Trojan women, marriage to Chrysothemis, Laodice or Iphianassa, and seven cities as dowry (IL09-02, IL09-05; Q-006 keeps Iphigeneia distinct from the three daughters named in the offer).
+  4. Achilles refuses. He has taken twelve cities by sea and eleven by land and hates the gifts. He declares he will sail at dawn and reach Phthia in three days if Poseidon grants fair passage. He tells the company of Thetis's two fates: stay and die with glory, or go home and live long (IL09-05–IL09-06).
+  5. Phoenix tells his own story and that of Meleager of Calydon; he urges Achilles to accept (IL09-07). Achilles invites Phoenix to stay. Aias rebukes him, and Achilles says he will fight only when Hector reaches the Myrmidon ships (IL09-08).
+  6. The others report the refusal to Agamemnon, and Diomedes advises letting Achilles be (IL09-10, heard through Odius). Achilles sleeps beside Diomede daughter of Phorbas; Patroclus lies beside Iphis, whom Achilles gave him when he took Enyeus's city on Scyros (IL09-09).
 - **Chapter turn / outcome:** Achilles refuses the whole price of satisfaction; the embassy fails, and the Achaeans must face the Trojans without him. **Midpoint reversal.**
-- **Continuity & rule links:** IL09-01–IL09-10; T23.13; Q-006; Q-009; `achaean_camp`, `phthia`.
+- **Continuity & rule links:** IL09-01–IL09-10; T23.13; Q-006; Q-009; W-001, W-003, W-010–W-011. The lyre stays in Achilles's hut; no goods or captives change hands. Briseis is still by Odysseus's ship when Eurybates passes it.
 - **Setups / payoffs:** Demonstrates SP-07 (the two fates); the three-day route is stated, not taken.
-- **Canon basis / invented:** T23.13; IL09-01–IL09-10. `Invented (Gap)`: the physical staging of the embassy inside Achilles's hut and Achilles's private thoughts.
+- **Canon basis / invented:** T23.13; IL09-01–IL09-10. `Invented (Gap)`: Achilles counts the fires from his deck, the verse he sings, the hut staging and talk of Briseis, and Odius's later visit. Achilles connects the lightning and peril with his mother's petition but still has no word of Zeus's answer.
+- **Draft:** [Chapter 17 — The Embassy](chapters/book-1/chapter-17.md), 3,112 words. By midnight the ships are still beached, Phoenix has stayed with Achilles, and the other kings intend to fight at dawn.
 
 #### Chapter 18 — The White Horses
 
@@ -486,6 +487,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — night after Battle Day 2, midnight → dawn.
 - **POV character:** Helen
 - **Graph route:** `troy` *(the raid, offstage to Helen's own movement: `achaean_camp` → [foot, time unstated] → `troy` → [horses, time unstated] → `achaean_camp`; the Thracian route: `thrace` → [ship, time unstated] → `troy`)*
+- **Handoff from Ch. 17:** The embassy has failed. The Achaean ships are still beached and Hector's watchfires remain on the plain.
 - **Chapter objective:** Helen wants to know whether the Trojans' new ally can break the Achaeans and save Troy.
 - **Core beats:**
   1. Night in Troy: the Trojans and allies, victorious, camp on the plain before Troy (RH-02). Trojan pickets report beacons through half the night in the Argive line and tumult around Agamemnon's tent; Hector reads it as Greek flight and wants to attack; Aeneas advises sending a spy; Hector yields (RH-02–RH-05; T23.14.01).
