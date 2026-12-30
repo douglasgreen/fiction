@@ -123,7 +123,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 | 13 | Achilles | Iliad Y10 — Battle Day 1, afternoon | `achaean_camp` | 2,900 | Truce broken; Diomedes's aristeia; gods wounded; Achaeans gain ground without Achilles | Setup: SP-16 |
 | 14 | Helen | Iliad Y10 — Battle Day 1, afternoon | `troy` | 3,000 | Hector sends Hecuba to Athena; Hector and Andromache; Hector rebukes Paris | Setup: SP-10 |
 | 15 | Helen | Iliad Y10 — Battle Day 1, evening → burial day, nightfall | `troy` | 3,000 | Hector–Aias duel; Trojan council refuses to return Helen; Achaean wall built | Setup: SP-08 |
-| 16 | Briseis | Iliad Y10 — Battle Day 2 | `achaean_camp` | 2,900 | Trojans win the day; a thousand watchfires; Achaeans behind the wall | Midpoint pressure |
+| 16 | Briseis | Iliad Y10 — Battle Day 2 | `achaean_camp` | 2,900 | Trojans win the day; a thousand watchfires; Achaeans behind the wall | Demonstrates SP-09, SP-16; midpoint pressure |
 | 17 | Achilles | Iliad Y10 — night after Battle Day 2 | `achaean_camp` | 3,100 | Embassy offers all restitution; Achilles refuses; "three days to Phthia" | Midpoint reversal |
 | 18 | Helen | Iliad Y10 — night after Battle Day 2 → dawn | `troy` | 3,000 | Rhesus arrives; night raid kills him; Troy mourns at dawn | Setup: SP-11 |
 | 19 | Briseis | Iliad Y10 — Battle Day 3, dawn → midday | `achaean_camp` | 3,000 | Agamemnon, Diomedes, Odysseus, Machaon wounded; Patroclus sent to Nestor | |
@@ -443,20 +443,22 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 2,900
 - **Timeline stamp:** Iliad Y10 — Battle Day 2, dawn → nightfall.
 - **POV character:** Briseis
-- **Graph route:** `achaean_camp`
+- **Graph route:** `achaean_camp` (Agamemnon's compound → new gate → middlemost ship of Odysseus, all on foot within the camp). The Achaean sorties and retreats use `achaean_camp` ↔ `troy` [foot, chariot]; Teucer's bearers come in on foot. Zeus goes to Gargarus via `olympus` → `mount_ida`; Iris and later Zeus travel `mount_ida` → `olympus` [divine, offstage]. Travel times are unstated and fit the day.
 - **Handoff from Ch. 15:** The burial day has ended; the wall and trench now stand before the Achaean ships. Briseis remains in Agamemnon's household.
 - **Chapter objective:** Briseis wants to survive the day and read what the battle means for the women of the camp.
 - **Core beats:**
-  1. Zeus forbids the gods to help either side, threatening Tartarus; the armies fight through the morning (IL08-01).
-  2. At mid-heaven Zeus sets his golden scales; the Achaeans' doom sinks; he thunders and sends lightning; the Achaeans flee (IL08-02).
-   3. Paris wounds Nestor's horse; Diomedes takes Nestor into the chariot drawn by the team captured from Aeneas (SP-16) and kills Eniopeus, Hector's charioteer; Zeus's thunderbolt stops Diomedes; Hector taunts; Diomedes retreats; Archeptolemus becomes Hector's charioteer (IL08-03). Hector vows to burn the ships (IL08-04).
-  4. Agamemnon speaks from the middlemost ship (Odysseus's); Zeus sends an eagle carrying a fawn; the Achaeans rally (IL08-05). Teucer, sheltered by Aias's shield, kills eight Trojans (including Gorgythion son of Priam); Hector hits Teucer with a stone; Aias shields him; Teucer is carried to the ships (IL08-06).
-  5. Hera and Athena set out to help; Iris turns them back with Zeus's threat; they return to Olympus (IL08-07).
-  6. Night falls; Hector leads the Trojans back and addresses them; they bivouac on the plain with a thousand watchfires, fifty men by each fire, horses waiting till dawn (IL08-09). Briseis sees the fires from the ships; the camp fears; the wounded Teucer is brought in.
+  1. Talthybius stations Briseis and the other captive woman with water inside the new gate. Zeus forbids the gods to help either side, threatening Tartarus (IL08-01, offstage). The armies fight through the morning.
+  2. At midday Zeus weighs the two dooms, and the Achaeans' sinks. Briseis sees lightning from Ida and pulls the other woman clear of the rout (IL08-02).
+  3. Alexandrus wounds Nestor's horse. Diomedes rescues Nestor with Aeneas's captured team, then kills Eniopeus, Hector's charioteer. Archeptolemus takes the reins. Zeus's thunderbolt stops Diomedes, who retreats under Hector's taunts (IL08-03). Hector vows to burn the ships (IL08-04). Briseis sees the white-heeled horse bringing Nestor in and hears what happened from Sthenelus and a wounded man.
+  4. Agamemnon appeals to the men and prays from Odysseus's ship; Zeus sends an eagle carrying a fawn, and the Achaeans rally (IL08-05). From behind Aias's shield Teucer kills eight Trojans before felling Gorgythion and Archeptolemus. Hector strikes Teucer with a stone; Aias shields him, and Alastor and Mecisteus carry him to the ships. Briseis tends him and hears Alastor describe the fight and Agamemnon's promised prize (IL08-06).
+  5. Hera and Athena set out to help; Iris turns them back with Zeus's threat. Zeus returns to Olympus and tells Hera what will rouse Achilles (IL08-07–IL08-08, all offstage).
+  6. The Trojans pull back at nightfall. Hector addresses them, and they bivouac on the plain with a thousand watchfires and fifty men to each fire, horses waiting till dawn (IL08-09). Briseis sees the fires from Odysseus's ship and chooses to stay with the other woman and the wounded.
 - **Chapter turn / outcome:** The war has turned against the Achaeans; the Trojans are camped on the plain, and Achilles's absence is now dangerous.
-- **Continuity & rule links:** IL08-01–IL08-09; T23.12; W-009.
-- **Divine mediation:** Zeus's scales and lightning reach Briseis as the sudden rout and storm; she hears the Achaeans' account.
-- **Canon basis / invented:** T23.12; IL08-01–IL08-09. `Invented (Gap)`: Briseis's ministrations to the wounded and her conversations with the captive women.
+- **Continuity & rule links:** IL08-01–IL08-09; T23.12; W-001, W-009, W-011. The wall holds and Diomedes retains Aeneas's captured team.
+- **Divine mediation:** Briseis witnesses lightning, the rout, and the eagle dropping the fawn; Nestor's and Diomedes's reversal reaches her by report. The prayers and fading streak of colour suggest the failed divine intervention. Zeus's orders, the scales, and the prophecy stay offstage. Briseis remembers Thetis's petition but never learns Zeus's answer here.
+- **Setups / payoffs:** Demonstrates SP-09 and SP-16; carries forward SP-08 and sets up the embassy.
+- **Canon basis / invented:** T23.12; IL08-01–IL08-09. `Invented (Gap)`: the water duty, the women helping each other in the rout, the field reports, Briseis's care of the wounded, the streak of colour, and her nightfall vantage.
+- **Draft:** [Chapter 16 — A Thousand Fires](chapters/book-1/chapter-16.md), 2,932 words. Briseis stays by Odysseus's ship with the wounded. The Trojans hold the plain and the Myrmidons remain out of the fighting.
 
 #### Chapter 17 — The Embassy
 
@@ -464,6 +466,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — night after Battle Day 2, evening → midnight.
 - **POV character:** Achilles
 - **Graph route:** `achaean_camp` *(threatened route `achaean_camp` → [ship, 3 days] → `phthia`, not taken)*
+- **Handoff from Ch. 16:** The Achaeans are behind their wall and the Trojans' watchfires cover the plain. Achilles remains at the Myrmidon end of the camp; Briseis belongs to Agamemnon's household and is with the wounded by Odysseus's ship.
 - **Chapter objective:** Achilles wants to be honoured, and to decide whether to accept the offered compensation or sail home.
 - **Core beats:**
   1. The Achaean council: Agamemnon weeps and proposes sailing home; Diomedes rebukes him; Nestor advises an embassy to Achilles (IL09-01).
