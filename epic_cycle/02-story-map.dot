@@ -239,6 +239,10 @@ digraph StoryMap {
     // to Zeus after the seizure of Briseis (50 nodes / 99 directed edges).
     // Step 4, Book 1 Ch. 13: adds the two divine edges between Olympus and the field
     // outside Troy for Iliad IV–V (50 nodes / 101 directed edges).
+    // Step 4, Book 1 Ch. 14: the plain, Scaean gates, Priam's palace and the nearby
+    // households, and Athena's temple on Pergamus are all local to troy (Iliad VI).
+    // Hector, the field messengers, the matrons and their offering, and Helen move
+    // within this node; no new edge is needed.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,

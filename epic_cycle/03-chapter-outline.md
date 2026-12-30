@@ -398,20 +398,21 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, afternoon.
 - **POV character:** Helen
-- **Graph route:** `troy`
+- **Graph route:** `troy` (Alexandrus's chamber → Priam's court and storeroom → Alexandrus's chamber → Priam's door → past Hector's house to the Scaean gates → Andromache's rooms at Hector's house, on foot). The field reports come up from the plain, Hecuba carries the robe uphill to Athena's temple, and Hector and Alexandrus return to the field through the Scaean gates, all within `troy`.
 - **Handoff from Ch. 13:** The truce has broken, Menelaus is back in the fighting, and the Achaeans are pressing the Trojans. Helen was last with Alexandrus in Ch. 12; news of the renewed battle reaches her from the field.
 - **Chapter objective:** Helen wants to keep her place in Priam's house and to meet Hector's judgement.
 - **Core beats:**
-  1. The battle continues: Menelaus takes Adrestus alive; Agamemnon rebukes him and kills Adrestus, saying no Trojan should be spared (IL06-01). Helen hears of this harshness from a messenger.
-  2. Helenus advises Hector to have Hecuba lead the Trojan matrons to Athena's temple with the fairest robe and a vow of twelve yearling heifers (IL06-02). Hecuba and the matrons go to Athena's temple; Theano daughter of Cisseus, wife of Antenor, is priestess; Athena rejects the prayer (IL06-04). The robe was made by Sidonian women whom Alexandrus brought from Sidon (IL06-05).
-  3. Diomedes and Glaucus meet and exchange armour, gold for bronze (IL06-03) — Helen hears from a runner.
-  4. In the palace, Hector rebukes Paris; Helen speaks to Hector, wishing she had died and speaking of her shame; Paris arms and joins Hector (IL06-07).
-  5. Hector and Andromache at the Scaean gates: Andromache with the nurse carrying Astyanax (named Scamandrius by Hector, called Astyanax by the people); her plea; her story (Achilles killed her father Eetion and her seven brothers, took her mother); Hector's answer and his prayer for his son; the child frightened by the helmet; Andromache goes home and mourns Hector while he is still alive (IL06-08–IL06-11). Helen sees Andromache return.
+  1. Aethrae brings word that Menelaus was wounded and is fighting again (IL04-02–IL04-04). At Priam's door, Idaeus reports that Menelaus took Adrestus alive and was ready to spare him for ransom; Agamemnon rebuked his brother and killed the prisoner, saying no Trojan should be spared (IL06-01).
+  2. Hector brings Helenus's counsel to the palace (IL06-02). Hecuba chooses the fairest robe, made by women Alexandrus brought from Sidon; Helen recognises it from the ship (IL06-05; Ch. 2). She watches Hecuba lead the matrons to Athena's temple, where Theano offers the robe and vows twelve yearling heifers (IL06-04).
+  3. A Lycian runner reports that Diomedes and Glaucus renewed their grandfathers' guest-friendship and exchanged armour on the plain: Glaucus gave gold, Diomedes bronze (IL06-03).
+  4. Hector rebukes Alexandrus while the matrons are at the temple. Helen asks Hector to sit, wishes she had died, and tells him her part in taking the Spartan treasure. Hector leaves to see his family; Helen helps Alexandrus arm. As the matrons return, Hecuba tells Helen that there was no answer (IL06-04, IL06-07).
+  5. Helen follows Hector to the Scaean gates, where Andromache meets him with the nurse carrying their son, Scamandrius to Hector and Astyanax to the people. Andromache recalls her father's and brothers' deaths and her mother's capture, ransom, and death; she pleads for Hector to stay. He foresees Troy's fall and Andromache's captivity. The child is frightened by Hector's helmet; Hector takes it off, holds him, and prays that his son will surpass him. Alexandrus catches up, and the brothers go out. Helen accompanies Andromache to her house and joins the household in mourning Hector while he is still alive (IL06-07–IL06-11).
 - **Chapter turn / outcome:** Helen sees the household's love and its doom: Hector, the city's defence, goes out knowing Troy will fall, and Andromache mourns him alive.
-- **Continuity & rule links:** IL06-01–IL06-11; T23.10; W-001; W-006; W-010; W-011.
-- **Divine mediation:** Athena's rejection is signalled by the ritual's failure and the matrons' return; Helen observes Hecuba's procession from the palace.
+- **Continuity & rule links:** IL06-01–IL06-11; T23.10; C-004; W-001; W-006; W-010; W-011. Alexandrus wears another helmet; the one lost in Ch. 12 remains with the Achaeans.
+- **Divine mediation:** Helen watches Hecuba's procession from the palace and hears the women cry out at the temple. Hecuba reports that the prayer went unanswered; the fighting continues.
 - **Setups / payoffs:** Seeds SP-10 (Astyanax and Andromache's fear).
-- **Canon basis / invented:** T23.10; IL06-01–IL06-11. `Invented (Gap)`: Helen's vantage points and her exchange with Andromache after the gates.
+- **Canon basis / invented:** T23.10; IL06-01–IL06-11. `Invented (Gap)`: the reports through Aethrae, Idaeus and the Lycian runner, Helen's recognition and handling of the robe, the staging of the armour and temple scenes, and Helen's vantage at the gates and place in the lament.
+- **Draft:** [Chapter 14 — The House of Priam](chapters/book-1/chapter-14.md), 3,094 words. Hector and Alexandrus are back on the field, and Helen is with Andromache at Hector's house as the first battle day draws towards evening.
 
 #### Chapter 15 — The Duel and the Wall
 
