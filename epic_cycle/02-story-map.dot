@@ -237,6 +237,8 @@ digraph StoryMap {
     // the spoils of Thebe before their division at the ships (50 nodes / 98 directed edges).
     // Step 4, Book 1 Ch. 10: added achaean_camp -> olympus for Thetis's offstage petition
     // to Zeus after the seizure of Briseis (50 nodes / 99 directed edges).
+    // Step 4, Book 1 Ch. 13: adds the two divine edges between Olympus and the field
+    // outside Troy for Iliad IV–V (50 nodes / 101 directed edges).
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -601,12 +603,12 @@ digraph StoryMap {
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
-        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 the Achaeans march onto the plain to face the Trojans (IL02-08–IL02-13; Book 1 Ch. 11). Neither movement enters the city."
+        note="Also used in War Year 1: Achilles crosses from the ships at night to the cold spring below the Scaean gates to meet Helen (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 the Achaeans march onto the plain (IL02-08–IL02-13; Book 1 Ch. 11), and Diomedes returns to the field after having his shoulder dressed (Book 1 Ch. 13, Invented (Gap) staging). These movements do not enter the city."
     ];
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
-        note="Also used in War Year 1: Achilles returns to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 a scout returns from the ground outside Troy with news of the Trojan muster (IL02-12–IL02-13; Book 1 Ch. 11, Invented (Gap) staging)."
+        note="Also used in War Year 1: Achilles returns to the ships the same night after meeting Helen at the spring (CYP-35; Book 1 Ch. 7, Invented (Gap) staging). On Battle Day 1 a scout returns with news of the Trojan muster (IL02-12–IL02-13; Book 1 Ch. 11); Talthybius, bearers, and Diomedes bring news from the field (IL04-04–IL05-10; Book 1 Ch. 13). These returns are Invented (Gap) staging."
     ];
     troy -> achaean_camp [
         label="Priam, guided by Hermes, drives from Troy to Achilles's hut by night\nto ransom Hector's body (Iliad XXIV, lines 2284–2334)",
@@ -630,6 +632,16 @@ digraph StoryMap {
         mode="divine", time="unstated",
         note="On the night before Battle Day 1 Zeus sends the lying Dream to Agamemnon; at dawn Hera sends Athena to turn the army back from the ships (IL02-01, IL02-05; Book 1 Ch. 11, mediated through Briseis's POV)."
     ];
+    olympus -> troy [
+        label="Athena descends to the field before Troy to break the truce; later Hera and\nAthena come to help the Achaeans against Ares (IL04-01–IL04-02; IL05-10)",
+        mode="divine", time="unstated",
+        note="Battle Day 1, Book 1 Ch. 13. Achilles sees the first descent as a sign; the second reaches him by Diomedes's account."
+    ];
+    troy -> olympus [
+        label="Iris takes the wounded Aphrodite to Olympus; later the wounded Ares goes to\nOlympus, and Hera and Athena return (IL05-07; IL05-10)",
+        mode="divine", time="unstated",
+        note="Battle Day 1, Book 1 Ch. 13. Only Ares's departure reaches Achilles by report; the healings on Olympus stay offstage."
+    ];
     // ---------- EDGES: The Rhesus (P04) ----------
     achaean_camp -> troy [
         label="Diomedes and Odysseus enter the Trojan camp by night after killing Dolon;\nAthena redirects them from Hector's empty tent to the sleeping Thracians;\nthey kill Rhesus and take his horses (Rhesus, Murray lines 1172–1313;\nIliad X, lines 1014–1020); route and duration not stated",
@@ -637,7 +649,8 @@ digraph StoryMap {
     ];
     troy -> achaean_camp [
         label="Diomedes and Odysseus escape the Thracians by giving the watchword 'Phoebus'\nand drive Rhesus's horses back to the Achaean ships (Rhesus, Murray lines\n1413–1513; Iliad X, lines 1020–1030); route and duration not stated",
-        mode="horses", time="unstated"
+        mode="horses", time="unstated",
+        note="Also used on Battle Day 1: Deipylus drives Aeneas's captured team from the plain to the ships (Iliad V, line 546; Book 1 Ch. 13)."
     ];
     // ---------- EDGES: The Fall of Troy (P05) ----------
     achaean_camp -> scyros [

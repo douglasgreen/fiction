@@ -100,6 +100,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | SP-13 | Xanthus's prophecy: Achilles's death by a man and a god (IL19-09) | Ch. 23 | Ch. 26 (Hector's prophecy, IL22-05) | Ch. 30 (coda; unpaid in Book 1) | Paid in Book 2. |
 | SP-14 | Patroclus's ghost asks for his bones to share the golden urn with Achilles (IL23-02) | Ch. 27 (the golden urn, IL23-02) | Ch. 27 (ghost, pyre, urn) | Book 2 (Achilles's death and burial) | Seed only in Book 1. |
 | SP-15 | Priam's ransom and the twelve-day truce (IL24) | Ch. 26 (Hector's body dragged; Apollo and Aphrodite preserve it, IL24-01) | Ch. 28 (Priam's visit) | Ch. 29 (burial) | |
+| SP-16 | Aeneas's captured chariot team (IL05-05) | Ch. 13 (Deipylus brings the team to the Argive ships) | Ch. 16 (Diomedes rescues Nestor, IL08-03) | Ch. 27 (Diomedes wins the chariot race, IL23-07) | One horse has a white heel (`Invented (Gap)`). |
 
 ### Chapter Overview
 
@@ -117,7 +118,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | 10 | Briseis | Iliad Y10 — day 10 → night twelve days later | `achaean_camp` | 3,000 | Briseis taken; Chryseis returned; Thetis goes to ask Zeus | Payoff: SP-02; Setup: SP-09 |
 | 11 | Briseis | Iliad Y10 — night after the twelfth day → Battle Day 1 muster | `achaean_camp` | 3,000 | Lying dream; assembly; Thersites; the armies march out | Payoff: nine-year transition; Battle Day 1 handoff |
 | 12 | Helen | Iliad Y10 — Battle Day 1, morning | `troy` | 3,100 | Duel; Helen at the wall; Aphrodite takes Helen to Paris | Payoff: SP-01; Setup: SP-04 |
-| 13 | Achilles | Iliad Y10 — Battle Day 1, afternoon | `achaean_camp` | 2,900 | Truce broken; Diomedes's aristeia; gods wounded; Achaeans win without Achilles | |
+| 13 | Achilles | Iliad Y10 — Battle Day 1, afternoon | `achaean_camp` | 2,900 | Truce broken; Diomedes's aristeia; gods wounded; Achaeans gain ground without Achilles | Setup: SP-16 |
 | 14 | Helen | Iliad Y10 — Battle Day 1, afternoon | `troy` | 3,000 | Hector sends Hecuba to Athena; Hector and Andromache; Hector rebukes Paris | Setup: SP-10 |
 | 15 | Helen | Iliad Y10 — Battle Day 1, evening | `troy` | 3,000 | Hector–Aias duel; Trojan council refuses to return Helen; Achaean wall built | Setup: SP-08 |
 | 16 | Briseis | Iliad Y10 — Battle Day 2 | `achaean_camp` | 2,900 | Trojans win the day; a thousand watchfires; Achaeans behind the wall | Midpoint pressure |
@@ -131,7 +132,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | 24 | Achilles | Iliad Y10 — Battle Day 4, morning | `achaean_camp` → `troy` | 3,000 | Gods join the battle; Aeneas saved; Polydorus killed | |
 | 25 | Achilles | Iliad Y10 — Battle Day 4, midday | `troy` | 3,000 | River Xanthus; gods fight; Apollo lures Achilles away as Agenor; Trojans penned in | |
 | 26 | Achilles | Iliad Y10 — Battle Day 4, afternoon → evening | `troy` | 3,100 | Hector killed before the Scaean gates; body dragged; Troy laments | Climax |
-| 27 | Briseis | Iliad Y10 — night after Battle Day 4 → games | `achaean_camp` | 2,900 | Patroclus's ghost; pyre; funeral games | Payoff: SP-14 |
+| 27 | Briseis | Iliad Y10 — night after Battle Day 4 → games | `achaean_camp` | 2,900 | Patroclus's ghost; pyre; funeral games | Payoffs: SP-14, SP-16 |
 | 28 | Achilles | Iliad Y10 — twelfth day after Hector's death, night | `achaean_camp` | 3,000 | Priam comes; Achilles weeps; Hector's body restored | Payoff: SP-15 |
 | 29 | Helen | Iliad Y10 — dawn after the ransom → eleventh day | `troy` | 3,100 | Hector's body returned; laments; burial and funeral feast | Payoff: SP-04, SP-10, SP-15 |
 | 30 | Briseis | After Hector's burial — next dawn | `achaean_camp` | 2,900 | Wrath spent, Hector buried; Achilles's death unpaid; the war not won | Setup for Book 2 |
@@ -377,7 +378,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Target words:** 2,900
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, afternoon.
 - **POV character:** Achilles
-- **Graph route:** `achaean_camp`
+- **Graph route:** `achaean_camp` (Myrmidon ships → water trough → Myrmidon ships, on foot). Talthybius, bearers, and Diomedes arrive from the plain via `troy` → `achaean_camp` [foot]; Diomedes returns to the field on the reverse foot route. Deipylus uses the horses edge from `troy` to `achaean_camp`. The offstage divine journeys use the new `olympus` ↔ `troy` edges; Apollo carries Aeneas from the plain to Pergamus within `troy`. All travel times are unstated and fit the same afternoon.
 - **Handoff from Ch. 12:** Menelaus has been declared the victor, Helen has not been surrendered, and both armies remain on the field under the oath.
 - **Chapter objective:** Achilles wants to know whether the Achaeans can win without him.
 - **Core beats:**
@@ -387,8 +388,10 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   4. Achilles's perception: from the ships he watches the Achaeans drive the Trojans back; afterward he hears the men's account, including Diomedes's claim that he wounded the goddess and the god; Patroclus brings him the story. Achilles refuses to join, and the sight of their success without him is its own wound (`Invented (Gap)` staging).
 - **Chapter turn / outcome:** The Achaeans are winning without Achilles, and the gods themselves are bleeding; his anger has not yet cost him or them anything, which makes it harder to let go.
 - **Continuity & rule links:** IL04-01–IL05-10; T23.08–T23.09; W-001; W-008.
-- **Divine mediation:** Diomedes's own report to the camp (`Invented (Gap)`) relays Athena's aid and the wounds he gave Aphrodite and Ares; no divine camera.
-- **Canon basis / invented:** T23.08–T23.09; IL04-01–IL05-10. `Invented (Gap)`: the watching and reporting scenes at the Myrmidon ships.
+- **Divine mediation:** Achilles sees the light of Athena's descent and hears the cry he later learns was Ares's. Diomedes's account at the trough relays Athena's disclosure about Laodocus and the arrow, her help, Aeneas's rescue and double, and the wounds to Aphrodite and Ares. The divine council and the healings on Olympus stay offstage.
+- **Setups / payoffs:** Carries forward SP-09 (Thetis's petition); seeds SP-16 (Aeneas's captured team).
+- **Canon basis / invented:** T23.08–T23.09; IL04-01–IL05-10. `Invented (Gap)`: the veteran's work at the ship, Talthybius's and the bearers' stops on their way in, the white heel on one of Aeneas's horses, Patroclus's water for the bearers and invitation to rejoin the fighting, and Diomedes's report while his shoulder is dressed.
+- **Draft:** [Chapter 13 — The Wound of a God](chapters/book-1/chapter-13.md), 2,917 words. Achilles stays with the Myrmidon ships and has heard no answer from Zeus. Diomedes goes back to the plain as the Trojans give ground.
 
 #### Chapter 14 — The House of Priam
 
@@ -396,6 +399,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, afternoon.
 - **POV character:** Helen
 - **Graph route:** `troy`
+- **Handoff from Ch. 13:** The truce has broken, Menelaus is back in the fighting, and the Achaeans are pressing the Trojans. Helen was last with Alexandrus in Ch. 12; news of the renewed battle reaches her from the field.
 - **Chapter objective:** Helen wants to keep her place in Priam's house and to meet Hector's judgement.
 - **Core beats:**
   1. The battle continues: Menelaus takes Adrestus alive; Agamemnon rebukes him and kills Adrestus, saying no Trojan should be spared (IL06-01). Helen hears of this harshness from a messenger.
@@ -439,7 +443,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Core beats:**
   1. Zeus forbids the gods to help either side, threatening Tartarus; the armies fight through the morning (IL08-01).
   2. At mid-heaven Zeus sets his golden scales; the Achaeans' doom sinks; he thunders and sends lightning; the Achaeans flee (IL08-02).
-  3. Paris wounds Nestor's horse; Diomedes rescues Nestor and kills Eniopeus, Hector's charioteer; Zeus's thunderbolt stops Diomedes; Hector taunts; Diomedes retreats; Archeptolemus becomes Hector's charioteer (IL08-03). Hector vows to burn the ships (IL08-04).
+   3. Paris wounds Nestor's horse; Diomedes takes Nestor into the chariot drawn by the team captured from Aeneas (SP-16) and kills Eniopeus, Hector's charioteer; Zeus's thunderbolt stops Diomedes; Hector taunts; Diomedes retreats; Archeptolemus becomes Hector's charioteer (IL08-03). Hector vows to burn the ships (IL08-04).
   4. Agamemnon speaks from the middlemost ship (Odysseus's); Zeus sends an eagle carrying a fawn; the Achaeans rally (IL08-05). Teucer, sheltered by Aias's shield, kills eight Trojans (including Gorgythion son of Priam); Hector hits Teucer with a stone; Aias shields him; Teucer is carried to the ships (IL08-06).
   5. Hera and Athena set out to help; Iris turns them back with Zeus's threat; they return to Olympus (IL08-07).
   6. Night falls; Hector leads the Trojans back and addresses them; they bivouac on the plain with a thousand watchfires, fifty men by each fire, horses waiting till dawn (IL08-09). Briseis sees the fires from the ships; the camp fears; the wounded Teucer is brought in.
@@ -646,11 +650,11 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   1. Night after Battle Day 4: the Myrmidons mourn Patroclus; Achilles vows that dogs shall eat Hector and that twelve Trojan sons will be slain before Patroclus's pyre (IL23-01). Achilles refuses to wash. Achilles is heard speaking in the dark to Patroclus; from what he says, and from the Myrmidons' talk, Briseis learns that Patroclus's ghost asked for burial, foretold Achilles's death at Troy, recalled being brought from Opoeis after killing the son of Amphidamas over dice, and asked that their bones be placed together in the golden two-handled urn given by Thetis (IL23-02).
   2. Dawn; Agamemnon sends men and mules to Mount Ida for wood, Meriones in charge; the procession bears Patroclus; Achilles cuts his lock for the river Spercheius (IL23-03).
   3. The pyre: a hundred feet each way; Achilles sacrifices two horses, two house-dogs, and twelve Trojan youths, and sets jars of honey and unguents on the pyre (IL23-04). The Myrmidons say that Hector's body stays fresh; Achilles says that Aphrodite and Apollo preserve it from the dogs and the sun (IL23-05). The pyre will not burn; Achilles prays to Boreas and Zephyrus; Iris fetches them from the Ethiopians; they blow all night; the next morning the bones are gathered into the golden urn and a barrow is raised (IL23-06).
-  4. Funeral games: chariot race (Diomedes first; Antilochus second; Menelaus third; Meriones fourth; Eumelus last but given Asteropaeus's breastplate; Achilles gives the two-handled urn to Nestor) (IL23-07); boxing (Epeius son of Panopeus beats Euryalus son of Mecisteus) (IL23-08); wrestling (Aias son of Telamon vs Odysseus; equal prizes) (IL23-09); foot race (Odysseus first, Athena helps; Aias son of Oileus slips in dung; Antilochus third; extra half-talent of gold) (IL23-10); armed combat (Aias son of Telamon vs Diomedes; Diomedes receives the Thracian sword taken from Asteropaeus) (IL23-11); quoit (Polypoetes wins); archery (Teucer hits the string and the pigeon escapes; Meriones kills the pigeon and receives ten double axes; Teucer takes ten single axes) (IL23-12); javelin (Agamemnon wins by acclamation; he gives the spear to Meriones and the cauldron to Talthybius) (IL23-13).
+   4. Funeral games: chariot race (Diomedes first with the team captured from Aeneas, SP-16; Antilochus second; Menelaus third; Meriones fourth; Eumelus last but given Asteropaeus's breastplate; Achilles gives the two-handled urn to Nestor) (IL23-07); boxing (Epeius son of Panopeus beats Euryalus son of Mecisteus) (IL23-08); wrestling (Aias son of Telamon vs Odysseus; equal prizes) (IL23-09); foot race (Odysseus first, Athena helps; Aias son of Oileus slips in dung; Antilochus third; extra half-talent of gold) (IL23-10); armed combat (Aias son of Telamon vs Diomedes; Diomedes receives the Thracian sword taken from Asteropaeus) (IL23-11); quoit (Polypoetes wins); archery (Teucer hits the string and the pigeon escapes; Meriones kills the pigeon and receives ten double axes; Teucer takes ten single axes) (IL23-12); javelin (Agamemnon wins by acclamation; he gives the spear to Meriones and the cauldron to Talthybius) (IL23-13).
   5. Briseis's view (`Invented (Gap)`): from the women's side of the hut she sees the pyre's light on the ships and the men competing for prizes while Patroclus lies dead; she remembers his promise; she watches Achilles give prizes.
 - **Chapter turn / outcome:** Patroclus is buried and honoured; Achilles remains alive and unburied; the games show the men's world already closing over the dead.
 - **Continuity & rule links:** IL23-01–IL23-13; T23.28; C-019 (Achilles's later funeral; the golden urn); W-010, W-011.
-- **Setups / payoffs:** Pays off SP-14 (the golden urn and the ghost's request); seeds Achilles's death.
+- **Setups / payoffs:** Pays off SP-14 (the golden urn and the ghost's request) and SP-16 (the captured team); seeds Achilles's death.
 - **Canon basis / invented:** T23.28; IL23-01–IL23-13. `Invented (Gap)`: Briseis's vantage and thoughts during the games.
 
 #### Chapter 28 — The Ransom
