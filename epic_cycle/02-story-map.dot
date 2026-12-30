@@ -228,11 +228,13 @@ digraph StoryMap {
     // anchorage to the Returns and the Telegony: thrace -> capherides, capherides -> maronea,
     // maronea -> ismarus, and circe_island -> ithaca. Step 3 closed at 50 nodes / 95 directed edges.
     // Step 4 (Book 1 Ch. 4): adds aulis -> scyros for the renewed summons and aulis -> argos
-    // for Agamemnon's first letter. Current count: 50 nodes / 97 directed edges.
+    // for Agamemnon's first letter (50 nodes / 97 directed edges at Ch. 4).
     // R5 (2026-12-29, author rulings on Q-004, Q-020, Q-022): no node or edge changed. Q-004 adds an
     // invented visit (Chryseis at Thebe visiting Eetion's sister Iphinoe at a sacrifice to Artemis);
     // Q-020 retains the Orestes route and corrects the P12 Phanoteus/Strophius report and the P13
     // "from the god's mysteries" reading; Q-022 keeps only the Oresteia's serpent dream canonical.
+    // Step 4 (Book 1 Ch. 8): adds thebe_placia -> achaean_camp for Chryseis and
+    // the spoils of Thebe before their division at the ships (50 nodes / 98 directed edges).
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -553,7 +555,12 @@ digraph StoryMap {
     achaean_camp -> thebe_placia [
         label="Achilles sacks Thebe, city of Eetion under Mt. Placus; the spoil is shared\nand Chryseis is awarded to Agamemnon (Iliad I, line 106; VI, line 686)",
         mode="unspecified", time="unstated",
-        note="route not stated; Chryseis's reason for being there is not stated (Q-004)"
+        note="route not stated; Q-004 records the author ruling on Chryseis's visit to Iphinoe"
+    ];
+    thebe_placia -> achaean_camp [
+        label="Chryseis and the spoils of Thebe are brought to the ships\nbefore the division (Iliad I, line 106; T21)",
+        mode="unspecified", time="unstated",
+        note="Step 4, Book 1 Ch. 8: source-implied return; offstage in Briseis's chapter"
     ];
     phthia -> troy [
         label="Achilles brings the Myrmidons of Phthia and Hellas to Troy in fifty ships\n(Iliad II, lines 258–278); route and duration not stated",
