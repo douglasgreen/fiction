@@ -226,7 +226,9 @@ digraph StoryMap {
     // The Book 2 outline added no node or edge.
     // R5 (2026-12-29, Step 3 Book 3 outline): added 4 edges to connect the Book 2 Thracian
     // anchorage to the Returns and the Telegony: thrace -> capherides, capherides -> maronea,
-    // maronea -> ismarus, and circe_island -> ithaca. Current count: 50 nodes / 95 directed edges.
+    // maronea -> ismarus, and circe_island -> ithaca. Step 3 closed at 50 nodes / 95 directed edges.
+    // Step 4 (Book 1 Ch. 4): adds aulis -> scyros for the renewed summons and aulis -> argos
+    // for Agamemnon's first letter. Current count: 50 nodes / 97 directed edges.
     // R5 (2026-12-29, author rulings on Q-004, Q-020, Q-022): no node or edge changed. Q-004 adds an
     // invented visit (Chryseis at Thebe visiting Eetion's sister Iphinoe at a sacrifice to Artemis);
     // Q-020 retains the Orestes route and corrects the P12 Phanoteus/Strophius report and the P13
@@ -362,6 +364,10 @@ digraph StoryMap {
         label="Chorus of Chalcian maidens sails through the Euripus from Chalcis to Aulis\nto see the Greek army and ships (Iphigenia in Aulis line 6793);\nroute and duration not stated",
         mode="ship", time="unstated"
     ];
+    aulis -> argos [
+        label="Agamemnon's first letter summons Iphigeneia from Argos under a pretext\n(Iphigenia in Aulis, IA-10); the second letter is intercepted at Aulis",
+        mode="unspecified", time="unstated"
+    ];
     argos -> aulis [
         label="Clytemnestra, Iphigenia, and infant Orestes come by chariot from Argos to Aulis\non the summons of Agamemnon's letter (Iphigenia in Aulis lines 6763, 6883, 6941);\nroute and duration not stated",
         mode="chariot", time="unstated"
@@ -376,6 +382,10 @@ digraph StoryMap {
     ];
     teuthrania -> scyros [
         label="Storm from Mysia scatters fleet; Achilles puts in at Scyros\nand marries Deidameia (Cypria Fr.1; Little Iliad Fr.5)",
+        mode="ship", time="unstated"
+    ];
+    aulis -> scyros [
+        label="Renewed summons reaches Achilles on Scyros before the second muster\n(Book 1 Ch. 4; Invented (Gap): dispatch from Aulis)",
         mode="ship", time="unstated"
     ];
     scyros -> aulis [

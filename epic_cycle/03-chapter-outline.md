@@ -1,7 +1,7 @@
 # Chapter Outline: The Epic Cycle Trilogy
 
 - **Status:** Step 3 outline complete for all three books: **Book 1 — *The War for Troy***, **Book 2 — *The Burning of Ilium***, and **Book 3 — *The Returns*** below.
-- **Canon source:** `epic_cycle/01-story-bible.md` **v1.0** (frozen 2026-12-28) and `epic_cycle/02-story-map.dot` (50 nodes; 95 directed edges after the two Book 1 and four Book 3 route repairs recorded in the book audits; the Book 2 outline adds no node or edge).
+- **Canon source:** `epic_cycle/01-story-bible.md` **v1.0** (frozen 2026-12-28) and `epic_cycle/02-story-map.dot` (50 nodes; 95 directed edges at Step 3 close, with Step 4 additions recorded in the Story Bible drift log).
 - **Charter:** `epic_cycle/00-project-charter.md` (locked 2026-12-19).
 - **Method:** `docs/plot-and-outline.md` (Step 3), with `docs/story-map.md` for route tagging.
 - **Citation convention:** `CYP-`, `IL-`, `IA-`, `RH-`, `AET-`, `LIL-`, `SAC-`, `FT`, `AJ-`, `PH-`, `TW-`, `HE-`, `OD-`, `AG01-`, `LB01-`, `FU01-`, `EL01-`, `IT01-`, `RET-`, and `TEL-` IDs and `Tn` rows refer to `01-story-bible.md` v1.0; `C-###`, `Q-###`, and `G-###` are its registers; `W-###` are its World Rules. `Invented (Gap)` marks deliberate invention in a source-silent space, per the charter's Fixed vs. Invented rule and the Story Bible's source-basis labels. Every `Invented (Gap)` element named in a chapter card is recorded in the story bible through plan §6 R5.
@@ -199,20 +199,21 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 #### Chapter 4 — The Borrowed Bridegroom
 
 - **Target words:** 3,000
-- **Timeline stamp:** Pre-war, Year 10 — second muster at Aulis: the day Iphigeneia arrives.
+- **Timeline stamp:** Pre-war, Year 10 — summons at Scyros → second muster at Aulis; the main action takes place on the morning Iphigeneia arrives.
 - **POV character:** Achilles
-- **Graph route:** `scyros` → [ship, time unstated] → `aulis` *(total: unstated; Telephus's healing at `argos` is reported through the existing `teuthrania -> argos` edge and is not staged as Achilles's movement)*
+- **Graph route:** `scyros` → [ship, time unstated] → `aulis`. The herald's summons takes `aulis -> scyros` [ship, time unstated]; Agamemnon's first letter takes `aulis -> argos` [mode and time unstated], and the family comes by the existing `argos -> aulis` chariot route. The second letter is intercepted within `aulis`. Telephus's healing at `argos` follows his `teuthrania -> argos` journey; Achilles recalls it without staging the journey or healing.
 - **Chapter objective:** Achilles wants the fleet to sail at last; then he wants to know why Agamemnon has used his name for a marriage he never sought.
 - **Core beats:**
-  1. The summons reaches Scyros; Achilles leaves Deidameia and sails to the second muster at Aulis (T15.01). Telephus, guided by an oracle, has been healed by Achilles and becomes the fleet's guide toward Ilium (T14; CYP-25) — reported.
-  2. The fleet is detained: Agamemnon shot a stag at the chase and boasted that he surpassed Artemis; Artemis sends stormy winds and prevents sailing (CYP-26; T15.01). Calchas proclaims that Iphigeneia must be sacrificed to Artemis for the voyage and the sack of Troy (CYP-27; T15.02).
-  3. Agamemnon first orders Talthybius to dismiss the army, is persuaded by Menelaus, and writes to Clytemnestra to send Iphigeneia under the pretext of marriage to Achilles (IA-08–IA-10). He then writes a second letter cancelling the summons and sends the Old Man to intercept Clytemnestra's chariot; Menelaus seizes it; the brothers quarrel; Menelaus yields his claim and urges disbanding the army (IA-11–IA-22). Agamemnon says Calchas and Odysseus will turn the army against them (IA-23).
-  4. A Messenger announces Iphigeneia's arrival with Clytemnestra and infant Orestes (IA-20; T15.05). Agamemnon receives them and tries to send Clytemnestra back to Argos; she refuses (IA-25–IA-31).
+  1. The summons reaches Scyros; Achilles leaves Deidameia and Neoptolemus and sails to the second muster at Aulis (T15.01). He tells Deidameia that Telephus, led by an oracle to Argos, has been healed and will guide the fleet to Ilium (T14; CYP-25).
+  2. Artemis detains the fleet with stormy winds. Patroclus tells Achilles that Agamemnon shot a stag at the chase and boasted that he surpassed Artemis (CYP-26; T15.01). Calchas proclaims to the commanders privy to the plot that they must sacrifice Iphigeneia to Artemis to sail and sack Troy (CYP-27; T15.02); Achilles does not hear the oracle until the Old Man tells him.
+  3. Agamemnon first orders Talthybius to dismiss the army, is persuaded by Menelaus, and writes to Clytemnestra to send Iphigeneia under the pretext of marriage to Achilles (IA-08–IA-10). He then writes a second letter cancelling the summons and sends the Old Man to intercept Clytemnestra's chariot. Achilles witnesses Menelaus with the intercepted letter and the start of the quarrel without learning its subject (IA-11–IA-19).
+  4. A Messenger announces Iphigeneia's arrival with Clytemnestra and infant Orestes (IA-20; T15.05). Menelaus yields his claim and urges disbanding the army; Agamemnon says Calchas and Odysseus will turn the army against them (IA-22–IA-23; later reported to Achilles by the Old Man, along with the contents of the two letters). Agamemnon receives the family and tries to send Clytemnestra back to Argos; she refuses (IA-25–IA-31).
   5. Achilles enters seeking Agamemnon. Clytemnestra greets him as her daughter's bridegroom; Achilles says he never wooed Iphigeneia and was never told of a marriage by the Atreidae (IA-33–IA-35; T15.07). The Old Man reveals to Clytemnestra and Achilles that Agamemnon means to kill Iphigeneia at Calchas's oracle (IA-36). Achilles promises to protect her and advises Clytemnestra first to try persuasion on Agamemnon (IA-38–IA-39).
 - **Chapter turn / outcome:** Achilles learns that he is the lie that brought Iphigeneia to the altar, and he commits himself to defending her.
 - **Continuity & rule links:** C-006 (the Chorus of Chalcis's catalogue is not canon for the order of battle; it may appear only as background song), Q-024 (Agamemnon's boast is the canonical cause), T14, T15.01–T15.07; `aulis`, `scyros`, `argos`, `phthia`; W-001, W-010.
 - **Setups / payoffs:** Seeds SP-03.
-- **Canon basis / invented:** T14–T15.07; CYP-25–CYP-27; IA-08–IA-39. `Invented (Gap)`: Achilles's private reaction, the camp's physical detail, and dialogue not in the play.
+- **Canon basis / invented:** T14–T15.07; CYP-25–CYP-27; IL19-08; IA-08–IA-39. `Invented (Gap)`: the herald's departure from Aulis, the parting on Scyros and Deidameia's brief custody of the Pelian spear, Patroclus's report of the hunt, Achilles's limited view of the interception, and the private disclosure outside the dwelling while Iphigeneia is inside with Orestes.
+- **Draft:** [Chapter 4 — The Borrowed Bridegroom](chapters/book-1/chapter-04.md), 3,010 words. Achilles goes to find men to watch the dwelling while Clytemnestra stays to confront Agamemnon. Iphigeneia still believes in the marriage when Chapter 5 opens later the same day.
 
 #### Chapter 5 — The Stag on the Altar
 
