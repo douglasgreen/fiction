@@ -960,7 +960,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | Ch. | POV | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | 1 | Hecuba | Tenth year — after Hector's burial, day 1 | `troy` | 3,000 | Penthesileia comes from Thermodon; Priam receives her as a daughter; she vows to kill Achilles and burn the ships | Setup: SP-01 |
-| 2 | Cassandra | Tenth year — next dawn, the Amazon's battle | `troy` | 3,000 | Priam's eagle-and-dove omen; the Amazons fight; Achilles and Aias enter the battle | Payoff: SP-01 (part) |
+| 2 | Cassandra | Tenth year — next dawn, the Amazon's battle | `troy` | 3,000 | Priam's eagle-and-dove omen; the Amazons fight; Achilles and Aias enter the battle | Demonstrates SP-01 |
 | 3 | Hecuba | Tenth year — same day, afternoon → next dawn | `troy` | 3,000 | Achilles kills Penthesileia; Thersites is killed; the Trojans bury her beside Laomedon | Payoff: SP-01 |
 | 4 | Cassandra | Tenth year — days after the burial | `troy` | 3,000 | Achilles is purified on Lesbos; Memnon feasts in Troy; Polydamas advises returning Helen; Paris shouts him down | Setup: SP-02 |
 | 5 | Hecuba | Tenth year — the battle day after the feast | `troy` | 3,100 | Memnon kills Antilochus, spares Nestor, and is killed by Achilles | |
@@ -1020,7 +1020,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — next dawn → the Amazon's battle day (T24.02).
 - **POV character:** Cassandra
-- **Graph route:** `troy`
+- **Graph route:** Within `troy`: Priam's court → Scaean gates → tower and inner stair landing → tower, on foot. Penthesileia and the Amazons ride from the court through the gates onto the plain; reports come up on foot from the plain to the gate and tower. The Achaean footmen, including Achilles and Aias from Patroclus's mound, take the existing `achaean_camp` → [foot, time unstated] → `troy` edge into battle.
 - **Handoff from Ch. 1:** Cassandra has heard Penthesileia recount the dream and urged Priam to ask Zeus for a sign before sending men out. The Amazons have slept at the palace; Penthesileia has yet to arm and ride out.
 - **Chapter objective:** Cassandra wants to read the omens of the day and to make someone listen before the Amazon leads the city out.
 - **Core beats:**
@@ -1030,9 +1030,11 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   4. Tisiphone, daughter of Antimachus and wife of Meneptolemus, tries to rouse the Trojan women to battle, saying that if they do not fight they will be dragged into captivity; Theano counsels them to stay in their bowers, saying the Amazons are trained in war and the Achaeans are falling fast; the women stay (FT01-07).
   5. Aias son of Telamon and Achilles had been lying on Patroclus's grave-mound, held back from battle by one of the gods until many Greeks should fall; they arm and come; Achilles kills the Amazons Antandre, Polemusa, Antibrote, Hippothoe, and Harmothoe; Aias kills Deiochus, Hyllus, Eurynomus, and Enyeus (FT01-08).
 - **Chapter turn / outcome:** With Achilles and Aias on the field, the Amazon's day turns; Troy's new hope now depends on one combat with Achilles.
-- **Continuity & rule links:** T24.02; AET-02; FT01-05–FT01-08; W-001, W-003, W-006.
-- **Setups / payoffs:** Demonstrates SP-01 (god-given gear cannot match Achilles's shield).
-- **Canon basis / invented:** T24.02; FT01-05–FT01-08. `Invented (Gap)`: Cassandra's vantage on the wall, her exchanges with the women, and the sensory staging of the battle.
+- **Continuity & rule links:** T24.02; AET-02; FT01-05–FT01-08; IL24-06 (Priam's earlier eagle on the right); W-001, W-003, W-006.
+- **Setups / payoffs:** Demonstrates SP-01: the Amazon's early victories give the dream the appearance of a promise until Achilles and Aias arrive. Her javelin meets Achilles's shield in Ch. 3.
+- **Divine mediation:** The eagle answers Priam's prayer within Cassandra's sight. The delay at Patroclus's mound reaches her through a prophetic glimpse and a fighter's report; the god is unnamed.
+- **Canon basis / invented:** T24.02; FT01-05–FT01-08. `Invented (Gap)`: the arming and omen in Priam's court, Cassandra's memory of the earlier prayer and plea to recall Penthesileia, her vantage and field reports at the Scaean tower, and her exchanges with Clonie, Tisiphone, and Theano.
+- **Draft:** [Chapter 2 — The Eagle and the Dove](chapters/book-2/chapter-02.md), 3,013 words. Cassandra is still on the tower. All twelve of Penthesileia's companions have fallen; she turns to meet Achilles and Aias and has not thrown her first javelin when Chapter 3 takes up the combat from Hecuba's POV.
 
 #### Chapter 3 — The Death of Penthesileia
 
