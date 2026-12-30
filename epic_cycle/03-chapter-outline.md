@@ -705,20 +705,22 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — the twelfth day after Hector's death: evening → dawn.
 - **POV character:** Achilles
-- **Graph route:** `achaean_camp` *(Priam: `troy` → [chariot, time unstated] → `achaean_camp`; return `achaean_camp` → [chariot, time unstated] → `troy`)*
+- **Graph route:** Within `achaean_camp`: the strand and barrow (chariot circuits recalled from that morning), then the Myrmidon hut, yard, and gatehouse on foot. Priam and Idaeus: `troy` → [chariot and mule-waggon, time unstated] → `achaean_camp`; the same conveyances take the reverse edge before dawn with Hector on the waggon. Offstage, Thetis brings Zeus's command via `olympus` → `achaean_camp`; Iris and Hermes descend via `olympus` → `troy`. Hermes rides in with Priam, leaves for `olympus`, and returns to guide them out before dawn (divine edges, time unstated).
 - **Handoff from Ch. 27:** Hector's body is still with Achilles and preserved by Aphrodite and Apollo. Patroclus's low barrow stands at the pyre site; the covered urn with his bones remains in Achilles's hut. Briseis is still in the household.
 - **Chapter objective:** Achilles wants to keep grieving Patroclus and dragging Hector's body; when Priam comes, he must decide whether to give up the dead.
 - **Core beats:**
   1. Achilles drags Hector's body thrice round Patroclus's tomb every day; Apollo and Aphrodite preserve it from corruption and the dogs (IL24-01). On the twelfth day Apollo rebukes the gods; Zeus says Hector was dearest of the Trojans to the gods and sends Thetis to tell Achilles to accept a ransom (IL24-02). Thetis tells Achilles; he agrees if Zeus commands it (IL24-03).
   2. Iris tells Priam to go with gifts, alone with a servant; Hermes will escort him; Hecuba protests; Priam insists (IL24-04). Priam's ransom: twelve vestments, twelve cloaks, twelve rugs, twelve mantles, twelve shirts, ten talents of gold, two tripods, four cauldrons, and a beautiful cup given by the Thracians; he rebukes his surviving sons (Helenus, Paris, Agathon, Pammon, Antiphonus, Polites, Deiphobus, Hippothous, Dius) (IL24-05). Hecuba offers wine for a drink-offering; Priam prays to Zeus for an eagle omen on the right; the eagle appears (IL24-06).
-  3. Hermes, in the guise of a young Myrmidon (who claims Polyctor as father and to be the seventh of seven sons), guides Priam through the camp, puts the guards to sleep, opens the gates, brings him into Achilles's house, reveals himself as immortal Hermes, and leaves (IL24-07).
+  3. Hermes, in the guise of a young Myrmidon (who claims Polyctor as father and to be the seventh of seven sons), guides Priam through the camp, puts the guards to sleep, and opens both gates. He reveals himself in Achilles's yard and leaves; Priam enters the hut alone (IL24-07).
   4. Priam clasps Achilles's knees and kisses his hands; he appeals by Peleus; he says he had fifty sons, nineteen from one womb, and Hector was the last; both weep (IL24-08).
   5. Achilles speaks of the two urns of Zeus (one of evil gifts, one of good); tells Priam to endure; Priam asks for Hector's body; Achilles restores it washed, anointed, and wrapped, and asks Patroclus not to be angry (IL24-09). Achilles tells the story of Niobe (twelve children killed by Apollo and Artemis; nine days unburied, buried by the gods on the tenth; turned to stone on Sipylus); they eat; Achilles grants Priam sleep in the gatehouse (IL24-10).
-  6. Priam asks for nine days of mourning, burial on the tenth, a mound on the eleventh, and fighting again on the twelfth; Achilles agrees (IL24-11). Achilles sleeps with Briseis (IL24-12).
+  6. Priam asks for nine days of mourning, a pyre on the tenth, a mound on the eleventh, and fighting again on the twelfth; Achilles agrees (IL24-11). Achilles sleeps beside Briseis (IL24-12). By first light, he finds the Trojans gone and goes to give his men word of the truce.
 - **Chapter turn / outcome:** Achilles gives up the body he swore no one could ransom; the two enemies eat and weep together; a truce is granted for Hector's burial.
 - **Continuity & rule links:** IL24-01–IL24-12; T23.29–T23.30; W-002, W-003, W-010.
 - **Setups / payoffs:** Pays off SP-15; Briseis is present but silent (IL24-12).
-- **Canon basis / invented:** T23.29–T23.30; IL24-01–IL24-12. `Invented (Gap)`: Achilles's thoughts as he receives Priam, and the physical details of the ransom's arrival.
+- **POV mediation:** Achilles recalls Thetis's morning visit and her account of Zeus's decision. Priam tells him about Iris, Hecuba, and the eagle. Idaeus reports Priam's rebuke and the loading, Hermes's disguise and revelation, and the sleeping watch. The council, the departure from Troy, the approach, and the departure before dawn stay offstage; Achilles finds the waggon tracks at first light.
+- **Canon basis / invented:** T23.29–T23.30; IL24-01–IL24-12. `Invented (Gap)`: the report exchanges, Achilles's memories of Peleus's spear and Andromache's bath, his help with the washing, and his first-light discovery.
+- **Draft:** [Chapter 28 — The Ransom](chapters/book-1/chapter-28.md), 2,945 words. Priam has Hector's washed and wrapped body; Achilles keeps the ransom except the cloth used for the body. The truce holds through the eleventh day. Achilles, Briseis, and Patroclus's urn remain at the ships.
 
 #### Chapter 29 — The Burial of Hector
 
@@ -726,6 +728,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — dawn after the ransom → ninth day, tenth-day pyre, eleventh-day burial and funeral feast.
 - **POV character:** Helen
 - **Graph route:** `troy` *(Priam: `achaean_camp` → [chariot, time unstated] → `troy`)*
+- **Handoff from Ch. 28:** Priam and Idaeus are already away from the ships with Hector on the mule-waggon when Achilles wakes. Hermes's predawn escort precedes what Helen can witness. Priam has Achilles's word that there will be no attack before the morning of the twelfth day.
 - **Chapter objective:** Helen wants to mourn Hector honestly and to know what remains for Troy.
 - **Core beats:**
   1. Hermes wakes Priam and guides him out; at dawn Cassandra first sees Priam bringing Hector's body and cries out through the city (IL24-12).

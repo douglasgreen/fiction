@@ -282,6 +282,10 @@ digraph StoryMap {
     // the woodcutters make the offstage round trip to Ida with pack mules
     // (IL23-03; two new edges, 50 nodes / 110 directed edges). The winds'
     // summons stays offstage; their arrival is felt at the ships.
+    // Step 4, Book 1 Ch. 28: the barrow circuits, hut, yard and gatehouse are
+    // local to achaean_camp. Priam's chariot and Idaeus's mule-waggon use the
+    // existing crossings. Thetis, Iris and Hermes use existing divine edges
+    // (IL24-02–IL24-07, IL24-12; 50 nodes / 110 directed edges).
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -682,7 +686,7 @@ digraph StoryMap {
     // At the Ch. 26–27 handoff Automedon takes Achilles, the recovered
     // first armour and Hector's body to the ships by this edge (IL22-06; IL23-01).
     troy -> achaean_camp [
-        label="Priam, guided by Hermes, drives from Troy to Achilles's hut by night\nto ransom Hector's body (Iliad XXIV, lines 2284–2334)",
+        label="Priam and Idaeus cross from Troy with a horse chariot and a mule-waggon;\nHermes guides them through the camp gates to Achilles's yard (Iliad XXIV, lines 2284–2318)",
         mode="chariot", time="unstated",
         note="Also used on Battle Day 2: Nestor and Diomedes retreat to the ships in Diomedes's chariot pulled by Aeneas's captured team (IL08-03; Book 1 Ch. 16). On Battle Day 3 Agamemnon, Diomedes and Odysseus come in wounded, and Nestor drives Machaon to his hut (IL11-04–IL11-06; Book 1 Ch. 19). Asius drives up to the open chariot gate; his team is later captured by Antilochus (IL12-03, IL13-04; Book 1 Ch. 20). Hector's chariots cross where Apollo fills the trench (IL15-04; Book 1 Ch. 21). Automedon drives clear of Hector but has not entered the camp at the close of Ch. 21 (IL16-13)."
     ];
@@ -692,7 +696,7 @@ digraph StoryMap {
     // Book 1 Ch. 24: Automedon takes this outward edge with Xanthus and
     // Balius, then picks up Achilles on the plain (Iliad XX, line 1956).
     achaean_camp -> troy [
-        label="Priam returns with Hector's body at dawn; Cassandra sees him first from Pergamus\n(Iliad XXIV, lines 2342–2358)",
+        label="Hermes leads Priam's chariot and Idaeus's mule-waggon with Hector's body out before dawn;\nCassandra first sees the returning Trojans from Pergamus (Iliad XXIV, lines 2342–2344)",
         mode="chariot", time="unstated",
         note="Also used on Battle Day 2: the Achaean chariots go out at dawn; Diomedes leads the sortie after the eagle omen (IL08-01, IL08-05; Book 1 Ch. 16). On Battle Day 3 the teams follow the footmen to the trench, where they are held ready (Iliad XI, line 1040; Book 1 Ch. 19). Deiphobus and Hector are carried to chariots behind the fighting, then driven towards Troy; Hector is taken as far as the Xanthus ford on the plain (IL13-04, IL14-04; Book 1 Ch. 20). Automedon drives Patroclus in pursuit of the Trojans across the trench and to the city wall (IL16-06–IL16-10; Book 1 Ch. 21)."
     ];
@@ -731,6 +735,8 @@ digraph StoryMap {
         mode="divine", time="unstated",
         note="Offstage in Book 1 Ch. 16, when Iris turns the goddesses back before they reach the field, and in Ch. 21, when Hera returns to summon Iris and Apollo (IL15-01–IL15-03)."
     ];
+    // Ch. 28: Hermes takes this edge after leaving Priam in Achilles's yard
+    // (Iliad XXIV, lines 2316–2318). His departure is offstage.
     achaean_camp -> olympus [
         label="Thetis rises from the sea by the Achaean ships and goes to Zeus on Olympus\nto plead for Achilles (Iliad I, lines 124–132)",
         mode="divine", time="unstated",
@@ -738,17 +744,23 @@ digraph StoryMap {
     ];
     // In Book 1 Ch. 24 the gods descend to the camp and field on these
     // two edges (IL20-01–IL20-02); Achilles hears Athena from the camp.
+    // Ch. 28: Thetis brings Zeus's ransom command; Hermes returns before
+    // dawn to wake Priam (IL24-03, IL24-12).
     olympus -> achaean_camp [
         label="Hephaestus makes new armour for Achilles on Olympus; Thetis brings it to him at\ndawn (Iliad XVIII, lines 1776–1814; XIX, lines 1820–1826)",
         mode="divine", time="unstated",
         note="On the night before Battle Day 1 Zeus sends the lying Dream to Agamemnon; at dawn Hera sends Athena to turn the army back from the ships (IL02-01, IL02-05; Book 1 Ch. 11, mediated through Briseis's POV). In Ch. 22 Hera sends Iris to Achilles (IL18-03). In Ch. 23 Briseis sees Thetis arrive at the Myrmidon yard with the armour; Athena's later arrival at Zeus's order is mediated by what Briseis senses (IL19-01, IL19-07)."
     ];
     // Ch. 26: Athena descends before bringing Hector to a stand (IL22-03).
+    // Ch. 28: Iris brings Zeus's message to Priam; Hermes descends to the
+    // plain to meet the chariot and waggon at the river (IL24-04, IL24-07).
     olympus -> troy [
         label="Athena descends to the field before Troy to break the truce; later Hera and\nAthena come to help the Achaeans against Ares (IL04-01–IL04-02; IL05-10)",
         mode="divine", time="unstated",
         note="Battle Day 1, Book 1 Ch. 13: Achilles sees the first descent as a sign; the second reaches him by Diomedes's account. Later Athena descends to meet Apollo at Zeus's oak on the plain (IL07-02; Book 1 Ch. 15), mediated by Helenus's report and the two vultures Helen sees. In Ch. 22 she descends to encourage Menelaus in the guise of Phoenix (IL17-07), outside Achilles's sight."
     ];
+    // At the Ch. 28–29 handoff Hermes leaves the Trojans at the Xanthus ford
+    // and returns to Olympus (Iliad XXIV, line 2344).
     troy -> olympus [
         label="Iris takes the wounded Aphrodite to Olympus; later the wounded Ares goes to\nOlympus, and Hera and Athena return (IL05-07; IL05-10)",
         mode="divine", time="unstated",
