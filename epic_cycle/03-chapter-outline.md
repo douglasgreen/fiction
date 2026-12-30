@@ -356,20 +356,21 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, morning.
 - **POV character:** Helen
-- **Graph route:** `troy`
+- **Graph route:** `troy` (Helen's room → gate tower → Alexandrus's chamber; the oath, duel, and reports between the field and gate are local to `troy`).
 - **Chapter objective:** Helen wants to see the men who have come to take her back and to know what they will do; later she wants to avoid Aphrodite's summons to Paris.
 - **Core beats:**
-  1. Alexandrus challenges the bravest Achaean but retreats at the sight of Menelaus; Hector rebukes Paris; Paris proposes single combat for Helen and her wealth and a covenant of peace (IL03-01–IL03-02). The oath is sworn over two lambs and wine: if Paris wins he keeps Helen and her wealth; if Menelaus wins the Trojans restore Helen and her wealth and pay a fine (IL03-07).
-  2. Helen in her room weaving a purple web embroidered with the battles of Trojans and Achaeans; Iris, in the likeness of Helen's sister-in-law Laodice, wife of Helicaon son of Antenor, calls her to the wall; Helen goes to the Scaean gates with Aethrae and Clymene (IL03-04).
-  3. Priam and the elders sit by the Scaean gates; Priam tells Helen that the gods, not she, are to blame; Helen names Agamemnon, Odysseus, Aias, and Idomeneus; she looks for Castor and Polydeuces and cannot see them (IL03-05; Q-010). Antenor recalls hosting Menelaus and Odysseus on their embassy for Helen (IL03-06).
-  4. Duel: Menelaus's spear pierces Paris's shield and cuirass; his sword shatters; he drags Paris by the helmet strap; Aphrodite breaks the strap and carries Paris to his bedchamber (IL03-08).
-  5. Agamemnon demands Helen and the fine before the armies; the Achaeans applaud (IL03-10).
-  6. Aphrodite, disguised as an old wool-worker, summons Helen; Helen rebukes the goddess; Aphrodite threatens; Helen goes to Paris; Paris recalls sailing away with her and lying with her on the island of Cranae; Helen despises him (IL03-09).
+  1. Helen works on a purple linen web embroidered with the battles of Trojans and Achaeans. Iris, in the likeness of Helen's sister-in-law Laodice, wife of Helicaon son of Antenor, calls her to the wall. Helen leaves the web on its frame and goes to the Scaean gates with Aethrae and Clymene (IL03-04).
+  2. At the tower, Idaeus reports that Alexandrus challenged the bravest Achaean but retreated at the sight of Menelaus. Hector rebuked him; Alexandrus proposed single combat for Helen and her wealth and a covenant of peace (IL03-01–IL03-02).
+  3. Priam tells Helen that the gods, not she, are to blame. She names Agamemnon, Odysseus, Aias son of Telamon, and Idomeneus; Antenor recalls hosting Menelaus and Odysseus on their embassy. Helen looks in vain for Castor and Polydeuces (IL03-05–IL03-06; Q-010).
+  4. Priam and Antenor ride out for the oath. Over two lambs and wine, the armies swear that if Paris wins he keeps Helen and her wealth; if Menelaus wins, the Trojans restore Helen and her wealth and pay a fine. Priam returns rather than watch his son fight. Menelaus pierces Paris's shield and cuirass; his sword shatters; he drags Paris by the helmet until Aphrodite breaks the strap and carries Paris to his chamber (IL03-07–IL03-08).
+  5. Aphrodite, disguised as an old wool-worker, summons Helen. Helen recognizes and rebukes her; Aphrodite threatens her. Helen goes to Paris, who recalls sailing away with her and lying with her on Cranae. Helen despises him (IL03-09).
+  6. Aethrae brings word to the chamber that Agamemnon declared Menelaus the victor and demanded Helen, the treasures, and the fine. The Achaeans applauded; neither army has left the field (IL03-10).
 - **Chapter turn / outcome:** The duel that might have ended the war is broken by a goddess; Helen is set beside the man who brought her to Troy while both armies remain on the field.
 - **Continuity & rule links:** IL03-01–IL03-10; T23.07; C-005; Q-010; W-001; W-010.
-- **Divine mediation:** Aphrodite appears directly to Helen (IL03-09); the gods' council is not staged.
+- **Divine mediation:** Helen takes Iris for Laodice. She sees the helmet give way and Paris vanish at a distance, and learns where Aphrodite has taken him when she recognizes the goddess by her familiar warmth (IL03-08–IL03-09).
 - **Setups / payoffs:** Pays off SP-01; seeds SP-04 (Helen's web).
-- **Canon basis / invented:** T23.07; IL03-01–IL03-10. `Invented (Gap)`: Helen's private thoughts, the physical detail of the walls and chamber.
+- **Canon basis / invented:** T23.07; IL03-01–IL03-10. `Invented (Gap)`: the unfinished figure on the web, Helen's private thoughts and exchanges, the sightline from the tower, and the accounts that reach Helen through Idaeus and Aethrae.
+- **Draft:** [Chapter 12 — At the Scaean Gates](chapters/book-1/chapter-12.md), 3,087 words. Helen is with Alexandrus when she learns that the armies are still waiting for Troy to answer Agamemnon's demand.
 
 #### Chapter 13 — The Wound of a God
 
@@ -377,6 +378,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, afternoon.
 - **POV character:** Achilles
 - **Graph route:** `achaean_camp`
+- **Handoff from Ch. 12:** Menelaus has been declared the victor, Helen has not been surrendered, and both armies remain on the field under the oath.
 - **Chapter objective:** Achilles wants to know whether the Achaeans can win without him.
 - **Core beats:**
   1. The truce breaks: Athena, in the guise of Laodocus, persuades Pandarus to shoot Menelaus; Athena turns the arrow aside; it grazes him; Agamemnon fears for him; Machaon son of Asclepius draws out the arrow and applies drugs that Cheiron had given Asclepius (IL04-01–IL04-04). The battle joins.
