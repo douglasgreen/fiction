@@ -278,6 +278,10 @@ digraph StoryMap {
     // washing troughs, wall circuit and Andromache's house are all within troy.
     // Athena descends on the existing divine edge (IL22-03); the weighing stays
     // offstage. The chase, chariot pickup and start of the return add no edges.
+    // Step 4, Book 1 Ch. 27: Briseis stays within achaean_camp. Meriones and
+    // the woodcutters make the offstage round trip to Ida with pack mules
+    // (IL23-03; two new edges, 50 nodes / 110 directed edges). The winds'
+    // summons stays offstage; their arrival is felt at the ships.
     // Place set after P10: 48 nodes = P01's 27 + P02's 9 (achaean_camp, chryse,
     // olympus, lycia, phthia, pylos, thebe_placia, salamis, thrace) + P03's 1 (chalkis)
     // + P10's 11 (ismarus, lotus_eaters, cyclopes, aeolus, laestrygonians, underworld,
@@ -691,6 +695,16 @@ digraph StoryMap {
         label="Priam returns with Hector's body at dawn; Cassandra sees him first from Pergamus\n(Iliad XXIV, lines 2342–2358)",
         mode="chariot", time="unstated",
         note="Also used on Battle Day 2: the Achaean chariots go out at dawn; Diomedes leads the sortie after the eagle omen (IL08-01, IL08-05; Book 1 Ch. 16). On Battle Day 3 the teams follow the footmen to the trench, where they are held ready (Iliad XI, line 1040; Book 1 Ch. 19). Deiphobus and Hector are carried to chariots behind the fighting, then driven towards Troy; Hector is taken as far as the Xanthus ford on the plain (IL13-04, IL14-04; Book 1 Ch. 20). Automedon drives Patroclus in pursuit of the Trojans across the trench and to the city wall (IL16-06–IL16-10; Book 1 Ch. 21)."
+    ];
+    achaean_camp -> mount_ida [
+        label="Agamemnon sends Meriones with men and mules to cut wood for Patroclus's pyre\n(Iliad XXIII, line 2132; IL23-03)",
+        mode="foot with pack mules", time="unstated",
+        note="Offstage in Book 1 Ch. 27. The party sets out at dawn with axes and ropes."
+    ];
+    mount_ida -> achaean_camp [
+        label="Meriones and the woodcutters bring Ida oak to the shore for the pyre\n(Iliad XXIII, line 2132; IL23-03)",
+        mode="foot with pack mules", time="unstated",
+        note="Men and mules carry the split wood down through the brush and across the plain. They arrive the same day, before the procession; Briseis sees the loads and hears where they came from."
     ];
     olympus -> mount_ida [
         label="Zeus seats himself on Mount Ida (Gargarus) to watch the battle\n(Iliad VIII, line 784; XI, lines 1058–1060)",
