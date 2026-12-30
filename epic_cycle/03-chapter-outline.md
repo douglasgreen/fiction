@@ -997,9 +997,10 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 #### Chapter 1 — The Amazon
 
 - **Target words:** 3,000
-- **Timeline stamp:** Tenth year of the war — the day after Hector's burial; days unstated (T24.01).
+- **Timeline stamp:** Tenth year of the war — dawn after Hector's burial → before the following dawn. The exact placement after the burial is `Invented (Gap)`; the sources give the sequence (T23.32–T24.02).
 - **POV character:** Hecuba
-- **Graph route:** `troy` *(Penthesileia comes from off-map Thermodon; no map node)*
+- **Graph route:** Within `troy`: Priam's palace → Scaean gates → palace, on foot. Penthesileia and her riders enter at the Scaean gates on Priam's order; their journey from off-map Thermodon is unstaged, with duration and itinerary unspecified.
+- **Handoff from Book 1:** The burial truce expires as Book 1 Ch. 30 ends at dawn. Hector's barrow is outside the gates; Achilles remains alive at the ships. Hecuba's household is inside Troy when this chapter opens.
 - **Chapter objective:** Hecuba wants to hold her household together after Hector's burial; when the Amazon comes, she wants to know whether Priam is right to hope again.
 - **Core beats:**
   1. Troy after Hector's burial: the Trojans stay in Priam's city, afraid before Achilles; they remember all he has killed, how he slew Hector and dragged his body round Troy (FT01-02; AET-12 is the boundary from the *Iliad*). Hecuba in the palace with Andromache, Cassandra, and Polyxena.
@@ -1008,10 +1009,11 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   4. Andromache, Eetion's daughter, hears her vaunt and silently laments: Hector was mightier than she and yet was slain; Penthesileia has no strength to match Achilles (FT01-03).
   5. Cassandra warns the hall against the new hope (CYP-09; the pattern of FT12-10). At Pallas's prompting, a deceitful dream stood over Penthesileia in the likeness of her father Ares, kindling her to meet fleet-footed Achilles, so that she should become a curse to Troy and to herself (FT01-04); Penthesileia tells the dream, and Cassandra reads it.
 - **Chapter turn / outcome:** The palace receives the Amazon as a daughter and a deliverer; Hecuba sees that the city's hope rests on a dream.
-- **Continuity & rule links:** T24.01; AET-02, AET-12; FT01-02–FT01-04; W-001, W-003, W-006; `troy`; charter Book 2 anchor Hecuba; C-046 (Hecuba's father Dymas) not touched.
+- **Continuity & rule links:** T23.32–T24.01; IL21-02, IL22-05–IL22-07, IL24-06, IL24-14; AET-02, AET-12; FT01-02–FT01-04; W-001, W-003, W-006, W-007, W-010; `troy`; charter Book 2 anchor Hecuba; C-046 (Hecuba's father Dymas) not touched.
 - **Setups / payoffs:** Seeds SP-01 (the boast and Athena's dream); opens Book 2 from the end of Book 1 (Hector buried, Troy afraid).
 - **Divine mediation:** Athena's deceitful dream is mediated through Penthesileia's telling and Cassandra's reading; no scene on Olympus.
-- **Canon basis / invented:** T24.01; AET-02, AET-12; FT01-02–FT01-04. `Invented (Gap)`: the palace mourning scenes, Hecuba's conversations with Andromache and Cassandra, the staging of the feast, and the manner of Penthesileia's telling of the dream.
+- **Canon basis / invented:** T24.01; AET-02, AET-12; FT01-02–FT01-04. `Invented (Gap)`: Andromache's plan to visit the barrow, the welcome at the gate and the lodging of the Amazons, Penthesileia's private account of Hippolyte to Hecuba, the bay's coat colour, the silver bowls and armlet given at the feast and taken upstairs by Clonie, and the predawn telling and reading of the dream.
+- **Draft:** [Chapter 1 — The Amazon](chapters/book-2/chapter-01.md), 3,038 words. Penthesileia is preparing to ride out at first light. Priam intends to pray to Zeus once he can see Ida; Cassandra has warned the hall and the gates have yet to open for battle.
 
 #### Chapter 2 — The Eagle and the Dove
 
@@ -1019,6 +1021,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — next dawn → the Amazon's battle day (T24.02).
 - **POV character:** Cassandra
 - **Graph route:** `troy`
+- **Handoff from Ch. 1:** Cassandra has heard Penthesileia recount the dream and urged Priam to ask Zeus for a sign before sending men out. The Amazons have slept at the palace; Penthesileia has yet to arm and ride out.
 - **Chapter objective:** Cassandra wants to read the omens of the day and to make someone listen before the Amazon leads the city out.
 - **Core beats:**
   1. Dawn: Penthesileia arms in the gifts of Ares: golden greaves, a rainbow-radiant corslet, a brand in an ivory and silver sheath, a shield like the young moon, and a helmet streaming with golden hair; she takes two javelins and a huge double-edged halberd that Eris gave to Ares' child; she rides a swift horse, the gift of Oreithyia, bride of the North Wind (FT01-05).
