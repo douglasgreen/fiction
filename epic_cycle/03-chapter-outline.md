@@ -213,7 +213,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Continuity & rule links:** C-006 (the Chorus of Chalcis's catalogue is not canon for the order of battle; it may appear only as background song), Q-024 (Agamemnon's boast is the canonical cause), T14, T15.01–T15.07; `aulis`, `scyros`, `argos`, `phthia`; W-001, W-010.
 - **Setups / payoffs:** Seeds SP-03.
 - **Canon basis / invented:** T14–T15.07; CYP-25–CYP-27; IL19-08; IA-08–IA-39. `Invented (Gap)`: the herald's departure from Aulis, the parting on Scyros and Deidameia's brief custody of the Pelian spear, Patroclus's report of the hunt, Achilles's limited view of the interception, and the private disclosure outside the dwelling while Iphigeneia is inside with Orestes.
-- **Draft:** [Chapter 4 — The Borrowed Bridegroom](chapters/book-1/chapter-04.md), 3,010 words. Achilles goes to find men to watch the dwelling while Clytemnestra stays to confront Agamemnon. Iphigeneia still believes in the marriage when Chapter 5 opens later the same day.
+- **Draft:** [Chapter 4 — The Borrowed Bridegroom](chapters/book-1/chapter-04.md), 3,010 words. Achilles goes to find men to watch the dwelling while Clytemnestra stays to confront Agamemnon. Iphigeneia still believes in the marriage when Achilles leaves.
 
 #### Chapter 5 — The Stag on the Altar
 
@@ -231,8 +231,9 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   6. Calchas declares that Artemis has brought the stag, prefers it to the virgin, and grants a fair sail and the attack on Troy; the army prepares to sail (IA-64–IA-67; T15.12–T15.13). Achilles hears Agamemnon say that Iphigeneia has companionship with the gods. Under CYP-28, Artemis has taken her to the Tauri and made her immortal (T15.14); Achilles does not see this and it is not staged in his POV.
 - **Chapter turn / outcome:** Iphigeneia is spared by the goddess, the fleet is released, and Achilles has sworn to a rescue the goddess has already performed.
 - **Continuity & rule links:** C-045, Q-006, Q-024; W-001, W-002; `aulis`; CYP-28; IA-60–IA-67.
-- **Setups / payoffs:** Pays off SP-03.
-- **Canon basis / invented:** T15.08–T15.14; CYP-27–CYP-28; IA-41–IA-67. `Invented (Gap)`: Achilles's sensory experience at the altar, the exact timing of the blow, and private reactions.
+- **Setups / payoffs:** Pays off SP-03. The water from home and the lock of hair are recognition tokens for Book 3 Ch. 17 (IT01-32).
+- **Canon basis / invented:** T15.08–T15.14; CYP-27–CYP-28; IA-41–IA-67; IT01-32. `Invented (Gap)`: the veteran Myrmidon's refusal to guard the dwelling, the handoffs of the water and lock of hair, the placement and recovery of Achilles's arms, and Achilles's perception of the blow and its aftermath.
+- **Draft:** [Chapter 5 — The Stag on the Altar](chapters/book-1/chapter-05.md), 2,980 words. Achilles hears Agamemnon tell Clytemnestra that Iphigeneia is with the gods, then boards his ship as the fleet casts off. Chapter 6 takes up the voyage to Tenedos.
 
 #### Chapter 6 — The Landing
 
@@ -2045,7 +2046,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Core beats:**
   1. Brought bound to the temple, Orestes is questioned by the priestess. He says he is from Argos, that Troy has fallen, that Helen is in Sparta with Menelaus, that Calchas is dead, that Odysseus is alive but not yet home, and that Agamemnon was killed by his own wife (IT01-17–IT01-21).
   2. Iphigeneia, eldest daughter of Agamemnon and Clytemnestra, has been Artemis's priestess among the Tauri since Artemis substituted a stag at Aulis (CYP-28; IT01-01–IT01-04; C-045). She has a tablet she wants carried to Orestes and gives it to Pylades. She dictates: "To Orestes, Agamemnon's son, she that was slain at Aulis yet lives, Iphigeneia." On hearing the name Orestes she demands proof (IT01-28–IT01-31).
-  3. Orestes gives the tokens: the story of the Golden Lamb that Electra wove, the lustral water their mother gave at Aulis, her hair sent as a dying gift, and Pelops's ancient spear (IT01-32; Q-006). Brother and sister embrace. Orestes tells her of the trial at Athens, the equal votes, the Furies who accepted and those who did not, and the second oracle (IT01-32–IT01-37).
+  3. Orestes gives the tokens: the story of the Golden Lamb that Electra wove, the water their mother brought from home to Aulis, Iphigeneia's lock of hair given to Clytemnestra as a parting gift (both staged in Book 1 Ch. 5), and Pelops's ancient spear (IT01-32; Q-006). Brother and sister embrace. Orestes tells her of the trial at Athens, the equal votes, the Furies who accepted and those who did not, and the second oracle (IT01-32–IT01-37).
   4. Iphigeneia forms the plan: she tells Thoas that Orestes is a matricide and that both he and the image need purification in the sea. She carries the image out of the temple; Orestes and Pylades follow bound; the Greek crew waits at the shore (IT01-39–IT01-46; IT01-50).
   5. Taurians pursue and fight the Greek crew; Orestes and Pylades drive them back; a squall drives the ship back; Thoas orders the pursuit (IT01-50–IT01-55).
   6. Athena appears in blasting light and thunder and stops Thoas. She commands the image to be established at Halae in Attica with the Artemis Tauropole festival, assigns Iphigeneia as Key-bearer at Brauron, frees the captive Greek women, and sends north winds to carry Orestes to Athens (IT01-56–IT01-61). Under C-045 and CYP-28, Iphigeneia remains the immortal maiden of Aulis; the play's word of mortal death and burial at Brauron is a Tier 3 variant and is not staged. Thoas yields. Orestes returns to Mycenae and to his father's house (C-040; T58.13–T58.14).
