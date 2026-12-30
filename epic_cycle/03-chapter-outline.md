@@ -508,19 +508,22 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, dawn → midday.
 - **POV character:** Briseis
-- **Graph route:** `achaean_camp`
+- **Graph route:** `achaean_camp` (Odysseus's ship → Agamemnon's compound and lane → Nestor's hut → assembly ground → Eurypylus's tent → compound lane, on foot). Offstage: the Achaeans go `achaean_camp` → [foot/chariot, time unstated] → `troy` at dawn; the wounded and the field reports return on the reverse foot/chariot edges by midday. Zeus comes `olympus` → [divine, time unstated] → `mount_ida`; Iris takes the message `mount_ida` → [divine, time unstated; Step 4 edge] → `troy`.
 - **Handoff from Ch. 18:** The raiders have returned with Rhesus's horses, and the Trojans are preparing to fight again. Briseis still belongs to Agamemnon's household; she was last with the wounded by Odysseus's ship.
 - **Chapter objective:** Briseis wants to tend the wounded and to know whether the Achaean camp will fall.
 - **Core beats:**
   1. Dawn; Agamemnon arms and leads (IL11-01); his breastplate was a guest-gift from Cinyras of Cyprus (IL11-01).
-  2. Agamemnon's aristeia (IL11-02): he kills Bienor, Oileus, Isus and Antiphus (sons of Priam), Pisander and Hippolochus (sons of Antimachus), Iphidamas and Coon (sons of Antenor). Coon wounds Agamemnon in the arm; Agamemnon kills Coon and withdraws (IL11-04).
-  3. Hector advances (Zeus sends Iris to tell him to hold back until Agamemnon is wounded, then to slay until the ships and nightfall, IL11-03). Diomedes and Odysseus fight; Paris wounds Diomedes in the foot; Odysseus kills Deiopites, Thoon, Ennomus, and Chersidamas; wounds Charops; is wounded in the side by Socus; kills Socus; Menelaus and Aias rescue him (IL11-05).
-  4. Paris wounds Machaon in the shoulder; Idomeneus tells Nestor to carry Machaon to the ships; Nestor does so (IL11-06). Aias holds the line; Eurypylus son of Euaemon helps; Paris wounds Eurypylus in the thigh; Aias retreats (IL11-07).
-  5. Achilles sends Patroclus to ask who was wounded (IL11-08); Nestor recalls his youth and how Menoetius charged Patroclus to counsel Achilles (IL11-09); Hecamede mixes Pramnian wine with grated cheese and barley-meal in Nestor's four-handled cup (IL11-10). Nestor advises Patroclus to ask Achilles to send him, or to send him in Achilles's armour.
-  6. Patroclus meets the wounded Eurypylus and treats his wound with a herb Cheiron had shown Achilles (IL11-08, IL11-11). Briseis's witness (`Invented (Gap)`): from the edge of Agamemnon's compound she sees the king brought back wounded, the wounded leaders carried to the ships, Machaon's treatment, and Patroclus going by toward Nestor's hut.
+  2. Agamemnon kills Bienor, Oileus, Isus and Antiphus (sons of Priam), and Pisander and Hippolochus (sons of Antimachus). Offstage, Zeus sends Iris to tell Hector to hold back until Agamemnon is wounded. Agamemnon kills Iphidamas and Coon (sons of Antenor); Coon wounds him in the arm before he dies, and Agamemnon withdraws (IL11-02–IL11-04).
+  3. Hector advances. Diomedes and Odysseus fight; Alexandrus wounds Diomedes in the foot. Odysseus covers Diomedes while he draws out the arrow, wounds Deiopites and Charops, kills Thoon, Ennomus and Chersidamas, and kills Socus after Socus wounds him in the side. Menelaus and Aias rescue Odysseus (IL11-05).
+  4. Alexandrus wounds Machaon in the shoulder; Idomeneus tells Nestor to carry him to the ships; Nestor does so (IL11-06). Aias holds the line; Eurypylus son of Euaemon helps; Alexandrus wounds Eurypylus in the thigh. Aias falls back to his men and turns to hold the Trojans off again (IL11-07).
+  5. Achilles sends Patroclus to ask who was wounded (IL11-08). Hecamede mixes Pramnian wine with grated goat's cheese and barley-meal in Nestor's four-handled cup (IL11-10). Nestor recalls his youth and how Menoetius charged Patroclus to counsel Achilles (IL11-09). He advises Patroclus to persuade Achilles to fight or ask to lead the Myrmidons in Achilles's armour.
+  6. Going back along the ships, Patroclus meets the wounded Eurypylus and takes him to his tent to treat him with the herb Cheiron taught Achilles to use (IL11-08, IL11-11). Patroclus stays with him instead of continuing to Achilles.
 - **Chapter turn / outcome:** The Achaean leaders are falling; Patroclus is drawn toward the battle, and Achilles's refusal is about to bring disaster on the whole camp.
-- **Continuity & rule links:** IL11-01–IL11-11; T23.15–T23.16; W-005; W-011.
-- **Canon basis / invented:** T23.15–T23.16; IL11-01–IL11-11. `Invented (Gap)`: Briseis's service among the wounded and her movements at the edge of the compound.
+- **Continuity & rule links:** IL11-01–IL11-11; T23.15–T23.16; W-001, W-005, W-011. Rhesus's white team stays at Diomedes's manger; the team with one white heel is Aeneas's. No armour changes hands.
+- **POV mediation:** Briseis sees the wounded leaders come in. Runners, Sthenelus, Agamemnon's driver and Menelaus relay the fighting; the driver reports Hector's claim of Zeus's favour without giving Briseis knowledge of Iris's message. The linen errand puts Briseis in Nestor's hut to hear the counsel; she accompanies Patroclus to Eurypylus's tent.
+- **Setups / payoffs:** Demonstrates SP-06 through Patroclus's care of Eurypylus and Briseis's memory of the promise of Phthia. Nestor's suggestion sets up the loan of the armour in Ch. 21.
+- **Canon basis / invented:** T23.15–T23.16; IL11-01–IL11-11. `Invented (Gap)`: Briseis and the other captive take up duty at the lane junction; the field reports, first cloth for Agamemnon, the linen errand, and Briseis's part in the two treatments.
+- **Draft:** [Chapter 19 — The Wounded Camp](chapters/book-1/chapter-19.md), 3,022 words. By midday Briseis is back with the other captive at the compound lane. Patroclus is still with Eurypylus and has not brought Nestor's counsel to Achilles; the gates are still intact.
 
 #### Chapter 20 — The Broken Wall
 
@@ -528,6 +531,7 @@ Battle Day labels count days of fighting. The burial truce and wall-building in 
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, midday → afternoon.
 - **POV character:** Briseis
 - **Graph route:** `achaean_camp` *(Trojans: `troy` → [foot, time unstated] → `achaean_camp`)*
+- **Handoff from Ch. 19:** Briseis and the other captive are at the lane junction outside Agamemnon's compound, where the wounded have been coming in. Patroclus remains with Eurypylus. The gate is still standing, but footmen and chariots crowd the opening.
 - **Chapter objective:** Briseis wants to survive the Trojan assault and to keep the women in her care from panic.
 - **Core beats:**
   1. Trojans breach the Achaean wall: Polydamas advises leaving the horses by the trench and crossing on foot; Hector agrees; five companies (IL12-02). Asius attacks the gates; Polypoetes and Leontes defend (IL12-03). An eagle with a live serpent is seen on the left; Polydamas advises retreat; Hector rejects the omen (IL12-04). Sarpedon and Glaucus attack; Sarpedon tears down the battlement; Teucer wounds Glaucus in the shoulder (IL12-05). Hector lifts a huge stone, breaks the double gates, and leaps inside; the Trojans pour in; the Danaans flee toward the ships (IL12-06). Briseis sees the fighting reach the ships and the wounded streaming back.
