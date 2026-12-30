@@ -1041,7 +1041,8 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — same day, afternoon → the burial at dawn (T24.03, T25.01, T24.04).
 - **POV character:** Hecuba
-- **Graph route:** `troy`
+- **Graph route:** Within `troy`: Scaean tower → gate → Priam's hall → pyre and graves outside the wall → Laomedon's tower, on foot. Idaeus goes from the Scaean gate to the Atreidae on the plain and back; the Achaeans return to their tents by the existing `troy` → [foot, time unstated] → `achaean_camp` edge. Their feast is offstage.
+- **Handoff from Ch. 2:** Hecuba joins Cassandra on the Scaean tower as Penthesileia raises her first javelin. All twelve companions are dead; the bay has just turned away from the road to the gates.
 - **Chapter objective:** Hecuba wants Penthesileia to come back alive; when the body is brought, she wants to bury her like a daughter and keep the house from despair.
 - **Core beats:**
   1. Penthesileia's first lance shatters on Achilles's Hephaestus-made shield; her second strikes Aias's silver greave and is foiled, for fate had ordered that no foe's blade should taste Aias's blood; Achilles taunts her; as she thinks of ransom or supplication, he spears her above the right breast, then drives his spear through her horse and through her; steed and rider die together (FT01-09).
@@ -1050,10 +1051,11 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   4. At a herald's request from Priam, the Atreid kings give Penthesileia's body and armour to the Trojans; they burn her on a high pyre outside the city wall with costly treasures, gather her bones into a casket, and bury her on an outstanding tower beside the bones of Laomedon; the Amazons are buried in the plain (FT01-12; AET-02).
   5. The Greeks bury Podarces apart in a mound, thrust Thersites's corpse into a separate pit, and feast in Agamemnon's tent until dawn (FT01-12).
 - **Chapter turn / outcome:** Troy's new defender is buried beside Laomedon; the Achaeans feast. The city's hope is a tomb again.
-- **Continuity & rule links:** T24.03, T25.01, T24.04 (R3 order: T24.04 follows T25.01); AET-02, AET-03; FT01-09–FT01-12; W-001, W-002, W-005, W-006; C-027 (Thersites is slain here, before Memnon arrives).
-- **Setups / payoffs:** Pays off SP-01.
-- **Divine mediation:** Aphrodite's grace on the dead Amazon, Ares's aborted descent, and Zeus's thunder reach Hecuba only as the beauty of the body, the thunder over Ida, and the report of the field.
-- **Canon basis / invented:** T24.03, T25.01, T24.04; AET-02, AET-03; FT01-09–FT01-12. `Invented (Gap)`: Hecuba's reception of the body, the funeral arrangements in Troy, and the palace's grief.
+- **Continuity & rule links:** T24.03, T25.01, T24.04 (R3 order: T24.04 follows T25.01); AET-02, AET-03; FT01-09–FT01-12; W-001, W-002, W-005, W-006, W-010; C-027 (Thersites is slain here, before Memnon arrives). Priam's two silver bowls and gold armlet from Ch. 1 go on the pyre; the casket of bones stays in Laomedon's tower.
+- **Setups / payoffs:** Pays off SP-01. The dream ends at the duel, and the gifts Priam gave when he welcomed Penthesileia as a daughter become her funeral offerings.
+- **Divine mediation:** Hecuba sees lightning over Ida and hears Cassandra name Ares and Zeus. Hecuba sees Aphrodite's grace in the beauty of the body and learns of Achilles's remorse and imagined marriage through Idaeus's report.
+- **Canon basis / invented:** T24.03, T25.01, T24.04; AET-02, AET-03; FT01-09–FT01-12. `Invented (Gap)`: Hecuba's vantage and field reports, Idaeus as Priam's herald and witness to the Achaean quarrel, the laying-out with Polyxena, the return of the horse and axe, the guest-gifts on the pyre, and Hecuba and Priam laying the casket beside Laomedon at dawn.
+- **Draft:** [Chapter 3 — The Death of Penthesileia](chapters/book-2/chapter-03.md), 3,027 words. Hecuba and Priam descend from Laomedon's tower at dawn after the burial. Achilles remains alive; Ch. 4 resumes days later with Cassandra hearing of his purification before Memnon's reception.
 
 #### Chapter 4 — The Cup of Dardanus
 
