@@ -240,16 +240,17 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Target words:** 2,900
 - **Timeline stamp:** Pre-war, Year 10 → War Year 1: the fleet sails from Aulis to Tenedos, then attempts to land at Ilium.
 - **POV character:** Achilles
-- **Graph route:** `aulis` → [ship, time unstated] → `tenedos` → [ship, time unstated] → `troy` *(Philoctetes's removal is `tenedos` → [ship, time unstated] → `lemnos`, not Achilles's route)*
+- **Graph route:** `aulis` → [ship, time unstated] → `tenedos` → [ship, time unstated] → `troy`. The beachhead, embassy, assault, and first raids are local to `troy`. Philoctetes leaves by a separate ship along `tenedos` → [ship, time unstated] → `lemnos`; his arrival is offstage.
 - **Chapter objective:** Achilles wants to land at Troy and take the city; when Troy holds, he wants to keep the host from sailing home.
 - **Core beats:**
-  1. The fleet sails to Tenedos; while feasting, Philoctetes is bitten by a snake and left in Lemnos because of the stench of his sore; Achilles quarrels with Agamemnon because he is invited late (T16; CYP-30; C-026).
-  2. The Greeks try to land at Ilium; the Trojans prevent them; Protesilaus is killed by Hector (CYP-31; C-021; his wife Polydora is daughter of Meleager, CYP-32); Achilles kills Cycnus son of Poseidon and drives the Trojans back (CYP-33; T17).
-  3. The Greeks recover their dead and send envoys demanding Helen and her treasure; the Trojans refuse (CYP-34; T18).
-  4. The Greeks assault the city and lay waste the country and the cities round about (CYP-34). The siege and the raids begin.
+  1. At Tenedos, Achilles quarrels with Agamemnon over the late invitation to the feast. Philoctetes is bitten by a snake during the feast; Agamemnon orders him left on Lemnos because of the stench of his sore. Medon takes command of his seven ships (T16; CYP-30; C-026; IL02-09).
+  2. The Trojans bar the landing. Protesilaus is first ashore and is killed by Hector (CYP-31–CYP-32; C-021). Achilles kills Cycnus son of Poseidon and drives the Trojans back (CYP-33; T17).
+  3. The Greeks recover their dead. Achilles helps Podarces carry Protesilaus, whose wife Polydora, daughter of Meleager, is waiting in Phylace. Menelaus and Odysseus demand Helen and her treasure; Antenor receives them, but the Trojans refuse. Achilles learns the outcome from Odysseus (CYP-32, CYP-34; T18; IL02-09, IL03-06).
+  4. The Greeks assault the city and are driven back. Achilles keeps men ashore by leading the first raids for provisions; the host lays waste the country and unnamed settlements round Troy (CYP-34; T18).
 - **Chapter turn / outcome:** The Greeks have landed, but Troy holds; the war becomes a siege and a war of raids, with the first Greek dead as the price of the beachhead.
-- **Continuity & rule links:** C-021 (Hector killed Protesilaus), C-026 (snakebite at Tenedos); W-005; `aulis`, `tenedos`, `lemnos`, `troy`.
-- **Canon basis / invented:** T16–T18; CYP-30–CYP-34; IL02-09. `Invented (Gap)`: the fighting details of the landing, dialogue, and scenes at the ships.
+- **Continuity & rule links:** C-021 (Hector killed Protesilaus), C-026 (snakebite at Tenedos); W-004, W-005, W-010, W-011; `aulis`, `tenedos`, `lemnos`, `troy`. Philoctetes keeps his bow and quiver on the voyage to Lemnos; Achilles retains the Pelian spear; Cycnus's arms are brought to the Greek ships (later a prize, FT04-06).
+- **Canon basis / invented:** T16–T18; CYP-30–CYP-34; IL02-09, IL03-06. `Invented (Gap)`: the anchorage and feast staging, Machaon's attendance, the bow handoff and timing of Medon's appointment, Telephus pointing out the landing place, the fighting and recovery of the dead, Odysseus's report to Achilles, and the first raids for grain.
+- **Draft:** [Chapter 6 — The Landing](chapters/book-1/chapter-06.md), 2,898 words. Troy still holds, and Achilles stores the raided grain on shore. Chapter 7 opens from Helen's POV in the besieged city, before the meeting with Achilles and the subsequent raids on Lyrnessus and Pedasus.
 
 #### Chapter 7 — The Face of the Cause
 
