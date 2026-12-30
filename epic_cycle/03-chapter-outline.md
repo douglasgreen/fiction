@@ -113,7 +113,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | 6 | Achilles | Pre-war Y10 → War Y1 | `aulis` → `tenedos` → `troy` | 2,900 | Landing; Protesilaus killed; Cycnus killed; envoys refused | |
 | 7 | Helen | War Y1 | `troy` | 3,000 | Achilles secretly meets Helen; raids widen to Pedasus and Lyrnessus; Troilus is killed | Setup: SP-05 |
 | 8 | Briseis | War Y1 → opening of War Y10 | `lyrnessus` → `achaean_camp` | 3,000 | Lyrnessus falls; Briseis becomes Achilles's prize; nine years of war pass | Setup: SP-06; plague handoff |
-| 9 | Achilles | Iliad Y10 — plague days 1–9; day 10 | `achaean_camp` | 3,000 | Quarrel; Briseis demanded; Achilles withdraws | Setup: SP-02; Plot Point 1 |
+| 9 | Achilles | Iliad Y10 — Chryses's appeal; plague days 1–9; day 10 | `achaean_camp` | 3,000 | Quarrel; Briseis demanded; Achilles withdraws | Setup: SP-02; Plot Point 1 |
 | 10 | Briseis | Iliad Y10 — day 10 → twelfth day, night | `achaean_camp` | 3,000 | Briseis taken; Chryseis returned; Thetis goes to ask Zeus | Payoff: SP-02; Setup: SP-09 |
 | 11 | Briseis | Iliad Y10 — night → Battle Day 1 dawn | `achaean_camp` | 3,000 | Lying dream; assembly; Thersites; the armies march out | |
 | 12 | Helen | Iliad Y10 — Battle Day 1, morning | `troy` | 3,100 | Duel; Helen at the wall; Aphrodite takes Helen to Paris | Payoff: SP-01; Setup: SP-04 |
@@ -293,20 +293,21 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 #### Chapter 9 — The Quarrel
 
 - **Target words:** 3,000
-- **Timeline stamp:** Iliad Y10 — plague days 1–9; day 10 (assembly).
+- **Timeline stamp:** Iliad Y10 — Chryses's appeal → plague days 1–9 → day 10 (assembly and afternoon).
 - **POV character:** Achilles
-- **Graph route:** `achaean_camp` *(Chryseis's voyage, offstage: `achaean_camp` → [ship, time unstated] → `chryse` and return)*
+- **Graph route:** `achaean_camp` *(strand → assembly by Odysseus's ships → Myrmidon huts, all within the camp)*. Achilles sees Odysseus's departure on the existing `achaean_camp` → [ship, time unstated] → `chryse` edge. The passage, rites, and `chryse` → [ship, time unstated] → `achaean_camp` return are offstage.
 - **Chapter objective:** Achilles wants to stop the plague that is killing the army; then he wants satisfaction from Agamemnon.
 - **Core beats:**
   1. Chryses, priest of Apollo at Chryse, comes to the ships to ransom his daughter Chryseis with Apollo's sceptre and suppliant's wreath; Agamemnon refuses, saying she shall grow old in his house at Argos; Chryses prays to Apollo (IL01-02–IL01-03).
   2. Apollo sends pestilence for nine days; on the tenth day Achilles calls the assembly (IL01-04).
   3. Calchas declares that Apollo is angry for his priest's sake and that Agamemnon must restore Chryseis without ransom and send a hecatomb to Chryse (IL01-05).
-  4. Agamemnon consents under necessity but demands another prize, threatens to take Aias's, Idomeneus's, or Achilles's prize, and says he loves Chryseis better than Clytemnestra (IL01-06). Achilles reproaches him; Agamemnon says he will take Briseis. The two quarrel; Athena, sent by Hera, restrains Achilles from drawing his sword, visible to him alone, and promises gifts three times as splendid (IL01-07). Achilles yields.
+  4. Agamemnon consents under necessity but demands another prize, threatens to take the prize of Achilles, Aias, or Odysseus, and says he loves Chryseis better than Clytemnestra (IL01-06). Achilles reproaches him; Agamemnon says he will take Briseis. The two quarrel; Athena, sent by Hera, restrains Achilles from drawing his sword, visible to him alone, and promises gifts three times as splendid (IL01-07). Achilles sheathes his sword and swears he will no longer fight for Agamemnon.
   5. Nestor counsels moderation (IL01-08). Agamemnon sends Chryseis to Chryse with Odysseus, twenty oarsmen, and a hecatomb; he sends Talthybius and Eurybates to take Briseis; Achilles withdraws from war (IL01-08; IL01-14). The chapter ends as the heralds walk toward Achilles's hut.
-- **Chapter turn / outcome:** Achilles loses his prize and withdraws from the war; the wrath begins. **Plot Point 1.**
-- **Continuity & rule links:** IL01-01–IL01-08, IL01-13–IL01-14; T23.01–T23.03; W-010, W-011; Q-004; `achaean_camp`, `chryse`.
+- **Chapter turn / outcome:** Agamemnon lays claim to Briseis, and Achilles withdraws from the war. **Plot Point 1.**
+- **Continuity & rule links:** IL01-01–IL01-08, IL01-13–IL01-14; T23.01–T23.03; W-001, W-010, W-011; Q-004; `achaean_camp`, `chryse`.
 - **Setups / payoffs:** Seeds SP-02.
-- **Canon basis / invented:** T23.01–T23.03; IL01-01–IL01-08, IL01-13–IL01-14. `Invented (Gap)`: Achilles's private thoughts and the physical staging of the assembly.
+- **Canon basis / invented:** T23.01–T23.03; IL01-01–IL01-08, IL01-13–IL01-14. `Invented (Gap)`: Achilles overhears Chryses's prayer, keeps watch over a sick man at Machaon's shelter, and helps the veteran Myrmidon from Aulis carry his son to the pyre. Patroclus retrieves the oath sceptre and brings it back to Achilles's hut. The assembly and shore departure are staged through Achilles's sight and hearing.
+- **Draft:** [Chapter 9 — The Quarrel](chapters/book-1/chapter-09.md), 3,028 words. Chryseis's ship has put out, and Achilles waits outside his hut as the heralds approach. Briseis is inside when the chapter closes.
 
 #### ACT II — THE WRATH (Chapters 10–22)
 
@@ -316,17 +317,18 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Timeline stamp:** Iliad Y10 — day 10 afternoon → the twelfth day after (night).
 - **POV character:** Briseis
 - **Graph route:** `achaean_camp` *(Briseis is moved from Achilles's compound to Agamemnon's compound within the camp; no map node changes)*
+- **Handoff from Ch. 9:** Odysseus and Chryseis are already on the water when the heralds reach Achilles's hut. Briseis learns what happened at Chryse through camp report.
 - **Chapter objective:** Briseis wants to survive being taken from Achilles's protection and to understand what will become of her.
 - **Core beats:**
   1. The camp in the plague's grip: the assembly's shouting, the smell of burning offerings, the women's rumours. Then Talthybius and Eurybates come to Achilles's hut; Patroclus hands her over (IL01-08).
   2. Briseis remembers Lyrnessus and Patroclus's promise (IL19-06; SP-06). She is led through the camp to Agamemnon's compound and given a place among his captive women; Agamemnon barely looks at her (`Invented (Gap)`).
-  3. Chryseis is sent to Chryse with Odysseus and a hecatomb; she is returned to Chryses and Apollo accepts the sacrifice; the plague lifts (T23.03–T23.04; IL01-10).
-  4. Achilles goes apart by the grey sea and weeps; Thetis hears him, comes with the Nereids, and he asks her to ask Zeus to honour him. She says Zeus went to the Ethiopians yesterday and will return to Olympus in twelve days, and then she will beseech him (IL01-09; IL01-11).
+  3. Achilles goes apart by the grey sea and weeps; Thetis hears him, comes with the Nereids, and he asks her to ask Zeus to honour him. She says Zeus went to the Ethiopians yesterday and will return to Olympus in twelve days, and then she will beseech him (IL01-09; IL01-11).
+  4. Word comes back to the camp that Odysseus has restored Chryseis to her father and offered the hecatomb at Chryse. Apollo accepts the sacrifice, and the plague lifts (T23.03–T23.04; IL01-10).
   5. Twelve days pass; Briseis hears Patroclus say that Thetis has gone to Olympus; the night before the battle falls (T23.05). Briseis watches the Achaean fires and wonders what Achilles's anger will cost.
 - **Chapter turn / outcome:** Briseis is Agamemnon's prize now, and Achilles's prayer has set the gods in motion; the camp sleeps before the battle, not knowing what will come.
 - **Continuity & rule links:** IL01-08–IL01-12, IL01-15, IL19-06; T23.03–T23.05; W-001, W-002, W-010.
 - **Setups / payoffs:** Pays off SP-02; seeds SP-09.
-- **Canon basis / invented:** T23.03–T23.05; IL01-08–IL01-12, IL01-15, IL19-06. `Invented (Gap)`: Briseis's movements inside the camp, her interactions with the captive women, and her distant view of Achilles on the shore. Divine mediation: Thetis appears to Achilles, not to Briseis; Briseis learns it through Patroclus's report.
+- **Canon basis / invented:** T23.03–T23.05; IL01-08–IL01-12, IL01-15, IL19-06. `Invented (Gap)`: Briseis's movements inside the camp, her interactions with the captive women, her distant view of Achilles on the shore, and how she hears about the voyage to Chryse. Divine mediation: Thetis appears to Achilles, not to Briseis; Briseis learns it through Patroclus's report.
 
 #### Chapter 11 — Nine Years Gone
 
