@@ -965,7 +965,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | 4 | Cassandra | Tenth year — days after the burial | `troy` | 3,000 | Achilles is purified on Lesbos; Memnon feasts in Troy; Polydamas advises returning Helen; Paris shouts him down | Setup: SP-02 |
 | 5 | Hecuba | Tenth year — the battle day after the feast | `troy` | 3,100 | Memnon kills Antilochus, spares Nestor, and is killed by Achilles | |
 | 6 | Cassandra | Tenth year — evening of Memnon's death → late next afternoon | `troy` | 3,000 | Eos takes Memnon's body; Apollo warns Achilles; Achilles is killed by Paris and Apollo | SP-03 (Memnon); Setup: SP-04; Plot Point 1 |
-| 7 | Hecuba | Tenth year — same day, afternoon → night | `troy` | 3,000 | The fight for Achilles's body; Glaucus killed; Aeneas and Paris wounded; the Achaeans carry the body away | |
+| 7 | Hecuba | Tenth year — same day, late afternoon → night | `troy` | 3,000 | The fight for Achilles's body; Glaucus killed; Aeneas and Paris wounded; Aias carries the body away | Demonstrates SP-04; sets up Glaucus's burial |
 | 8 | Cassandra | Tenth year — that night → many days | `troy` | 2,900 | The laying-out of Achilles; Briseis's lament; Thetis and the Muses mourn | |
 | 9 | Hecuba | Tenth year — days after, the pyre → burial | `troy` | 3,000 | Achilles's pyre; bones in the golden urn; Thetis takes him to the White Island; Glaucus is buried | Payoff: SP-03; Setup: SP-13 |
 | 10 | Cassandra | Tenth year — the day after the burial | `troy` | 3,000 | Achilles's funeral games; the Greeks win the arms of Troilus, Memnon, and Cycnus and Eetion's cup | |
@@ -1123,19 +1123,20 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — same day, late afternoon → night (T28.03).
 - **POV character:** Hecuba
-- **Graph route:** `troy` *(the fight before `troy`)*
+- **Graph route:** Within `troy`: Scaean gates ↔ tower → Priam's hall and court, on foot. The struggle is on the gate road below the wall; Hector's team brings Alexandrus through the gate by chariot. The Achaeans take Achilles's body and gear along the existing `troy` → [foot, time unstated] → `achaean_camp` edge. Hecuba sees the departure and learns of the arrival from the watch.
 - **Handoff from Ch. 6:** Word of Achilles's death is spreading from the Scaean tower. His body and gear lie outside the gates, untouched. Alexandrus is on the road and has yet to urge the Trojans to take the body.
-- **Chapter objective:** Hecuba wants to know whether the Trojans can seize Achilles's body and what the day has cost her city.
+- **Chapter objective:** Hecuba wants Achilles's body brought in so she can bargain with the Achaean kings. When Aias takes it, she wants to know who made it home and who still lies outside.
 - **Core beats:**
   1. Paris urges the Trojans to seize Achilles's corpse and drag it into Troy with Hector's horses (FT03-07). Glaucus, Aeneas, Agenor, and others attack the body; Aias son of Telamon bestrides it and defends it (FT03-07; AET-08).
   2. Aias kills Agelaus son of Maion, Thestor, Ocythous, Agestratus, Aganippus, Zorus, Nessus, and Erymas the Lycian; Glaucus attacks Aias (the spear pierces the sevenfold hides of Aias's shield but stops at the corslet), taunts him, and Aias kills him; Aeneas and his comrades recover Glaucus's body and send it to Troy; Aias wounds Aeneas in the right forearm; Aeneas retreats to Troy for healing (FT03-07).
   3. Odysseus fights beside Aias and kills Maenalus, Atymnius, and Proteus; Alcon son of Megacles wounds Odysseus's right knee; Odysseus kills Alcon (FT03-08).
-  4. Paris shoots at Aias; Aias throws a stone that crashes through Paris's crested helm; Paris is carried to Troy; Aias shouts that Paris has escaped death that day but will soon die by an Argive or by his own hand (FT03-09).
-  5. The Trojans flee into Troy; the Achaeans leave the enemy dead unstripped for a while; the kings carry Achilles's body to his tent before the ships; Aias, Phoenix, and Agamemnon mourn; the host laments (FT03-10). In Troy, one Trojan exults over Achilles's fall; a wiser man answers that Aias, Diomedes, and the Atreidae still live (FT04-02). Hecuba watches Aeneas and Paris brought in wounded.
+  4. Paris shoots at Aias; Aias throws a stone that crashes through Paris's crested helm. Hector's team carries Paris into Troy; his men recover his bow and arrows. Aias shouts that a Greek will kill Paris, and that if no one else does, he will (FT03-09).
+  5. The Trojans flee into Troy. The Achaeans leave the enemy dead unstripped for a while. Aias carries Achilles to the ships with Odysseus covering the return (AET-08); the kings take him on to his tent, offstage to Hecuba (FT03-10). Hecuba tends Alexandrus and hears the host lament from the palace court; the individual laments are seen by Cassandra in Ch. 8. One Trojan exults over Achilles's fall; Polydamas answers that Aias, Diomedes, and the Atreidae still live (FT04-02). Hecuba helps Polyxena cover Glaucus.
 - **Chapter turn / outcome:** Achilles's body is lost to Troy; the gods have not given the Trojans victory; the war goes on without Achilles, but not without the Achaeans.
-- **Continuity & rule links:** T28.03; AET-08; FT03-07–FT03-10, FT04-02; W-005, W-011.
-- **Setups / payoffs:** Seeds Glaucus's burial (Ch. 9) and Aias's fate (Ch. 12).
-- **Canon basis / invented:** T28.03; AET-08; FT03-07–FT03-10, FT04-02. `Invented (Gap)`: Hecuba's vantage on the wall, the bringing-in of the wounded, and the palace's reaction.
+- **Continuity & rule links:** T28.03; AET-08; FT03-07–FT03-10, FT04-02; W-005, W-011; `troy`, `achaean_camp`. Achilles's second armour, shield, and Pelian spear reach the ships; Alexandrus's bow and recovered arrows are beside him at Priam's hall.
+- **Setups / payoffs:** Demonstrates SP-04. Seeds Glaucus's burial (Ch. 9), the dispute over Achilles's arms (Ch. 11), and Aias's fate (Ch. 12).
+- **Canon basis / invented:** T28.03; AET-08; FT03-07–FT03-10, FT04-02. `Invented (Gap)`: Hecuba's exchange with Cassandra, her hope of bargaining with the Greek kings, her sightline and field reports, the retrieval of Achilles's shield and spear by two Greeks, and the reception of Glaucus and the wounded at Priam's hall. The FT04-02 exchange is staged this night, ahead of the pyres.
+- **Draft:** [Chapter 7 — The Body of Achilles](chapters/book-2/chapter-07.md), 2,958 words. Achilles and his arms are back at the ships and the host is lamenting. In Troy, Aeneas and Alexandrus have been treated and Hecuba and Polyxena cover Glaucus in the hall.
 
 #### Chapter 8 — The Laying-Out of Achilles
 
@@ -1143,6 +1144,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — that night → many days (T29.01).
 - **POV character:** Cassandra
 - **Graph route:** `troy` *(the rite at `achaean_camp` is perceived in Cassandra's prophetic sight; not her movement)*
+- **Handoff from Ch. 7:** Cassandra has come down from the Scaean tower and has not seen the fight over Achilles. That night the body is at his tent and the host is already lamenting. The washing and laying-out are still to come.
 - **Chapter objective:** Cassandra wants to see how the Achaeans honour the dead man and what it means for Troy.
 - **Core beats:**
   1. Cassandra's sight crosses the plain: the host laments; Aias, Phoenix, and Agamemnon mourn (FT03-10).

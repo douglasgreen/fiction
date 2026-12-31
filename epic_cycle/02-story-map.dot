@@ -701,6 +701,9 @@ digraph StoryMap {
     // At the Ch. 26–27 handoff the Achaean footmen return by this edge (IL23-01).
     // Book 2 Ch. 6: the Pylians carry Antilochus back at dawn (FT03-01).
     // Cassandra perceives their arrival and the shore burial from Pergamus.
+    // Book 2 Ch. 7: Aias carries Achilles to the ships, with Odysseus
+    // covering the return and two Greeks carrying the shield and spear
+    // (AET-08, FT03-10). Hecuba sees them leave from the Scaean tower.
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
