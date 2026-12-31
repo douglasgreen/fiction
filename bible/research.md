@@ -141,3 +141,79 @@ When you strip out genealogies, legal codes, architectural blueprints, Kings/Chr
 | **2 Esdras** | Omitted (late apocalyptic pseudepigraphon, noted in the WEB preface itself as non-doctrinal); optionally borrow a single evocative image of Ezra safeguarding the scrolls in Book 10. |
 | **4 Maccabees** | Stoic treatise omitted; vivid dramatic/sensory details of Eleazar and the seven brothers folded into Book 11’s *2 Maccabees* scenes. |
 | **Prayer of Manasseh & Psalm 151** | 1–2 lines woven into Book 8 (Manasseh’s repentance) and Book 5 (David’s youth). |
+
+## Sources
+
+Because you’re writing a series that spans from the Bronze Age to AD 70, **the Apocrypha is only the tip of the iceberg.** The best extra-biblical research comes from ancient Near Eastern literature, classical historians, Second Temple Jewish texts, and early church writers—almost all of which have reliable translations in the public domain.
+
+---
+
+### 1. Best Public-Domain Download Hubs
+
+Each archive excels at a different kind of text:
+
+* **Project Gutenberg (`gutenberg.org`)** — Cleanest EPUB/Kindle/plain-text files for foundational histories and classic literature.
+* **Internet Archive (`archive.org`)** — Best for large, multi-volume scholarly sets (PDF/EPUB/OCR scans) that Gutenberg doesn’t carry.
+* **Christian Classics Ethereal Library — CCEL (`ccel.org`)** — Best single hub for Early Church Fathers, Eusebius, Philo, and classic biblical history.
+* **Early Christian Writings (`earlychristianwritings.com`)** & **Early Jewish Writings (`earlyjewishwritings.com`)** — Curated portals linking directly to public-domain translations of pseudepigrapha, Philo, Apostolic Fathers, and NT apocrypha, complete with historical introductions.
+* **Internet Sacred Text Archive (`sacred-texts.com`)** — Strong for complete editions of classical historians (such as Tacitus’s *Annals*) and ancient Near Eastern mythology. *(Note: They recently launched a redesigned site; older formatting is also archived at `archive.sacred-texts.com`.)*
+* **Perseus Digital Library** & **LacusCurtius** — Premier free reading libraries for Greek and Roman historians, geography, and classical dictionaries.
+
+---
+
+### 2. Essential Public-Domain Sources Beyond the Apocrypha
+
+#### A. Ancient Near Eastern Texts *(Books 1–9: Sensory World & Parallels)*
+These let you hear how Mesopotamians, Egyptians, and Canaanites actually spoke, prayed, traded, and waged war:
+* ***An Old Babylonian Version of the Gilgamesh Epic*** (trans. Morris Jastrow & Albert T. Clay, 1920) & ***The Babylonian Story of the Deluge*** (E. A. Wallis Budge) — **Project Gutenberg**. Great texture for Mesopotamia and Flood-era literature (Book 1).
+* ***The Oldest Code of Laws in the World*** (Hammurabi’s Code) — **Project Gutenberg**. Shows the real legal world of contracts, dowries, slavery, and ox-goring behind Genesis and Exodus (Books 1–3).
+* ***Egyptian Tales, Translated from the Papyri*** (First & Second Series, ed. W. M. Flinders Petrie) — **Project Gutenberg**. Includes genuine Egyptian fiction like *Anpu and Bata* (a striking cultural parallel to Joseph and Potiphar’s wife) and *The Taking of Joppa* (Books 2–3).
+* ***Cuneiform Parallels to the Old Testament*** (Robert William Rogers, 1912) — **Internet Archive**. A remarkable one-volume public-domain collection covering Mesopotamian creation myths, *Adapa*, Assyrian/Babylonian chronicles, Sennacherib’s prism, and Nebuchadnezzar inscriptions (Books 1, 7–9).
+* ***Ancient Records of Egypt*** (James Henry Breasted, 5 vols., 1906–1907) — **Internet Archive**. Translated royal inscriptions across dynasties—including pharaonic campaigns into Canaan (Books 2–7).
+* ***The Tell Amarna Tablets*** (trans. C. R. Conder, 1893/1894) — **Internet Archive**. Real diplomatic pleas from nervous Canaanite city-state rulers writing to Egypt, giving unforgettable political flavor for Joshua and Judges (Book 4).
+
+#### B. Second Temple Jewish Pseudepigrapha *(Books 1, 11–14: Worldview & Flavor)*
+Not canonical theology, so treat these strictly as background into **what Second Temple Jews imagined and argued about** (angels, spirits, exile, the Messiah):
+* ***The Apocrypha and Pseudepigrapha of the Old Testament*** (ed. R. H. Charles, Vol. 2: *Pseudepigrapha*, 1913) — **Internet Archive**. Includes *1 Enoch*, *Jubilees*, *Testaments of the Twelve Patriarchs*, *Assumption of Moses*, *Psalms of Solomon*, *Letter of Aristeas*, and *2 Baruch*.
+* ***The Book of Enoch (1 Enoch)*** (R. H. Charles & W. O. E. Oesterley, 1912) — **Project Gutenberg**. Helpful background for the Nephilim era (Book 1), the Epistle of Jude (Book 13), and Jewish apocalyptic imagery (Book 14).
+* ***Letter of Aristeas*** & ***Book of Jubilees*** — **Early Jewish Writings**. *Aristeas* paints a vivid picture of Ptolemaic Alexandria and the Septuagint translation for Book 11.
+
+#### C. Jewish & Greco-Roman Historians *(Books 10–14: Crucial Historical Backbone)*
+If you only download three non-biblical authors for the entire series, make them **Josephus, Tacitus, and Eusebius**:
+* **Flavius Josephus** (trans. William Whiston) — **Project Gutenberg**: *The Antiquities of the Jews* (#2848), *The Wars of the Jews* (#2850), and *Against Apion*. Absolutely indispensable for the Hasmoneans (Book 11), Herod and Pilate (Book 12), James the Just (Book 13), and the horrifying, eyewitness Siege of Jerusalem in AD 70 (Book 14).
+* **Philo of Alexandria** (trans. C. D. Yonge, 1854) — **CCEL** & **Early Christian Writings**. A wealthy Jewish contemporary of Jesus and Paul; his *Flaccus* and *Embassy to Gaius* bring Diaspora Judaism, Alexandria, and Roman imperial madness to life (Books 12–13).
+* **Herodotus** (*The History of Herodotus*, trans. G. C. Macaulay, Vols. 1–2) — **Project Gutenberg**. Rich detail on Persian courts, satraps, royal roads, and Xerxes I for Esther, Ezra, and Nehemiah (Book 10).
+* **Tacitus** — **Project Gutenberg** has *The Histories* (including his surviving account of Titus besieging Jerusalem in AD 70!) and Books 1–6 of the *Annals* (*The Reign of Tiberius*). For the **complete *Annals*—especially Book 15 (Nero’s Great Fire of Rome and persecution of Christians, AD 64)**—use **Internet Sacred Text Archive** or **Perseus**.
+* **Suetonius** (*The Lives of the Twelve Caesars*, Complete) — **Project Gutenberg**. Intimate court gossip on Tiberius, Claudius (expelling Jews from Rome), Nero, Vespasian, and Titus (Books 12–14).
+* *(For Hellenistic & Mediterranean travel texture in Books 11–13:)* Look up **Arrian** (*Anabasis of Alexander*), **Plutarch** (lives of Alexander & Pompey), **Strabo** (*Geography*), and **Pausanias** (*Description of Greece*) on **Perseus** or **LacusCurtius**.
+
+#### D. Early Church & Apostolic Martyrdom Sources *(Books 13–14)*
+* **Eusebius of Caesarea** (*Church History / Ecclesiastical History*, trans. A. C. McGiffert, in *NPNF* Series 2, Vol. 1) — **CCEL**. Your #1 source for Book 14: earliest preserved traditions on James the Just, Peter, Paul, John on Patmos, and the Jerusalem Christians fleeing to Pella before AD 70.
+* **The Apostolic Fathers** (in *Ante-Nicene Fathers*, Vol. 1) — **CCEL** & **Early Christian Writings**. Start with ***1 Clement*** (late 1st century, the earliest surviving reference to Peter and Paul’s martyrdoms), plus *Ignatius*, *Polycarp*, and the *Didache*.
+* **M. R. James’s *The Apocryphal New Testament* (1924)** — **Early Christian Writings** (public domain in the U.S.). Contains excerpts from the *Acts of Peter*, *Acts of Paul*, *Acts of John*, and *Acts of Thomas*. Use *strictly* for selective late-antique dramatic color (such as Roman traditions of Peter’s crucifixion) while filtering out any heterodox/Docetic teachings.
+
+#### E. Landscapes, Daily Customs & Reference *(All 14 Books)*
+* **Alfred Edersheim** (*The Life and Times of Jesus the Messiah*, *The Temple: Its Ministry and Services*, *Sketches of Jewish Social Life*) — **CCEL** & **Internet Archive** (excerpts/quotes also referenced on Gutenberg). Vivid reconstructions of First-Century Temple liturgy, feasts, and everyday life (Books 12–14).
+* **William M. Thomson** (*The Land and the Book*, 3 vols., 1859–1886) — **Internet Archive**. Eyewitness descriptions of Palestine’s flora, weather, villages, wells, and terrain before modern urbanization.
+* **George Adam Smith** (*The Historical Geography of the Holy Land*, 1894) — **Internet Archive**. Classic prose on ridges, passes, valleys, and military chokepoints—gold for writing battles in Judges, Samuel, Kings, and Maccabees.
+* **Public-Domain Bible Dictionaries** — *International Standard Bible Encyclopedia* (1915, **Internet Archive**), *Easton’s*, and *Smith’s* (**CCEL** / **Internet Archive**).
+
+---
+
+### 3. One Important Warning: Pair PD Books with Modern Free Archaeology
+
+Primary *ancient* texts (Josephus, Tacitus, Eusebius, Hammurabi) never go out of date, even in older translations. **Secondary pre-1930 books**, however (Budge, King, Conder, Thomson, Edersheim), were written *before* the discovery of the **Ugaritic tablets (1929)**, the **Dead Sea Scrolls (1947)**, and modern radiocarbon dating. They sometimes carry outdated chronologies, Victorian colonial bias, or later rabbinic traditions projected backward into the 1st century.
+
+To keep your archaeology genuinely current at zero cost, pair those downloads with these **free online modern resources** (not public-domain EPUBs, but free to read/download for research):
+* **UChicago ISAC Publications (`isac.uchicago.edu`)** — Hundreds of free academic PDFs (formerly the Oriental Institute), including Persepolis, Egyptian monuments, and Mesopotamian studies.
+* **ORACC (Open Richly Annotated Cuneiform Corpus)** — Modern, accurate translations of Assyrian and Babylonian royal inscriptions (Sargon II, Sennacherib, Esarhaddon, Cyrus).
+* **Livius.org** — Concise, modern historical articles and primary-source translations across Persia, Alexander, the Seleucids, Ptolemies, and Rome.
+* **Leon Levy Dead Sea Scrolls Digital Library** — Free high-resolution images and background summaries (note: modern English *translations* of the Scrolls remain under copyright).
+* **Sefaria (`sefaria.org`)** — Free online library of Jewish texts (Mishnah, Talmud, Midrash); useful for checking cultural echoes of Jewish memory, keeping in mind they were compiled *after* AD 70.
+
+---
+
+### Quick Tip Before You Start Downloading
+Don't try to download and read everything up front! Build **folder-by-book research packs**—for Book 1, grab only *Gilgamesh*, *Hammurabi*, *1 Enoch*, *Rogers (Cuneiform Parallels)*, and *Josephus Antiquities Book 1*—and let yourself discover the rest as you move chronologically through the 14 volumes.
+
+If you want, I can narrow down a **quick-hit starter reading list specifically for Books 1–3** so you can dive right into drafting.
