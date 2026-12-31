@@ -970,7 +970,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | 9 | Hecuba | Tenth year — days after, the pyre → burial | `troy` | 3,000 | Achilles's pyre; bones in the golden urn; Thetis takes him to the White Island; Glaucus is buried | Payoff: SP-03; Setup: SP-13 |
 | 10 | Cassandra | Tenth year — the day after the burial | `troy` | 3,000 | Achilles's funeral games; the Greeks win the arms of Troilus, Memnon, and Cycnus and Eetion's cup | |
 | 11 | Hecuba | Tenth year — after the games → dusk | `troy` | 3,100 | Thetis sets out Achilles's arms; Trojan captives award them to Odysseus; Aias is mad | Setup: SP-05 |
-| 12 | Cassandra | Tenth year — night after the award → burial | `troy` | 2,900 | Athena drives Aias mad; he kills himself; buried in a coffin because of the king's anger | Payoff: SP-05; Setup: SP-06 |
+| 12 | Cassandra | Tenth year — night after the award → burial | `troy` | 2,900 | Athena drives Aias mad; he kills himself; buried in a coffin because of the king's anger | Demonstrates SP-05; Setup/payoff: SP-06 |
 | 13 | Cassandra | Tenth year — days after Aias's burial | `troy` | 3,000 | Helenus is caught and prophesies; Diomedes and Odysseus bring Philoctetes; Machaon heals him | Setup: SP-07, SP-08 |
 | 14 | Hecuba | Tenth year — days after Philoctetes's healing | `troy` | 3,000 | Philoctetes kills Alexandrus in single combat; the Trojans bury him; Deiphobus marries Helen | Payoff: SP-08 |
 | 15 | Neoptolemus | Tenth year — days after Deiphobus's marriage | `scyros` → `troy` | 3,100 | The Achaeans summon Achilles's son; Deidameia pleads; he leaves Scyros with twenty men | |
@@ -1227,23 +1227,24 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 #### Chapter 12 — The Madness of Aias
 
 - **Target words:** 2,900
-- **Timeline stamp:** Tenth year — night after the award → next day → burial (T32.01).
+- **Timeline stamp:** Tenth year — night after the award → Aias dies about dawn → burial that day (T32.01; AET-13).
 - **POV character:** Cassandra
-- **Graph route:** `troy`
+- **Graph route:** Within `troy` on foot: inside the Scaean gate → tower → gate → tower. Talthybius takes the existing `achaean_camp` → [foot, time unstated] → `troy` edge and its reverse. Idaeus meets him outside the gate under his staff, then comes back inside. The raid, search, death and burial beyond Rhoeteum stay within `achaean_camp` and reach Cassandra in prophetic sight; Thetis and the Nereids leave from the camp shore.
 - **Handoff from Ch. 11:** At dusk Cassandra tells Hecuba at the Scaean gate that the captives awarded the arms to Odysseus and that Aias's companions led him to the ships. Idaeus stays inside Troy. Thetis and her sisters have yet to return to the sea.
-- **Chapter objective:** Cassandra wants to know what the gods have done to Aias and what it means that Athena has struck the Greeks' greatest defender.
+- **Chapter objective:** Cassandra wants to know whom Aias blames and what Athena's attack on the Greeks' greatest defender means for Troy and the captive judges.
 - **Core beats:**
   1. Night: Thetis and the Nereids return to the sea; the Argives sleep; Aias in fury plans to burn the ships or kill Odysseus and the Argives; Athena, mindful of Odysseus's sacrifices, smites Aias with madness and turns his slaughter toward the flocks (FT05-06; LIL-04; AET-11). In Sophocles's *Ajax*, Athena shows the mad Aias to Odysseus: he has slaughtered the army's flocks and herds, thinking them the Argives, and she makes Aias unable to see Odysseus (AJ-03–AJ-05).
   2. Aias drags the animals home and tortures them; he hails Athena, boasts that his sword is dyed in Argive blood and that the Atreidae are dead and Odysseus bound inside; Athena tells him to spare nothing of his intent (AJ-05). Then the fit passes; he sees the wreckage, groans, falls among the slaughtered animals, demands that Tecmessa tell him what happened, cries out, fasts, and sits brooding (AJ-10).
-  3. Tecmessa, daughter of Phrygian Teleutas and Aias's spear-won bride, reports his midnight slaughter and pleads for herself and Eurysaces (AJ-08–AJ-13). Aias asks to see his son and entrusts him to Teucer and the Salaminian warriors to carry home to Telamon and Eriboea; he bequeaths him his seven-hided shield and says the rest of his arms shall lie where he is buried (AJ-14). Calchas reveals that Athena's wrath will last only this one day and that Aias must be kept indoors if Teucer is to see him alive (AJ-19–AJ-20).
-  4. Aias re-enters with a bright sword, says Time has changed his will and that he will bury the sword where none shall see it, and asks Tecmessa to pray; the Chorus rejoices, thinking him reconciled (AJ-16–AJ-17). At a lonely place beyond Rhoeteum he prays to Zeus, Hermes, the Erinyes, and the Sun and falls on his sword (AJ-22–AJ-23). Under C-023 the canonical wound is the throat wound of *Fall of Troy* V (FT05-07): Aias thrusts the sword called Hector's through his throat. The Sophoclean planted sword and chest wound (and the reversal of the sword and girdle gifts, C-022) are Tier 3 variants.
+  3. Tecmessa, daughter of Phrygian Teleutas and Aias's spear-won bride, reports his midnight slaughter and pleads for herself and Eurysaces (AJ-08–AJ-13). Aias asks to see his son and entrusts him to Teucer and the Salaminian warriors to carry home to Telamon and Eriboea; he bequeaths him his seven-hided shield and says the rest of his arms shall lie where he is buried (AJ-14).
+  4. Aias re-enters with a bright sword, says time has changed his will and that he will bury the sword where none shall see it, and asks Tecmessa to pray; the Salaminian men rejoice, thinking him reconciled (AJ-16–AJ-17). After he leaves a messenger brings Calchas's warning: Athena's wrath lasts only this one day, and Aias must be kept indoors if Teucer is to see him alive (AJ-18–AJ-21). Beyond Rhoeteum Aias prays to Zeus, Hermes, the Erinyes and the Sun (AJ-22–AJ-23) and dies by his own hand about dawn (AET-13). Tecmessa finds the sword called Hector's and the wound at his throat (FT05-07; C-023); the weapon's origin is unstated (C-022).
   5. Tecmessa discovers the body and covers it with a mantle (AJ-24); Teucer mourns and is restrained from suicide (FT05-08; AJ-26); Menelaus and Agamemnon forbid burial (AJ-29–AJ-34); Teucer defies them (AJ-31); Odysseus persuades Agamemnon to permit burial (AJ-37–AJ-38); Teucer thanks Odysseus but refuses his hand in the rite (AJ-39). Under C-014, Aias is buried simply in a coffin because of the king's anger (LIL-05); the elaborate pyre and barrow of FT05-09 are a Tier 2 variant. Agamemnon promises Tecmessa and Eurysaces protection (FT05-08). Eurysaces is designated heir of the shield (Q-012).
-  6. In Troy: the Achaeans' mourning is heard across the plain; the Trojans take heart; Cassandra knows by her sight what was done.
+  6. In Troy: the Achaeans' mourning is heard across the plain. Talthybius confirms the death and speaks for the burial party. Idaeus asks about the captive judges and learns nothing new about them. The Trojans take heart, but at the close the Achaeans still hold their camp.
 - **Chapter turn / outcome:** Aias is dead and buried in a coffin because of a king's anger; the Greeks have lost their champion, but Troy has not gained a defender.
-- **Continuity & rule links:** T32.01; AET-13; LIL-04, LIL-05; FT05-06–FT05-08; AJ-03–AJ-49; C-014, C-022, C-023; Q-012; W-001, W-011.
-- **Setups / payoffs:** Pays off SP-05 (the Trojan captives' award) and seeds SP-06 (the shield bequeathed to Eurysaces).
-- **Divine mediation:** Athena's madness is shown through the Achaean report and Cassandra's sight; no scene on Olympus.
-- **Canon basis / invented:** T32.01; AET-13; LIL-04, LIL-05; FT05-06–FT05-08; AJ-03–AJ-49; C-014, C-022, C-023. `Invented (Gap)`: the vision frame and how the news reaches Troy.
+- **Continuity & rule links:** T32.01; AET-13; LIL-04, LIL-05; FT05-06–FT05-08; AJ-03–AJ-49; C-014, C-022, C-023; Q-012; W-001, W-003, W-010, W-011.
+- **Setups / payoffs:** Demonstrates SP-05 (the consequences of the captive judges' award). Aias bequeaths his shield to Eurysaces; Teucer has it left in the Salaminian quarters while the other arms go into the coffin (SP-06).
+- **Divine mediation:** Cassandra perceives Athena's intervention and Thetis's departure in visions from the tower. Talthybius reports the death and burial arrangements.
+- **Canon basis / invented:** T32.01; AET-13; LIL-04, LIL-05; FT05-06–FT05-08; AJ-03–AJ-49; C-014, C-022, C-023. `Invented (Gap)`: the tower vigil, the exchange with Talthybius at the gate, and Idaeus's inquiry about the captives. The interment is staged at the shore site beyond Rhoeteum, after the burial dispute.
+- **Draft:** [Chapter 12 — The Madness of Aias](chapters/book-2/chapter-12.md), 2,948 words. Aias lies in a coffin beyond Rhoeteum, and his shield stays with his household for Eurysaces. Cassandra ends on the Scaean tower watching the Greek guard close ranks after Talthybius returns.
 
 #### Chapter 13 — The Bow of Heracles
 
@@ -1251,6 +1252,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — days after Aias's burial (T33.01–T33.03).
 - **POV character:** Cassandra
 - **Graph route:** `troy` *(Helenus is caught near `troy`; offstage to Cassandra: `achaean_camp` → [ship, time unstated] → `lemnos` → [ship, time unstated] → `troy`)*
+- **Handoff from Ch. 12:** Aias has been buried, and the Achaean fleet and captives remain at the ships. The Scaean gate is shut. Cassandra has seen what Athena did to protect Odysseus.
 - **Chapter objective:** Cassandra wants to know what has become of her brother Helenus and what the Greeks will do next.
 - **Core beats:**
   1. Odysseus lies in wait and catches Helenus, who prophesies about the taking of Troy (LIL-06). In *Fall of Troy* X, Hera and her handmaids, the Seasons, foretell how Helenus would flee to the mountain in wrath, how the Achaeans would seize him and hale him to the ships, and how by his counsel Diomedes and Odysseus would scale the wall, slay Alcathous the temple-warder, and bear away Pallas the Gracious with her free consent (FT10-06).

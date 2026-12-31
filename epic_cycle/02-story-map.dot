@@ -689,6 +689,10 @@ digraph StoryMap {
     // retreat towards the shore and the reports to Priam's hall stay in troy.
     // Book 2 Ch. 6 (FT03-01–FT03-02): Achilles advances again after
     // Antilochus's burial. Cassandra watches from within troy.
+    // Book 2 Ch. 12 (T32.01): Talthybius uses this foot edge and its reverse
+    // to speak for Aias's burial party at the Scaean gate (Invented (Gap)).
+    // Cassandra stays within troy; the shore rites beyond Rhoeteum are
+    // local to achaean_camp and reach her through prophetic sight.
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
