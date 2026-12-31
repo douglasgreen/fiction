@@ -1184,9 +1184,9 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 #### Chapter 10 — The Games for Achilles
 
 - **Target words:** 3,000
-- **Timeline stamp:** Tenth year — the day after Achilles's burial (T30.02).
+- **Timeline stamp:** Tenth year — the day after Achilles's burial, dawn → late afternoon (T30.02).
 - **POV character:** Cassandra
-- **Graph route:** `troy` *(the games at `achaean_camp` are perceived in Cassandra's prophetic sight; not her movement)*
+- **Graph route:** Cassandra remains on the Scaean tower within `troy`; Polydamas goes down to the watch and Polyxena comes up on foot. Thetis comes ashore by the Myrmidon ships, and the contestants and prizes remain within `achaean_camp`. Cassandra sees the shore gathering and dust from the wall; the individual contests, speech, and handoffs reach her in prophetic sight.
 - **Handoff from Ch. 9:** Cassandra has seen the funeral rites and told Hecuba that Thetis asked Aias to wait for her. Achilles's arms remain at his hut; the prizes for the games have not been set out.
 - **Chapter objective:** Cassandra wants to understand what the Greeks honour and what their prizes mean for Troy.
 - **Core beats:**
@@ -1195,11 +1195,13 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   3. Boxing: Epeius and Acamas son of Theseus fought; the spectators stopped it; each received a silver bowl (Hephaestus-made, from Euneus in ransom for Lycaon); Podaleirius treated them (FT04-05). Archery: Teucer sheared the plume from the helm set up by Agamemnon, beating Aias son of Oileus, and won the arms of Troilus (FT04-06).
   4. Quoit/iron bar: Aias son of Telamon alone could hurl the huge bar once wielded by Antaeus, taken by Hercules and given to Peleus and by Peleus to Achilles; he won the arms of Memnon (FT04-06). Leaping: Agapenor won the arms of Cycnus (FT04-06; the poem's claim that Cycnus smote Protesilaus first is a Tier 2 variant ruled non-canon by C-021). Javelin: Euryalus won the deep silver oil-flask set aside for Achilles in the division of spoils from Lyrnessus (FT04-06; Book 1 Ch. 8). Armed combat: Aias son of Telamon entered alone and received two talents of silver (FT04-06).
   5. Chariot race: Menelaus, Eurypylus, Eumelus, Thoas, and Polypoetes drove (the text has a lacuna); Menelaus won Thetis's golden cup, once Eetion's; Thoas and Eurypylus fell from their cars and were healed by Podaleirius (FT04-07). Horse race: Agamemnon won; Sthenelus, on a steed of Arion's line, swerved but came second; Agamemnon received Polydorus's silver-wrought breastplate; Sthenelus received Asteropaeus's helm, two lances, and a taslet; every rider got a gift; Odysseus was absent because of the wound Alcon gave him in the fight around Achilles (FT04-08).
-  6. Cassandra's reading (`Invented (Gap)` frame): from the walls she watches the smoke and the games; her sight shows her the prizes; the Greeks divide the arms of the men they killed (Troilus, Memnon, Cycnus) and the cup of Eetion; Achilles's own arms wait their turn.
+  6. Cassandra's reading (`Invented (Gap)` frame): Cassandra watches with Polydamas. She recognises Troilus's armour by its mended fastening; Polydamas asks if she wants Idaeus to ask for it, but nothing is sent. Cassandra sees Briseis at the handoff of the Lyrnessus flask. The Greeks divide the arms of the dead and the cup of Eetion while Achilles's own arms wait their turn. Cassandra tells Polyxena the racing is over.
 - **Chapter turn / outcome:** The games end and the prizes are won; Thetis has one prize left to set out.
 - **Continuity & rule links:** T30.02; AET-10; FT04-03–FT04-08; C-021; W-011; `achaean_camp`, `troy`.
 - **Divine mediation:** Thetis's arrival and the gods' involvement in the foot-race are mediated through Cassandra's sight; no scene on Olympus.
-- **Canon basis / invented:** T30.02; AET-10; FT04-03–FT04-08. `Invented (Gap)`: the vision frame from the walls, and how Cassandra learns the winners and prizes.
+- **Setups / payoffs:** Pays off the silver oil-flask from Book 1 Chs. 8 and 30. Aias's wins and the still-unclaimed arms lead into Ch. 11.
+- **Canon basis / invented:** T30.02; AET-10; FT04-03–FT04-08. `Invented (Gap)`: the watch with Polydamas and the exchange with Polyxena, the mended fastening and Briseis's reaction to the flask, and Cassandra's glimpses of the winners and prizes. Dust interrupts her sight over the chariot-race lacuna.
+- **Draft:** [Chapter 10 — The Games for Achilles](chapters/book-2/chapter-10.md), 3,007 words. The races are over and the men are coming back to the ring. Thetis turns towards Achilles's hut. The second armour, shield, and Pelian spear are still inside.
 
 #### Chapter 11 — The Arms of Achilles
 
@@ -1207,6 +1209,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — after the games, that same day → dusk (T31.01).
 - **POV character:** Hecuba
 - **Graph route:** `troy`
+- **Handoff from Ch. 10:** Polyxena has Cassandra's word that the racing is over. Achilles's arms have yet to be brought out from his hut.
 - **Chapter objective:** Hecuba wants to know why the Achaean camp is in uproar after its games and whether the Greeks are falling out among themselves.
 - **Core beats:**
   1. In the Achaean camp (reported to Hecuba only as uproar and later report): after the games Thetis laid Achilles's arms in the midst: the shield (heaven, clouds, moon, sun, stars, birds; Tethys and Ocean; rivers; lions, jackals, bears, panthers, boars and hunters; wars, Panic, Dread, Enyo, Strife, the Erinyes, the Fates, Gorgons; Peace, Justice, harvest, ploughing, banquet with pipe and harp, Aphrodite rising from the sea with Desire and the Graces, the Nereids leading Thetis to Peleus's wedding, ships in storm, Poseidon with dolphins, Ocean round the rim); the helmet (Zeus battling the Titans); the unpierceable corslet; the greaves; the sword with golden belt and ivory haft; and the Pelian spear, still breathing the reek of Hector's blood (FT05-01).

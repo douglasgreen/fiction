@@ -711,6 +711,10 @@ digraph StoryMap {
     // Book 2 Ch. 9: Idaeus goes to the camp gate under his herald's staff
     // and returns on the reverse foot edge. The Argives carry the urn from
     // their camp to the Hellespont foreland (troy) on that reverse edge.
+    // Book 2 Ch. 10 (T30.02; FT04-03–FT04-08): Cassandra stays on the
+    // Scaean tower within troy. Thetis comes in from the near shore; the
+    // courses and prizes are local to achaean_camp. The games reach
+    // Cassandra in prophetic sight; the watch sees the dust from the wall.
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
