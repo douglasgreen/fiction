@@ -1270,9 +1270,9 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 #### Chapter 14 — The Death of Alexandrus
 
 - **Target words:** 3,000
-- **Timeline stamp:** Tenth year — days after Philoctetes's healing (T33.04, T34.01).
+- **Timeline stamp:** Tenth year — days after Philoctetes's healing: duel and recovery → burial the following morning → wedding after an unstated interval (T33.04, T34.01).
 - **POV character:** Hecuba
-- **Graph route:** `troy`
+- **Graph route:** Hecuba stays within `troy` on foot: Scaean gate → tower → gate → Priam's hall → burial ground beside Hector's barrow → Priam's court. The bearers come up from the plain through the gate; Cassandra brings word from Athena's temple. The Greeks advance and withdraw by the existing `achaean_camp` ↔ `troy` foot edges; travel times are unstated.
 - **Handoff from Ch. 13:** Hecuba knows the Greeks hold Helenus and that his prophecy sent them to Lemnos. Idaeus has seen Philoctetes walking unaided after Machaon's treatment. Philoctetes has his bow; Alexandrus is alive in Troy.
 - **Chapter objective:** Hecuba wants her son Alexandrus to live and the city to endure; when he is brought home dead, she wants to bury him and hold what is left of her house.
 - **Core beats:**
@@ -1283,9 +1283,11 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   5. Deiphobus marries Helen (T34.01; LIL-09; FT10-06).
   6. Hecuba with Polyxena and Cassandra; Cassandra says more will follow (`Invented (Gap)` frame).
 - **Chapter turn / outcome:** Alexandrus is dead and buried; Helen is married to Deiphobus; the man who killed him was once left on Lemnos; Troy's circle of defenders is nearly spent.
-- **Continuity & rule links:** T33.04, T34.01; LIL-08, LIL-09; FT10-04, FT10-06, FT10-07, FT10-08; C-016; W-010, W-011.
-- **Setups / payoffs:** Pays off SP-08 (Philoctetes's bow).
-- **Canon basis / invented:** T33.04, T34.01; LIL-08, LIL-09; FT10-04, FT10-06–FT10-07; C-016. `Invented (Gap)`: Hecuba's vigil, the burial arrangements, and the household's grief with Helen and Polyxena.
+- **Continuity & rule links:** T33.04, T34.01; LIL-08, LIL-09; FT10-04, FT10-06–FT10-08; C-015, C-016; W-003, W-006, W-010, W-011.
+- **Setups / payoffs:** Demonstrates SP-07 (the captive seer's counsel brings Philoctetes to Troy) and pays off SP-08 (Heracles's bow).
+- **Divine mediation:** Cassandra reports hearing Hera's handmaids at Athena's temple. Hecuba has no independent sight of them.
+- **Canon basis / invented:** T33.04, T34.01; LIL-08, LIL-09; FT10-04, FT10-06–FT10-07; C-016. `Invented (Gap)`: Hecuba's vigil and the close view from the tower, Deiphobus's account of the wounds and his recovery of the body, the form of Menelaus's outrage, the laying-out in Priam's hall, the burial beside Hector's barrow, and the wedding at the hearth altar.
+- **Draft:** [Chapter 14 — The Death of Alexandrus](chapters/book-2/chapter-14.md), 2,947 words. Alexandrus lies beside Hector's barrow, Helen leaves the wedding with Deiphobus, and Hecuba keeps the gate watch for Helenus. Philoctetes has his bow at the ships.
 
 #### Chapter 15 — The Son of Achilles
 
@@ -1293,6 +1295,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — days after Deiphobus's marriage: the Achaean assembly → the departure from Scyros (T35.01–T35.02).
 - **POV character:** Neoptolemus
 - **Graph route:** `scyros` → [ship, time unstated] → `troy` *(offstage to Neoptolemus: `achaean_camp` → [ship, time unstated] → `scyros`, reported by Odysseus and Diomedes)*
+- **Handoff from Ch. 14:** Alexandrus is dead and buried. Deiphobus has married Helen. The Achaeans still hold Helenus, and Philoctetes remains with the host and keeps Heracles's bow.
 - **Chapter objective:** Neoptolemus wants to know who has come to Scyros and whether he can be what his father was.
 - **Core beats:**
   1. At Troy (reported to Neoptolemus by Odysseus and Diomedes): Menelaus summons the assembly and proposes sailing home because Aias and Achilles are dead; Diomedes rebukes him; Calchas says he foretold they would lay waste Ilium in the tenth year, and advises sending Diomedes and Odysseus to Scyros to bring Achilles's son; Menelaus promises Neoptolemus his daughter Hermione in marriage with rich dower (T35.01; FT06-01–FT06-03).
@@ -1330,7 +1333,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Graph route:** `troy` *(Eurypylus's host comes from the off-map Caicus; no map node)*
 - **Chapter objective:** Neoptolemus wants to prove himself against the new Trojan ally; then he wants to know whether the godlike strength he meets can be beaten.
 - **Core beats:**
-  1. Eurypylus, son of Telephus and Astyoche (Priam's sister), grandson through Telephus of Heracles and Auge, comes to Troy from the land of the Caicus with a great host; he had been fostered as a babe by a hind; Paris welcomes him as kin and leads him through Troy past Assaracus's tomb, Hector's halls, Athena's shrine, and the altar of Zeus the Home-warder; Helen receives him (T36.01; FT06-04).
+  1. Eurypylus, son of Telephus and Astyoche (Priam's sister), grandson through Telephus of Heracles and Auge, comes to Troy from the land of the Caicus with a great host; he had been fostered as a babe by a hind. Deiphobus welcomes him as kin and leads him through Troy past Assaracus's tomb, Hector's halls, Athena's shrine, and the altar of Zeus the Home-warder; Helen receives him (T36.01; FT06-04; `Invented (Gap)`: Deiphobus takes the hosting role because C-015 places the arrival after Alexandrus's death). The reception reaches Neoptolemus by report.
   2. Eurypylus's host camps outside the city; the Trojans feast with flutes and lyres; Eurypylus sleeps in the bower where Paris had slept with Helen; at dawn he arms, with a shield wrought with the labours of Heracles (serpents, Nemean lion, Hydra with Iolaus, boar, hind, Stymphalian birds, Augeias's stable, bull, Hippolyta's girdle, Diomedes' steeds, Geryon, Hesperides, Cerberus, Prometheus, Centaurs, Nessus, Antaeus, the sea-monster and Hesione) (FT06-05).
   3. Battle: Eurypylus kills Nireus. Machaon attacks and wounds Eurypylus in the right shoulder; Eurypylus drives his spear through Machaon's breast and kills him, saying even Asclepius could not save him; dying Machaon foretells Eurypylus's own swift death (FT06-07; LIL-21).
   4. Teucer calls the Argives to rescue the bodies; Podaleirius, hearing his brother is dead, arms, kills Cleitus and Lassus, and the Danaans rescue the bodies of Machaon and Nireus (FT06-08). Eurypylus routs the Argives; Aias son of Oileus stabs Polydamas; Menelaus wounds Deiphobus; Agamemnon attacks Aethicus; Aias son of Oileus is stunned by a stone from Aeneas (his doom was fore-ordained at the Caphaerian rocks); Teucer, Idomeneus, Thoas, Meriones, and Thrasymedes rally (FT06-09). Night stops the battle (FT06-11); the Trojans extol Eurypylus (FT07-09).
@@ -1338,7 +1341,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   6. Podaleirius, distraught for Machaon, tries to kill himself; Nestor consoles him, saying the souls of good men go to heaven and the wicked to darkness, and that Machaon will be among the gods through Asclepius (FT07-01).
 - **Chapter turn / outcome:** Eurypylus, Heracles' grandson, has broken the Achaean line and killed their healer; only Achilles's son may match him.
 - **Continuity & rule links:** T36.01–T36.02; LIL-11, LIL-21; FT06-04–FT06-11, FT07-01–FT07-03; C-015; W-005, W-006; `troy`, `achaean_camp`.
-- **Canon basis / invented:** T36.01–T36.02; LIL-11, LIL-21; FT06-04–FT06-11, FT07-01–FT07-03. `Invented (Gap)`: Neoptolemus's reactions on the field and in the camp; the Achaean council that decides the truce.
+- **Canon basis / invented:** T36.01–T36.02; LIL-11, LIL-21; FT06-04–FT06-11, FT07-01–FT07-03. `Invented (Gap)`: Deiphobus hosting Eurypylus and the report to Neoptolemus; Neoptolemus's reactions on the field and in the camp; the Achaean council that decides the truce.
 
 #### Chapter 18 — The Pelian Spear
 

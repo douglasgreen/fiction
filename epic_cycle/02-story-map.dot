@@ -698,6 +698,10 @@ digraph StoryMap {
     // Book 2 Ch. 13 (T33.01–T33.03): Odysseus uses this foot edge to lie
     // in wait on the lower road towards Ida, still within troy. Idaeus
     // returns to Troy twice by this edge under his herald's staff.
+    // Book 2 Ch. 14 (T33.04–T34.01): Philoctetes and Menelaus reach the
+    // plain by this foot edge and withdraw by its reverse. Hecuba watches
+    // from the Scaean tower; the recovery, burial beside Hector's barrow,
+    // and marriage in Priam's court all stay within troy.
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
