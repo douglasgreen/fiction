@@ -1208,20 +1208,21 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Target words:** 3,100
 - **Timeline stamp:** Tenth year — after the games, that same day → dusk (T31.01).
 - **POV character:** Hecuba
-- **Graph route:** `troy`
+- **Graph route:** Within `troy`, on foot: Priam's court → Scaean tower → inside the Scaean gate. Polyxena goes down from the tower to fetch Idaeus; Cassandra brings her report down to the gate at dusk. The arms go from the hut to the ring and then to Odysseus's custody; Aias's companions lead him to the ships. These movements are all local to `achaean_camp`. The uproar carries to Troy; the particulars reach Cassandra by prophetic sight. Nobody crosses the plain.
 - **Handoff from Ch. 10:** Polyxena has Cassandra's word that the racing is over. Achilles's arms have yet to be brought out from his hut.
-- **Chapter objective:** Hecuba wants to know why the Achaean camp is in uproar after its games and whether the Greeks are falling out among themselves.
+- **Chapter objective:** Hecuba wants to know why the Achaean camp is in uproar after its games and whether a quarrel might give her a chance to ransom Trojan captives.
 - **Core beats:**
   1. In the Achaean camp (reported to Hecuba only as uproar and later report): after the games Thetis laid Achilles's arms in the midst: the shield (heaven, clouds, moon, sun, stars, birds; Tethys and Ocean; rivers; lions, jackals, bears, panthers, boars and hunters; wars, Panic, Dread, Enyo, Strife, the Erinyes, the Fates, Gorgons; Peace, Justice, harvest, ploughing, banquet with pipe and harp, Aphrodite rising from the sea with Desire and the Graces, the Nereids leading Thetis to Peleus's wedding, ships in storm, Poseidon with dolphins, Ocean round the rim); the helmet (Zeus battling the Titans); the unpierceable corslet; the greaves; the sword with golden belt and ivory haft; and the Pelian spear, still breathing the reek of Hector's blood (FT05-01).
   2. Thetis says whoever rescued Achilles's corpse may win the arms (FT05-02). Aias and Odysseus both claim them; Aias names Idomeneus, Nestor, and Agamemnon as judges; Odysseus agrees (FT05-02).
   3. Nestor privately warns Idomeneus and Agamemnon that whichever of the two loses will be wrathful, and advises that the Trojan captives judge which man the Trojans feared most and who saved Achilles's body; Agamemnon agrees; the three named judges refuse to judge; the Trojan captives are set to judge (FT05-03).
   4. Speeches: Aias says he defended and bore away Achilles's body while Odysseus cowered, and that Odysseus contrived Palamedes's death and left Philoctetes on Lemnos. Odysseus answers that wit excels brute strength, that he brought Achilles to Troy, and that he seamed his own body with cruel stripes and entered Troy to learn the Trojans' counsels (FT05-04).
-  5. The Trojan captives award the arms to Odysseus "with one consent". Aias is seized with dark madness; his friends lead him to the ships (FT05-05; AET-11; LIL-02–LIL-04). In Troy, Hecuba hears the shouting in the Achaean camp and wonders; Polyxena is with her (`Invented (Gap)` frame).
+  5. The Trojan captives award the arms to Odysseus "with one consent". Athena's part in the award reaches Hecuba in Cassandra's account of the captive women's exchange (LIL-02–LIL-03). Aias is seized with dark madness; his friends lead him to the ships (FT05-05; AET-11; LIL-04). Hecuba has called for Idaeus to ask about reclaiming the captives; after hearing the verdict, she keeps him inside the gate for the night (`Invented (Gap)` frame).
 - **Chapter turn / outcome:** The arms go to Odysseus; Aias is mad; the Greeks' victory-gifts are split by envy.
-- **Continuity & rule links:** T31.01; AET-11; LIL-02–LIL-04; FT05-01–FT05-05; W-011; `achaean_camp`, `troy`.
+- **Continuity & rule links:** T31.01; AET-11; LIL-02–LIL-04; FT05-01–FT05-05; C-009 (Odysseus's claim of an earlier entry is unverified); W-001, W-011; `achaean_camp`, `troy`.
 - **Setups / payoffs:** Seeds SP-05 (the Trojan captives as judges).
-- **Canon basis / invented:** T31.01; AET-11; LIL-02–LIL-04; FT05-01–FT05-05. `Invented (Gap)`: Hecuba's vantage and what the sound of the Achaean camp carries to Troy; the presence of Polyxena.
-- **POV mediation:** The arms contest in the Achaean camp (beats 1–4) is not staged as Hecuba's direct observation; she hears the camp's uproar from Troy (beat 5) and learns the outcome by report.
+- **Canon basis / invented:** T31.01; AET-11; LIL-02–LIL-04; FT05-01–FT05-05. `Invented (Gap)`: Hecuba and Polyxena listen from Troy; Cassandra reports from the Scaean tower and gate; Hecuba weighs sending Idaeus about the captives. The captive women's exchange is placed among the judges at the Greek ring.
+- **POV mediation:** Hecuba hears the uproar from Troy and can make out movements across the plain, but all individual actions, speeches, and the outcome reach her through Cassandra's report. Athena's diversion of Aias against the flocks follows in Ch. 12.
+- **Draft:** [Chapter 11 — The Arms of Achilles](chapters/book-2/chapter-11.md), 3,031 words. Odysseus holds the second arms and Pelian spear; Aias has been led away to the ships. At dusk Hecuba keeps Idaeus inside the Scaean gate and directs the watch towards Aias's end of the shore.
 
 #### Chapter 12 — The Madness of Aias
 
@@ -1229,6 +1230,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — night after the award → next day → burial (T32.01).
 - **POV character:** Cassandra
 - **Graph route:** `troy`
+- **Handoff from Ch. 11:** At dusk Cassandra tells Hecuba at the Scaean gate that the captives awarded the arms to Odysseus and that Aias's companions led him to the ships. Idaeus stays inside Troy. Thetis and her sisters have yet to return to the sea.
 - **Chapter objective:** Cassandra wants to know what the gods have done to Aias and what it means that Athena has struck the Greeks' greatest defender.
 - **Core beats:**
   1. Night: Thetis and the Nereids return to the sea; the Argives sleep; Aias in fury plans to burn the ships or kill Odysseus and the Argives; Athena, mindful of Odysseus's sacrifices, smites Aias with madness and turns his slaughter toward the flocks (FT05-06; LIL-04; AET-11). In Sophocles's *Ajax*, Athena shows the mad Aias to Odysseus: he has slaughtered the army's flocks and herds, thinking them the Argives, and she makes Aias unable to see Odysseus (AJ-03–AJ-05).

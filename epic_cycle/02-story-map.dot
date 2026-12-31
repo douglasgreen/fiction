@@ -715,6 +715,11 @@ digraph StoryMap {
     // Scaean tower within troy. Thetis comes in from the near shore; the
     // courses and prizes are local to achaean_camp. The games reach
     // Cassandra in prophetic sight; the watch sees the dust from the wall.
+    // Book 2 Ch. 11 (T31.01): Hecuba walks from Priam's court to the
+    // Scaean tower and down to the gate, all within troy. The uproar
+    // carries from the ring; Cassandra relays the particulars at the
+    // tower and gate. Idaeus stays inside. The prize passes to Odysseus
+    // and Aias is led to the ships, both within achaean_camp.
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
