@@ -1249,22 +1249,23 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 #### Chapter 13 — The Bow of Heracles
 
 - **Target words:** 3,000
-- **Timeline stamp:** Tenth year — days after Aias's burial (T33.01–T33.03).
+- **Timeline stamp:** Tenth year — days after Aias's burial, from Helenus's departure at dusk through Philoctetes's return and feast (T33.01–T33.03).
 - **POV character:** Cassandra
-- **Graph route:** `troy` *(Helenus is caught near `troy`; offstage to Cassandra: `achaean_camp` → [ship, time unstated] → `lemnos` → [ship, time unstated] → `troy`)*
+- **Graph route:** Cassandra remains within `troy` on foot: Scaean gate and tower → Priam's court → Athena's temple → gate and tower. Odysseus uses the existing foot edges `achaean_camp` → `troy` → `achaean_camp` to seize Helenus on the lower road towards Ida and bring him to the ships. Idaeus goes twice `troy` ↔ `achaean_camp` on foot under his staff. The Lemnos mission sails `achaean_camp` → `lemnos` → `troy`; Diomedes and Odysseus help Philoctetes walk from the landing below the camp to `achaean_camp`. All travel times are unstated.
 - **Handoff from Ch. 12:** Aias has been buried, and the Achaean fleet and captives remain at the ships. The Scaean gate is shut. Cassandra has seen what Athena did to protect Odysseus.
 - **Chapter objective:** Cassandra wants to know what has become of her brother Helenus and what the Greeks will do next.
 - **Core beats:**
-  1. Odysseus lies in wait and catches Helenus, who prophesies about the taking of Troy (LIL-06). In *Fall of Troy* X, Hera and her handmaids, the Seasons, foretell how Helenus would flee to the mountain in wrath, how the Achaeans would seize him and hale him to the ships, and how by his counsel Diomedes and Odysseus would scale the wall, slay Alcathous the temple-warder, and bear away Pallas the Gracious with her free consent (FT10-06).
-  2. Helenus's prophecy (per Sophocles's *Philoctetes* PH-30, the Merchantman's report; and FT09-06): Troy cannot fall until Philoctetes is brought from Lemnos. In the *Little Iliad*, Diomedes accordingly brings Philoctetes from Lemnos (LIL-07). In *Fall of Troy* IX, Calchas says Ilium should not fall until the might of Philoctetes came; the Atreidae send Diomedes and Odysseus to Lemnos (FT09-06). C-024: Tier 1 order and Diomede as bringer; Sophocles's staging of Odysseus and Neoptolemus as the fetchers is a Tier 3 variant.
-  3. On Lemnos: the Lemnian women once killed their husbands for lying with Thracian captive women (FT09-06). In a cave they find Philoctetes wasting with a foul wound, feathers sewn into his cloak from birds he had shot, a quiver of arrows smeared with snake venom, and the great horn-tipped bow made by Heracles; at first he aims at them, but Athena melts his anger; they persuade him to come, wash and feed him, and sail with a fair wind (FT09-07). From Sophocles's *Philoctetes* (texture only): he has lived in the cave "this tenth year" (line 10034), was bitten at Tenedos (C-026), and the bow is "the world hath only one" (PH-32).
-  4. Machaon heals Philoctetes (T33.03; LIL-08; C-025). Agamemnon honours him with seven handmaids, two-score horses, and twelve tripods (FT09-08); Philoctetes forgives the Greeks.
-  5. In Troy: Cassandra hears that Helenus is taken; Hecuba gathers that he has spoken prophecy to the Greeks.
+  1. Helenus tells Cassandra he is leaving in anger for Ida. Odysseus lies in wait outside Troy and catches him (LIL-06; PH-30; FT10-06). Cassandra perceives the capture from the Scaean tower; at dawn a scout reports seeing the prisoner taken into the camp.
+  2. Cassandra hears Helenus prophesy that Troy cannot fall until Philoctetes is brought from Lemnos. Calchas confirms the condition, and the Atreidae send Diomedes and Odysseus (LIL-07; PH-30; FT09-06; C-024). Hecuba sends Idaeus, who returns with confirmation that Helenus is alive. At Athena's temple Cassandra hears Hera and her handmaids, the Seasons, foretell the two Greeks scaling the wall, the death of the temple-warder, and Pallas going willingly with them (FT10-06; Q-003). Cassandra tells Hecuba what she heard.
+  3. Cassandra's Lemnos vision: Diomedes recalls the Lemnian wives killing their husbands for taking Thracian captive women to bed (FT09-06). The two men find Philoctetes wasting from the wound he took at Tenedos (C-026), in his tenth year in a cave. He wears a cloak sewn with feathers and aims an arrow at them from Heracles's horn-tipped bow. Diomedes persuades him to come for Machaon's care. He keeps the bow and quiver; they wash and feed him aboard and leave with a fair wind (FT09-07; PH-04–PH-05, PH-16, PH-32). Odysseus attributes the change of heart to Athena at the feast.
+  4. Machaon receives and heals Philoctetes (T33.03; LIL-08; C-025). Idaeus returns from his second inquiry with word that Philoctetes walks unaided and that the guards will not let him speak to Helenus.
+  5. In Cassandra's sight Agamemnon honours Philoctetes with seven handmaids, forty horses, and twelve tripods; Philoctetes forgives the Greeks (FT09-08). Hecuba has a man posted at the Scaean gate who knows Helenus's voice.
 - **Chapter turn / outcome:** The Greeks now hold the bow that can take Troy and the seer who tells them how; Troy's own seer is their prisoner.
-- **Continuity & rule links:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; PH-30, PH-32, PH-44; C-024, C-025, C-026; Q-013, Q-014; `lemnos`, `troy`, `achaean_camp`.
+- **Continuity & rule links:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; PH-04–PH-05, PH-16, PH-30, PH-32; C-015, C-024–C-026; Q-003, Q-013–Q-014; W-001, W-003, W-006, W-010, W-011; `lemnos`, `troy`, `achaean_camp`.
 - **Setups / payoffs:** Seeds SP-07 (Helenus's prophecy) and SP-08 (Philoctetes's bow).
-- **Divine mediation:** Athena's calming of Philoctetes's anger is reported; Heracles's epiphany in Sophocles's play (Q-014) is a Tier 3 expansion not staged here.
-- **Canon basis / invented:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; C-024, C-025, C-026. `Invented (Gap)`: Cassandra's vision of Lemnos and her reaction to Helenus's capture; the staging of Machaon's healing as reported at Troy.
+- **Divine mediation:** Cassandra hears Hera and the Seasons at the temple in prophetic sight. Athena's calming of Philoctetes's anger reaches her through Odysseus's account within her vision of the feast (FT09-07). Heracles enters through his bow and its history.
+- **Canon basis / invented:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; C-024–C-026. `Invented (Gap)`: the waterskin and farewell at the gate, the ambush site, the scout's confirmation and Idaeus's inquiries, Cassandra's visions, the terms Diomedes offers on Lemnos, and the staging of the return, healing, feast, and gate watch.
+- **Draft:** [Chapter 13 — The Bow of Heracles](chapters/book-2/chapter-13.md), 3,021 words. Helenus remains captive; the Greeks give Idaeus no ransom terms. Philoctetes has been healed and holds his own bow at the camp. Hecuba knows what his return means for Troy and keeps a watch for her son.
 
 #### Chapter 14 — The Death of Alexandrus
 
@@ -1272,11 +1273,12 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — days after Philoctetes's healing (T33.04, T34.01).
 - **POV character:** Hecuba
 - **Graph route:** `troy`
+- **Handoff from Ch. 13:** Hecuba knows the Greeks hold Helenus and that his prophecy sent them to Lemnos. Idaeus has seen Philoctetes walking unaided after Machaon's treatment. Philoctetes has his bow; Alexandrus is alive in Troy.
 - **Chapter objective:** Hecuba wants her son Alexandrus to live and the city to endure; when he is brought home dead, she wants to bury him and hold what is left of her house.
 - **Core beats:**
   1. The battle before Troy: Philoctetes with Heracles's bow kills Alexandrus in single combat (LIL-08; T33.04; C-016). In *Fall of Troy* X, Philoctetes shoots Paris with arrows: the first grazes his wrist, the second plunges between flank and groin; Paris flees from the battle (FT10-04) — the wounding detail is texture; canon is the single combat of LIL-08.
   2. Menelaus outrages the dead body; the Trojans recover it and bury it (LIL-08; C-016). The Oenone episode of *Fall of Troy* X (FT10-05, FT10-08) is a Tier 2 variant ruled non-canon by C-016.
-  3. Hera's handmaids foretell Helen's new espousals to Deiphobus and Helenus's vain hope and flight (FT10-06).
+  3. Hera's handmaids foretell Helen's new espousals to Deiphobus and Helenus's vain hope (FT10-06); his flight and capture are already in Ch. 13. Any further prophecy reaches Hecuba through Cassandra.
   4. Priam at Hector's grave, Hecuba, and Helen lament Paris: Hecuba's lament for her sons, her king, her city, and her daughters; Helen's lament chiefly for herself (FT10-07).
   5. Deiphobus marries Helen (T34.01; LIL-09; FT10-06).
   6. Hecuba with Polyxena and Cassandra; Cassandra says more will follow (`Invented (Gap)` frame).
@@ -1391,7 +1393,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   4. The Trojans see the fleet gone to Tenedos and the Horse standing on the shore; some think the war is over; the night is quiet (`Invented (Gap)` frame).
 - **Chapter turn / outcome:** The image is gone; the last ward of Troy has been carried away while the city slept.
 - **Continuity & rule links:** T38.01, T39.01; LIL-06, LIL-13, LIL-14; SAC-13; FT05-04; FT10-06; HE-13; Q-003; W-003; `troy`, `achaean_camp`, `tenedos`.
-- **Setups / payoffs:** Seeds SP-09 (the Palladium copy stolen; the true one hidden).
+- **Setups / payoffs:** Pays off the temple warning in Ch. 13 (SP-07). Seeds SP-09 (the Palladium copy stolen; the true one hidden).
 - **Canon basis / invented:** T38.01, T39.01; LIL-06, LIL-13, LIL-14; SAC-13; FT10-06; HE-13. `Invented (Gap)`: Cassandra's observation of Odysseus in the city and of the alarm at the temple; her recollection of Hecuba's earlier mercy.
 
 #### Chapter 21 — The Horse in the City
@@ -1598,7 +1600,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | Ch. 9 (offstage to Hecuba) | Idaeus: `troy` ↔ `achaean_camp`; burial vessels: `achaean_camp` → `troy` | Existing foot edges; shore to foreland for the burial (FT03-15) | foot / unstated |
 | Ch. 9 (offstage to Hecuba) | Woodcutters: `achaean_camp` ↔ `mount_ida` | Existing pack-mule edges (FT03-14) | foot with pack mules / unstated |
 | Ch. 9 (offstage to Hecuba) | Hermes and winds: `olympus` → `aeolus` → `achaean_camp`; Thetis: `achaean_camp` → `white_island`; Glaucus: `troy` → `lycia` | `olympus -> aeolus`, `aeolus -> achaean_camp` (FT03-14); `achaean_camp -> white_island` (AET-09); `troy -> lycia` (FT04-01) | divine / unstated |
-| Ch. 13 (offstage to Cassandra) | `achaean_camp` → `lemnos` → `troy` | `achaean_camp -> lemnos`, `lemnos -> troy` (LIL-07; FT09-06–FT09-07) | ship / unstated |
+| Ch. 13 (through Cassandra's sight and reports) | Odysseus: `achaean_camp` → `troy` → `achaean_camp` with Helenus; Idaeus: `troy` ↔ `achaean_camp` twice; Lemnos mission: `achaean_camp` → `lemnos` → `troy` → `achaean_camp` | Existing foot edges for the capture, inquiries, and walk from the landing; existing ship edges for Lemnos (LIL-06–LIL-07; FT09-06–FT09-07) | foot and ship / unstated |
 | Ch. 15 | `achaean_camp` → `scyros` (offstage, the envoys), then `scyros` → `troy` (Neoptolemus) | `achaean_camp -> scyros`, `scyros -> troy` (LIL-10; FT07-04–FT07-06) | ship / unstated |
 | Ch. 18 (offstage divine) | Ares to `thrace`; Athena to `athens` | No route node for a god's withdrawal is staged; the divine departure is perceived only as the storm and the thunder (FT08-07) | divine / unstated |
 | Ch. 19 | `troy` → `tenedos` (the main body); the 30 heroes remain in the Horse at `troy` | `troy -> tenedos` (LIL-15; FT12-06) | ship / unstated |
@@ -1609,7 +1611,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Single-node POV routes:** Ch. 1–3, 5–12, 14, 16–17, 20, and 23–26 are staged at `troy`; Ch. 28–30 are staged at `thrace`.
 - **Stated durations:** every edge used is `time="unstated"`. The stated durations in the Book 2 span are the tenth year of the war (FT06-02; FT08-09), the three days of building the Horse (FT12-04), the two-day burial truce (FT07-03), the seventeen days of mourning before Achilles's pyre (OD24-02), and the three dawns at the Thracian Chersonesus (HE-06). No travel duration is invented.
-- **Offstage / non-POV movements** (cited but not part of the POV's own route): Achilles `troy -> lesbos -> troy` (Ch. 4); the pyre and burial routes for Ch. 9 are listed above (Helicon is named in Cassandra's account but the Muses' withdrawal is unstaged); Odysseus and Diomedes `achaean_camp -> lemnos -> troy` (Ch. 13); Odysseus and Diomedes `achaean_camp -> scyros` and Neoptolemus `scyros -> troy` (Ch. 15–16); Aeneas's followers `troy -> mount_ida` (Ch. 21); the main body `troy -> tenedos` (Ch. 19) and `tenedos -> troy` (Ch. 22); the fleet `troy -> thrace` (Ch. 27); the stone across the Hellespont (Ch. 29). Each is on a mapped edge or explicitly noted as a divine withdrawal with no route node.
+- **Offstage / non-POV movements** (cited but not part of the POV's own route): Achilles `troy -> lesbos -> troy` (Ch. 4); the pyre and burial routes for Ch. 9 are listed above (Helicon is named in Cassandra's account but the Muses' withdrawal is unstaged); the capture, herald's journeys, and Lemnos mission are listed above (Ch. 13); Odysseus and Diomedes `achaean_camp -> scyros` and Neoptolemus `scyros -> troy` (Ch. 15–16); Aeneas's followers `troy -> mount_ida` (Ch. 21); the main body `troy -> tenedos` (Ch. 19) and `tenedos -> troy` (Ch. 22); the fleet `troy -> thrace` (Ch. 27); the stone across the Hellespont (Ch. 29). Each is on a mapped edge or explicitly noted as a divine withdrawal with no route node.
 - **No superseded or invented route is used.** The dashed `sparta -> troy` edge (C-004) is not used. No travel duration is stated that the source does not state.
 
 #### 2. Timeline coverage (T24.01–T49.03)

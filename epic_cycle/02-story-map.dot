@@ -498,6 +498,8 @@ digraph StoryMap {
     // Also used in Lycaon's account (Ch. 25, IL21-02): Eetion of Imbros sends
     // him to Arisbe (off-map), whence he returns to Troy. Travel time is unstated;
     // the eleven complete days are spent at home, after arrival.
+    // Book 2 Ch. 13: the Lemnos ship lands on the Troad shore below the
+    // Achaean camp; Philoctetes goes the rest of the way on foot with help.
     lemnos -> troy [
         label="Diomede brings Philoctetes from Lemnos; Machaon heals him;\nhe kills Alexandrus (Little Iliad Fr.1). P05: Diomedes and Odysseus\nfetch Philoctetes in Fall of Troy IX, and Podaleirius heals him\n(non-canon healer under C-015). P07: Sophocles's Philoctetes ends with\nPhiloctetes sailing to Troy at Heracles's command; C-024 rules Tier 1\norder and bringer, C-025 rules Machaon as healer over Asclepius",
         mode="ship", time="unstated"
@@ -693,6 +695,9 @@ digraph StoryMap {
     // to speak for Aias's burial party at the Scaean gate (Invented (Gap)).
     // Cassandra stays within troy; the shore rites beyond Rhoeteum are
     // local to achaean_camp and reach her through prophetic sight.
+    // Book 2 Ch. 13 (T33.01–T33.03): Odysseus uses this foot edge to lie
+    // in wait on the lower road towards Ida, still within troy. Idaeus
+    // returns to Troy twice by this edge under his herald's staff.
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
@@ -724,6 +729,9 @@ digraph StoryMap {
     // carries from the ring; Cassandra relays the particulars at the
     // tower and gate. Idaeus stays inside. The prize passes to Odysseus
     // and Aias is led to the ships, both within achaean_camp.
+    // Book 2 Ch. 13: Odysseus brings Helenus back to the ships by this foot
+    // edge. Idaeus takes it twice to seek access to Helenus. Diomedes and
+    // Odysseus help Philoctetes walk from the Troad landing to the camp.
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
@@ -844,6 +852,8 @@ digraph StoryMap {
     ];
     // Patroclus's earlier voyage with Lycaon from Achilles's quarters is
     // recalled in Book 1 Ch. 25 (CYP-37; IL21-02).
+    // Book 2 Ch. 13 (T33.02): the ship beaches below Philoctetes's cave on
+    // the deserted Lemnian shore; Cassandra perceives the visit from Troy.
     achaean_camp -> lemnos [
         label="Diomedes and Odysseus sail from the Achaean ships to Lemnos and bring back\nPhiloctetes; he is healed at the ships (Fall of Troy IX, lines 7147–7280;\nLittle Iliad Fr.1); route and duration not stated. P07: Sophocles's\nPhiloctetes stages Odysseus and Neoptolemus on Lemnos; C-024 rules the\nTier 1 order and Diomede as bringer keep this edge's canon",
         mode="ship", time="unstated"
