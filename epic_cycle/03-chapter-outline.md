@@ -1143,19 +1143,20 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Target words:** 2,900
 - **Timeline stamp:** Tenth year — that night → many days (T29.01).
 - **POV character:** Cassandra
-- **Graph route:** `troy` *(the rite at `achaean_camp` is perceived in Cassandra's prophetic sight; not her movement)*
-- **Handoff from Ch. 7:** Cassandra has come down from the Scaean tower and has not seen the fight over Achilles. That night the body is at his tent and the host is already lamenting. The washing and laying-out are still to come.
+- **Graph route:** Within `troy`: Priam's court → Pergamus → Priam's hall, on foot, then returns to Pergamus during the mourning. Idaeus walks from the hall to the watch at the gate. The rite at `achaean_camp` reaches Cassandra in prophetic sight. Thetis and the Nereids come ashore beside the Myrmidon ships; Athena's approach uses the existing `olympus` → [divine, time unstated] → `achaean_camp` edge offstage. The Muses are already gathered when Cassandra sees them.
+- **Handoff from Ch. 7:** Cassandra has come down from the Scaean tower and has not seen the fight over Achilles. That night the body is at his quarters and the host is already lamenting. Polyxena tells her what Hecuba saw of Aias's recovery. The washing and laying-out are still to come.
 - **Chapter objective:** Cassandra wants to see how the Achaeans honour the dead man and what it means for Troy.
 - **Core beats:**
   1. Cassandra's sight crosses the plain: the host laments; Aias, Phoenix, and Agamemnon mourn (FT03-10).
   2. Nestor counsels washing the body and ceasing from lament. The Achaeans wash Achilles and lay him on a couch in a sea-purple robe his mother gave him at his first sailing against Troy; Athena puts ambrosia on his head, keeping the flesh taintless and making him seem a living sleeper (FT03-11).
   3. Captive women from Lemnos and Eetion's Thebes lament; Briseis grieves most, saying that Achilles took from her every bondmaid's task and held her like a wife, and that some new Achaean master will bear her to Sparta or Argos (FT03-12).
-  4. The Nereids and the Muses come to mourn; Thetis laments; Calliope counsels her to forbear, recalling that her own son Orpheus died; Thetis and the Muses watch through the night; the Danaans weep many days (FT03-13).
-  5. Cassandra wakes on Pergamus with the names on her lips; the palace does not believe her; the days pass with the Achaean camp silent and the Trojans waiting (invented frame).
-- **Chapter turn / outcome:** The gods themselves mourn Achilles; the city cannot see that the grief of a goddess is the beginning of its end.
-- **Continuity & rule links:** T29.01; AET-09; FT03-10–FT03-13; W-001, W-002, W-003; `achaean_camp`, `troy`.
-- **Divine mediation:** The Achaean rite and Athena's ambrosia are mediated through Cassandra's prophetic sight; no scene on Olympus.
-- **Canon basis / invented:** T29.01; AET-09; FT03-10–FT03-13. `Invented (Gap)`: the vision frame on Pergamus, how Cassandra learns of the Achaean rites, and her waking.
+  4. The Nereids and the Muses come to mourn; Thetis laments. Calliope recalls the death of Orpheus, counsels Thetis to forbear, and says Fate will bring down Troy. Thetis and the Muses watch through the night; the Danaans weep many days (FT03-13).
+  5. Cassandra wakes on Pergamus with the mourners' names on her lips and tells Priam of Calliope's warning. He takes it for the effect of a night spent watching and asks Idaeus for news from the gate instead. The camp does not muster as the days pass, and the Trojans begin to take the quiet for relief (invented frame).
+- **Chapter turn / outcome:** The gods themselves mourn Achilles; Cassandra hears Troy's fall foretold in a lament the city cannot hear.
+- **Continuity & rule links:** T29.01; AET-09; FT03-10–FT03-13; OD24-02; W-001, W-002, W-003, W-012; `achaean_camp`, `troy`.
+- **Divine mediation:** Cassandra hears only the general lament from the court. The rites, particular laments, Athena's ambrosia, and Calliope's warning are all perceived through her prophetic sight on Pergamus.
+- **Canon basis / invented:** T29.01; AET-09; FT03-10–FT03-13. `Invented (Gap)`: the conversation with Polyxena, the vision frame and waking on Pergamus, Iphis's care for Briseis, the placement of Achilles's arms, and Cassandra's report to Priam.
+- **Draft:** [Chapter 8 — The Laying-Out of Achilles](chapters/book-2/chapter-08.md), 2,953 words. Achilles remains laid out in the sea-purple robe with his arms kept at the hut. The ships stay put, and Cassandra watches for a pyre.
 
 #### Chapter 9 — The Pyre
 
@@ -1163,6 +1164,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — days after the laying-out: the pyre → the burial (T29.02–T29.03, T30.01).
 - **POV character:** Hecuba
 - **Graph route:** `troy` *(the pyre at `achaean_camp`; Thetis: `troy` → [divine, time unstated] → `white_island`, offstage to Hecuba; Glaucus: `troy` → [divine, time unstated] → `lycia`)*
+- **Handoff from Ch. 8:** The Achaeans have been mourning without taking the field. Achilles is still laid out in his quarters; Cassandra has warned Priam of Calliope's words and is watching for the pyre. Glaucus's burial is still ahead.
 - **Chapter objective:** Hecuba wants to know what the smoke over the Achaean camp means and whether the gods have at last turned from the Achaeans.
 - **Core beats:**
   1. The Achaeans build Achilles's pyre from wood brought from Ida; they offer Trojan captives, horses, bulls, sheep, swine, mantles, gold, amber, oil, honey, wine, and incense; the Myrmidons cut their hair and Briseis lays her shorn tresses on the corpse; Zeus sends Hermes to Aeolus to summon the North Wind and West Wind; the pyre burns all day and night (FT03-14).

@@ -704,6 +704,10 @@ digraph StoryMap {
     // Book 2 Ch. 7: Aias carries Achilles to the ships, with Odysseus
     // covering the return and two Greeks carrying the shield and spear
     // (AET-08, FT03-10). Hecuba sees them leave from the Scaean tower.
+    // Book 2 Ch. 8 (T29.01): Cassandra walks between Priam's court, Pergamus
+    // and the hall within troy. Idaeus goes from the hall to the gate watch.
+    // The laying-out and the Nereids' arrival from the near shore are local
+    // to achaean_camp and reach Cassandra in prophetic sight, not by travel.
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
@@ -772,6 +776,8 @@ digraph StoryMap {
     // two edges (IL20-01–IL20-02); Achilles hears Athena from the camp.
     // Ch. 28: Thetis brings Zeus's ransom command; Hermes returns before
     // dawn to wake Priam (IL24-03, IL24-12).
+    // Book 2 Ch. 8: Athena's descent is offstage; Cassandra sees her
+    // preserve Achilles at the Myrmidon hut (FT03-11).
     olympus -> achaean_camp [
         label="Hephaestus makes new armour for Achilles on Olympus; Thetis brings it to him at\ndawn (Iliad XVIII, lines 1776–1814; XIX, lines 1820–1826)",
         mode="divine", time="unstated",
