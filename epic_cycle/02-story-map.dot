@@ -504,6 +504,9 @@ digraph StoryMap {
         label="Diomede brings Philoctetes from Lemnos; Machaon heals him;\nhe kills Alexandrus (Little Iliad Fr.1). P05: Diomedes and Odysseus\nfetch Philoctetes in Fall of Troy IX, and Podaleirius heals him\n(non-canon healer under C-015). P07: Sophocles's Philoctetes ends with\nPhiloctetes sailing to Troy at Heracles's command; C-024 rules Tier 1\norder and bringer, C-025 rules Machaon as healer over Asclepius",
         mode="ship", time="unstated"
     ];
+    // Book 2 Chs. 15–16: this is a single passage, without landfalls before
+    // the Achaean landing. Ida, Chryse, Sigeum and Achilles's barrow, the
+    // Calydnae, Tenedos, and Eleus are sightlines from aboard (FT07-06).
     scyros -> troy [
         label="Odysseus brings Neoptolemus from Scyros and gives him\nAchilles' arms; ghost of Achilles appears (Little Iliad Fr.1).\nP05: Odysseus and Diomedes bring Neoptolemus in Fall of Troy\nVI–VII; he wears his father's arms and kills Eurypylus (FT08).\nP07: Sophocles's Philoctetes places Neoptolemus with Odysseus at Lemnos\nbefore Philoctetes is fetched (C-024 rules the Tier 1 order);\nNeoptolemus reports a two-day voyage to Sigeum (lines 10092–10093),\na Tier 3 duration only",
         mode="ship", time="unstated"
@@ -852,7 +855,8 @@ digraph StoryMap {
     // ---------- EDGES: The Fall of Troy (P05) ----------
     achaean_camp -> scyros [
         label="Odysseus and Diomedes sail from the Achaean ships to Scyros to bring\nAchilles' son Neoptolemus; he returns with them and is given Achilles' arms\n(Fall of Troy VI–VII, lines 4678–4731, 5551–5617; Little Iliad Fr.1);\nroute and duration not stated",
-        mode="ship", time="unstated"
+        mode="ship", time="unstated",
+        note="Book 2 Ch. 15: also used offstage by the earlier bearer of news of Achilles's death (FT07-04; the bearer is Invented (Gap))."
     ];
     // Patroclus's earlier voyage with Lycaon from Achilles's quarters is
     // recalled in Book 1 Ch. 25 (CYP-37; IL21-02).

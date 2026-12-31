@@ -48,7 +48,7 @@ A man in a bright helmet broke away from the Greeks and stopped over him. He wai
 
 “Menelaus,” Idaeus said beside her. He had picked up his staff. She had not asked.
 
-She left him to watch and went down. She meant to have the bearers ready by the time the road was clear. On the turn of the stair she put her hand out to the stone as she had when she came down to meet Hector’s horses with Alexandrus lying in the car. That day he had gripped her wrist to let her know he had had enough water. She caught herself looking among the people at the gate for someone she could send to fetch a cup.
+She left him to watch and went down. She meant to have the bearers ready by the time the road was clear. On the turn of the stair she put her hand out to the stone. When Aias struck him down, she had heard Hector’s chariot come in under the wall and found Alexandrus later in the room off the hall. He had gripped her wrist to let her know he had had enough water. She caught herself looking among the people at the gate for someone she could send to fetch a cup.
 
 ***
 

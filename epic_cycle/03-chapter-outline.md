@@ -1287,14 +1287,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Setups / payoffs:** Demonstrates SP-07 (the captive seer's counsel brings Philoctetes to Troy) and pays off SP-08 (Heracles's bow).
 - **Divine mediation:** Cassandra reports hearing Hera's handmaids at Athena's temple. Hecuba has no independent sight of them.
 - **Canon basis / invented:** T33.04, T34.01; LIL-08, LIL-09; FT10-04, FT10-06–FT10-07; C-016. `Invented (Gap)`: Hecuba's vigil and the close view from the tower, Deiphobus's account of the wounds and his recovery of the body, the form of Menelaus's outrage, the laying-out in Priam's hall, the burial beside Hector's barrow, and the wedding at the hearth altar.
-- **Draft:** [Chapter 14 — The Death of Alexandrus](chapters/book-2/chapter-14.md), 2,947 words. Alexandrus lies beside Hector's barrow, Helen leaves the wedding with Deiphobus, and Hecuba keeps the gate watch for Helenus. Philoctetes has his bow at the ships.
+- **Draft:** [Chapter 14 — The Death of Alexandrus](chapters/book-2/chapter-14.md), 2,953 words. Alexandrus lies beside Hector's barrow, Helen leaves the wedding with Deiphobus, and Hecuba keeps the gate watch for Helenus. Philoctetes has his bow at the ships.
 
 #### Chapter 15 — The Son of Achilles
 
 - **Target words:** 3,100
-- **Timeline stamp:** Tenth year — days after Deiphobus's marriage: the Achaean assembly → the departure from Scyros (T35.01–T35.02).
+- **Timeline stamp:** Tenth year — days after Deiphobus's marriage: the Achaean assembly (reported) → the envoys reach Scyros → departure the following morning → sight of Troy before landing (T35.01–T35.02).
 - **POV character:** Neoptolemus
-- **Graph route:** `scyros` → [ship, time unstated] → `troy` *(offstage to Neoptolemus: `achaean_camp` → [ship, time unstated] → `scyros`, reported by Odysseus and Diomedes)*
+- **Graph route:** Within `scyros`: turning ground at the palace gate → forecourt, hall, and rooms → harbour on foot. `scyros` → [ship, time unstated] → `troy`; the landmarks are seen from aboard. The earlier bearer of the news and the envoys travel offstage by `achaean_camp` → [ship, time unstated] → `scyros`.
 - **Handoff from Ch. 14:** Alexandrus is dead and buried. Deiphobus has married Helen. The Achaeans still hold Helenus, and Philoctetes remains with the host and keeps Heracles's bow.
 - **Chapter objective:** Neoptolemus wants to know who has come to Scyros and whether he can be what his father was.
 - **Core beats:**
@@ -1304,15 +1304,18 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   4. Neoptolemus leaves Scyros with twenty men chosen by Deidameia as trustiest; Poseidon grants fair voyage (FT07-06). The ship passes the peaks of Ida, Chrysa, Smintheus's shrine, the Sigean strand, Achilles's tomb (which Odysseus does not point out), the isles of Calydnae, Tenedos, and the fane of Eleus and Protesilaus's tomb with its towering elms, whose topmost boughs wither when they see Troy (FT07-06).
   5. Neoptolemus sees the walls of Troy and the plain where his father died.
 - **Chapter turn / outcome:** Neoptolemus leaves Scyros and his mother to become Achilles's son at Troy; the ship crosses to the shore of the war.
-- **Continuity & rule links:** T35.01–T35.02; LIL-10; FT06-01–FT06-03, FT07-04–FT07-06; PH-14, PH-19; C-024; Q-015 (Odysseus and Diomedes, not Phoenix, fetch Neoptolemus); `scyros`, `tenedos`, `troy`, `mount_ida`, `chryse`, `achaean_camp`.
-- **Canon basis / invented:** T35.01–T35.02; LIL-10; FT06-01–FT06-03, FT07-04–FT07-06; Q-015. `Invented (Gap)`: Neoptolemus's private thoughts on Scyros, his leave-taking, and the passage past Achilles's tomb.
+- **Continuity & rule links:** T35.01–T35.02; AET-08 (Aias carries Achilles's body; Odysseus covers him), LIL-10; FT06-01–FT06-03, FT07-04–FT07-06; PH-14, PH-19; C-015, C-024; Q-015 (Odysseus and Diomedes fetch Neoptolemus); W-001, W-003, W-009–W-011. Odysseus promises Achilles's second set of arms; it and the Pelian spear remain at the camp until Ch. 16.
+- **Divine mediation:** Neoptolemus hears Calchas's words from the envoys. The libation and the wind that holds overnight convey Poseidon's favour.
+- **Canon basis / invented:** T35.01–T35.02; LIL-10; FT06-01–FT06-03, FT07-04–FT07-06; Q-015. `Invented (Gap)`: the earlier sailor's report, the conversation at the palace gate, the supper and delayed disclosure, the groom among Deidameia's twenty, the mended wall recalled from Book 1 Ch. 4, and the staging of the sea passage and libation.
+- **Draft:** [Chapter 15 — The Son of Achilles](chapters/book-2/chapter-15.md), 3,043 words. Neoptolemus sees Troy and the fighting at the Achaean rampart from the ship. He has passed his father's barrow without learning whose it is. Ch. 16 opens with the landing and the handover of the arms.
 
 #### Chapter 16 — The Shade of My Father
 
 - **Target words:** 2,900
 - **Timeline stamp:** Tenth year — arrival day → night (T35.03).
 - **POV character:** Neoptolemus
-- **Graph route:** `troy` *(Neoptolemus: `scyros` → [ship, time unstated] → `troy`; landing at the Achaean ships, then battle on the plain)*
+- **Graph route:** Arrival on the existing `scyros` → [ship, time unstated] → `troy` passage from Ch. 15; landing at the Achaean ships, then battle at the Achaean wall.
+- **Handoff from Ch. 15:** Neoptolemus is still aboard with Odysseus, Diomedes, and Deidameia's twenty men. He sees men defending the rampart. Odysseus has promised him Achilles's arms, which await them in camp.
 - **Chapter objective:** Neoptolemus wants to receive his father's arms and prove himself in battle; he wants to know whether his father's ghost has anything to say to him.
 - **Core beats:**
   1. Arrival at the Achaean ships; the Argives are hard pressed; Diomedes urges arms; Odysseus outfits them; Neoptolemus puts on his father's arms, which lie light on him; Odysseus, Diomedes, Leonteus, and Neoptolemus drive the Trojans from the wall (FT07-07).
