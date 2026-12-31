@@ -879,7 +879,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | :--- | :--- | :--- | :---: |
 | The Amazon | After Hector's burial, days unstated | T24.01–T24.03, T25.01, T24.04: Penthesileia comes from Thermodon; she fights; Achilles kills her; Achilles kills Thersites; the Trojans bury her beside Laomedon | 1–3 |
 | Memnon | After Penthesileia's burial, days unstated | T25.02, T26.01–T27.03: Achilles purified on Lesbos; Memnon comes from Aethiopia and feasts at Troy; Antilochus killed; Memnon killed; Eos takes him | 4–6 |
-| Achilles's death and funeral | Same battle day → days of mourning | T28.01–T28.03, T29.01–T29.03, T30.01–T30.02: Achilles killed by Paris and Apollo; struggle for the body; laying-out; pyre; White Island; burial of Glaucus; funeral games | 6–10 |
+| Achilles's death and funeral | Dawn after Memnon's death → mourning and funeral games | T28.01–T28.03, T29.01–T29.03, T30.01–T30.02: Achilles killed by Paris and Apollo; struggle for the body; laying-out; pyre; White Island; burial of Glaucus; funeral games | 6–10 |
 | The arms and Aias | After the games | T31.01–T32.01: the arms awarded to Odysseus; Aias mad, dead, buried | 11–12 |
 | Helenus, Philoctetes, Alexandrus | After Aias's burial, days unstated | T33.01–T33.04, T34.01: Helenus caught and prophesies; Philoctetes fetched, healed, kills Paris; Deiphobus marries Helen | 13–14 |
 | Neoptolemus and Eurypylus | After Deiphobus's marriage, days unstated | T35.01–T36.03: the Scyros mission; Neoptolemus arrives and takes his arms; Eurypylus arrives, kills Machaon, is killed by Neoptolemus | 15–18 |
@@ -1082,7 +1082,8 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Target words:** 3,100
 - **Timeline stamp:** Tenth year — the battle day after Memnon's feast, dawn → afternoon (T27.01–T27.02).
 - **POV character:** Hecuba
-- **Graph route:** `troy`
+- **Graph route:** Within `troy`: Priam's palace court and hall → Scaean tower → inside the Scaean gates, on foot. Memnon and the bread carriers go out to the Aethiopians on the plain; the watch, Idaeus, and bearers bring word and wounded men to the hall on foot. The Achaeans reach the field via the existing `achaean_camp` → [foot and chariot, times unstated] → `troy` edges. The rout towards the shore and Achilles's pursuit stay on the plain.
+- **Handoff from Ch. 4:** Memnon rested in Priam's house while the Aethiopians camped on the plain. The king ordered bread sent out before dawn. Polyxena passes on what Cassandra heard of Zeus's warning.
 - **Chapter objective:** Hecuba wants Memnon to save the city and to hold the palace while the day's news comes from the field.
 - **Core beats:**
   1. In the battle Achilles kills Thalius and Mentes and many others; Memnon kills Pheron and Ereuthus of Thryus; Antilochus kills an Aethiop comrade of Memnon; Memnon kills Antilochus son of Nestor, the spear piercing above the breast to the heart (FT02-04; AET-06).
@@ -1091,8 +1092,10 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   4. Nestor appeals to Achilles to save Antilochus's corpse. Achilles fights Memnon with spear and then sword; Achilles plunges his sword under Memnon's breast-bone and kills him; the Myrmidons strip the dead man's arms; the Trojans flee and Achilles pursues (FT02-07; AET-06).
   5. From the wall Hecuba sees the Trojan flight turn toward the city; the women take heart, and then see Achilles driving on.
 - **Chapter turn / outcome:** Memnon is dead and Achilles still holds the field, driving the Trojans to the walls; the last great ally has fallen in a day.
-- **Continuity & rule links:** T27.01–T27.02; AET-06; FT02-04–FT02-07; W-005.
-- **Canon basis / invented:** T27.01–T27.02; AET-06; FT02-04–FT02-07. `Invented (Gap)`: Hecuba's vantage on the wall and the palace's reaction to the day's reports.
+- **Continuity & rule links:** T27.01–T27.02; AET-05–AET-06; FT02-04–FT02-07; W-005, W-006, W-010. The Myrmidons take Memnon's armour; his body remains on the plain.
+- **Divine mediation:** Zeus's warning reaches Hecuba through Polyxena. Eos's response follows in Ch. 6.
+- **Canon basis / invented:** T27.01–T27.02; AET-06; FT02-04–FT02-07. `Invented (Gap)`: Hecuba's dawn exchange with Memnon, the wounded received in Priam's hall, Hecuba's vantage on the tower, the field witnesses and their reports, the red cord identifying the son of Pyrrhasus, and the rescue at the gates before Hecuba orders them barred.
+- **Draft:** [Chapter 5 — The Son of Dawn](chapters/book-2/chapter-05.md), 3,140 words. Hecuba bars the Scaean gates after the wounded man and the last group reach her. Achilles is still outside and advancing; the Myrmidons have stripped Memnon's body and left it on the field.
 
 #### Chapter 6 — The Grief of Eos
 
@@ -1100,7 +1103,8 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — the evening of Memnon's death (Eos) → the next dawn (Antilochus's burial; Achilles's death) → evening (T27.03, T28.01–T28.02).
 - **POV character:** Cassandra
 - **Graph route:** `troy` *(Memnon's body: `troy` → [divine, time unstated] → off-map Aesopus; Apollo's action is divine, at `troy`)*
-- **Chapter objective:** Cassandra wants to see what the gods mean by this day; she watches the last hope die and then watches Achilles come to the wall.
+- **Handoff from Ch. 5:** The Scaean gates are barred. Memnon's body lies on the field, stripped of its armour. Achilles has driven the Trojans back to the wall; Apollo has yet to appear.
+- **Chapter objective:** Cassandra wants to see what the gods mean by these losses; she witnesses Eos's grief and then sees Achilles come to the wall again.
 - **Core beats:**
   1. Eos palls herself in clouds; her Light Breathings come down, catch up Memnon's body, and bear him through silver mists; blood-gouts from his limbs become the river Paphlagoneion, which once a year turns to blood with a foul stench; the Aethiopians are changed into birds called "the Memnons", which still wheel over his tomb with wailing cries; the winds set his corpse by the river Aesopus, where the Nymphs plant a grove around his barrow; Eos laments with twelve maidens and the Pleiads, then returns to heaven after Zeus thundered (FT02-08). Under C-018 canon: Eos obtained immortality for her son from Zeus and bestowed it on him (AET-06); the burial by the Aesopus and the "Hades or Elysium" notice are Tier 2 texture only.
   2. At dawn the Pylian spearmen carry Antilochus's corpse to the ships and bury him by the Hellespont; Achilles, wroth for Antilochus, arms for vengeance on the Trojans (FT03-01).
@@ -1575,6 +1579,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | Chapters | Route | Edge(s) on the graph | Mode / time |
 | :--- | :--- | :--- | :--- |
 | Ch. 4 (offstage to Cassandra) | `troy` → `lesbos` → `troy` | `troy -> lesbos`, `lesbos -> troy` (AET-04) | ship / unstated |
+| Ch. 5 (reported to Hecuba) | Achaean advance: `achaean_camp` → `troy` | Existing foot and chariot edges (FT02-04) | foot and chariot / unstated |
 | Ch. 9 (offstage to Hecuba) | `troy` → `white_island`; `troy` → `lycia` | `troy -> white_island` (divine, AET-09); `troy -> lycia` (divine, FT04-01) | divine / unstated |
 | Ch. 13 (offstage to Cassandra) | `achaean_camp` → `lemnos` → `troy` | `achaean_camp -> lemnos`, `lemnos -> troy` (LIL-07; FT09-06–FT09-07) | ship / unstated |
 | Ch. 15 | `achaean_camp` → `scyros` (offstage, the envoys), then `scyros` → `troy` (Neoptolemus) | `achaean_camp -> scyros`, `scyros -> troy` (LIL-10; FT07-04–FT07-06) | ship / unstated |
@@ -1585,7 +1590,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | Ch. 27 | Captives to the ships at `troy`; the fleet: `troy` → `thrace` | `troy -> achaean_camp` (captives to the ships); `troy -> thrace` (HE-06; FT14-08–FT14-09) | ship / unstated |
 | Ch. 29 (offstage) | The stone of Hecuba carried across the Hellespont | `thrace -> troy` (FT14-08; the far side of the Hellespont) | ship / unstated |
 
-- **Single-node chapters:** Ch. 1–3, 5–8, 10–12, 14, 16–17, 20, and 23–26 are staged at `troy`; Ch. 28–30 are staged at `thrace`; no movement between nodes is staged in them.
+- **Single-node POV routes:** Ch. 1–3, 5–8, 10–12, 14, 16–17, 20, and 23–26 are staged at `troy`; Ch. 28–30 are staged at `thrace`.
 - **Stated durations:** every edge used is `time="unstated"`. The stated durations in the Book 2 span are the tenth year of the war (FT06-02; FT08-09), the three days of building the Horse (FT12-04), the two-day burial truce (FT07-03), the seventeen days of mourning before Achilles's pyre (OD24-02), and the three dawns at the Thracian Chersonesus (HE-06). No travel duration is invented.
 - **Offstage / non-POV movements** (cited but not part of the POV's own route): Achilles `troy -> lesbos -> troy` (Ch. 4); Odysseus and Diomedes `achaean_camp -> lemnos -> troy` (Ch. 13); Odysseus and Diomedes `achaean_camp -> scyros` and Neoptolemus `scyros -> troy` (Ch. 15–16); Thetis `troy -> white_island` and Apollo `troy -> lycia` (Ch. 9); Aeneas's followers `troy -> mount_ida` (Ch. 21); the main body `troy -> tenedos` (Ch. 19) and `tenedos -> troy` (Ch. 22); the fleet `troy -> thrace` (Ch. 27); the stone across the Hellespont (Ch. 29). Each is on an existing DOT edge or explicitly noted as a divine withdrawal with no route node.
 - **No superseded or invented route is used.** The dashed `sparta -> troy` edge (C-004) is not used. No travel duration is stated that the source does not state.

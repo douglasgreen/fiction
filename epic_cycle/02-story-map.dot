@@ -684,6 +684,9 @@ digraph StoryMap {
     ];
     // Ch. 24: Achilles dismounts inside the breach and crosses on foot
     // with the Myrmidons; Automedon follows on the chariot edge below.
+    // Book 2 Ch. 5 (FT02-04–FT02-07): the Achaean advance from the ships
+    // uses the existing foot and chariot edges below. The battle, the
+    // retreat towards the shore and the reports to Priam's hall stay in troy.
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
