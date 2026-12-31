@@ -964,7 +964,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | 3 | Hecuba | Tenth year — same day, afternoon → next dawn | `troy` | 3,000 | Achilles kills Penthesileia; Thersites is killed; the Trojans bury her beside Laomedon | Payoff: SP-01 |
 | 4 | Cassandra | Tenth year — days after the burial | `troy` | 3,000 | Achilles is purified on Lesbos; Memnon feasts in Troy; Polydamas advises returning Helen; Paris shouts him down | Setup: SP-02 |
 | 5 | Hecuba | Tenth year — the battle day after the feast | `troy` | 3,100 | Memnon kills Antilochus, spares Nestor, and is killed by Achilles | |
-| 6 | Cassandra | Tenth year — evening of Memnon's death → next evening | `troy` | 3,000 | Eos takes Memnon's body; Apollo warns Achilles; Achilles is killed by Paris and Apollo | Payoff: SP-03; Setup: SP-04; Plot Point 1 |
+| 6 | Cassandra | Tenth year — evening of Memnon's death → late next afternoon | `troy` | 3,000 | Eos takes Memnon's body; Apollo warns Achilles; Achilles is killed by Paris and Apollo | SP-03 (Memnon); Setup: SP-04; Plot Point 1 |
 | 7 | Hecuba | Tenth year — same day, afternoon → night | `troy` | 3,000 | The fight for Achilles's body; Glaucus killed; Aeneas and Paris wounded; the Achaeans carry the body away | |
 | 8 | Cassandra | Tenth year — that night → many days | `troy` | 2,900 | The laying-out of Achilles; Briseis's lament; Thetis and the Muses mourn | |
 | 9 | Hecuba | Tenth year — days after, the pyre → burial | `troy` | 3,000 | Achilles's pyre; bones in the golden urn; Thetis takes him to the White Island; Glaucus is buried | Payoff: SP-03; Setup: SP-13 |
@@ -1100,29 +1100,31 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 #### Chapter 6 — The Grief of Eos
 
 - **Target words:** 3,000
-- **Timeline stamp:** Tenth year — the evening of Memnon's death (Eos) → the next dawn (Antilochus's burial; Achilles's death) → evening (T27.03, T28.01–T28.02).
+- **Timeline stamp:** Tenth year — the evening of Memnon's death (Eos takes him) → the next dawn (Eos's gift and Antilochus's burial) → late afternoon (Achilles's death; T27.03, T28.01–T28.02).
 - **POV character:** Cassandra
-- **Graph route:** `troy` *(Memnon's body: `troy` → [divine, time unstated] → off-map Aesopus; Apollo's action is divine, at `troy`)*
+- **Graph route:** Within `troy`: Scaean gates → tower steps → Pergamus → gate road → Scaean tower, on foot. The Pylians carry Antilochus on the existing `troy` → [foot, time unstated] → `achaean_camp` edge and bury him by the Hellespont; Achilles advances on the reverse foot edge. Apollo descends and returns on the existing divine edges between `olympus` and `troy`. The Light Breathings carry Memnon off the plain; the Aesopus and Paphlagoneion appear in Cassandra's vision, without an established itinerary.
 - **Handoff from Ch. 5:** The Scaean gates are barred. Memnon's body lies on the field, stripped of its armour. Achilles has driven the Trojans back to the wall; Apollo has yet to appear.
-- **Chapter objective:** Cassandra wants to see what the gods mean by these losses; she witnesses Eos's grief and then sees Achilles come to the wall again.
+- **Chapter objective:** Cassandra wants to bring Memnon home for burial. When Eos takes him, Cassandra tries to get the city to heed what she sees at the ships and at the wall.
 - **Core beats:**
-  1. Eos palls herself in clouds; her Light Breathings come down, catch up Memnon's body, and bear him through silver mists; blood-gouts from his limbs become the river Paphlagoneion, which once a year turns to blood with a foul stench; the Aethiopians are changed into birds called "the Memnons", which still wheel over his tomb with wailing cries; the winds set his corpse by the river Aesopus, where the Nymphs plant a grove around his barrow; Eos laments with twelve maidens and the Pleiads, then returns to heaven after Zeus thundered (FT02-08). Under C-018 canon: Eos obtained immortality for her son from Zeus and bestowed it on him (AET-06); the burial by the Aesopus and the "Hades or Elysium" notice are Tier 2 texture only.
+  1. Idaeus cannot go out for Memnon while the gates are barred. Eos palls herself in clouds, and her Light Breathings bear Memnon away. His blood becomes the Paphlagoneion, which turns to foul-smelling blood once a year, and the Aethiopians outside Troy become the birds called Memnons. The Aesopus, its grove and mound appear as Tier 2 vision imagery (FT02-08; C-018). Eos laments with twelve maidens and the Pleiads, obtains immortality for Memnon from Zeus and bestows it on him before returning with the dawn (AET-06).
   2. At dawn the Pylian spearmen carry Antilochus's corpse to the ships and bury him by the Hellespont; Achilles, wroth for Antilochus, arms for vengeance on the Trojans (FT03-01).
   3. Achilles routs the Trojans toward the city; Apollo, wroth at the slaughter, descends and warns him to draw back before an Olympian god abases his pride; Achilles defies him and threatens to smite him (FT03-02).
-  4. Apollo vanishes into cloud and shoots a baleful shaft that leaps to Achilles's ankle (FT03-03). Under C-013 canon: Achilles is killed by Paris and Apollo (AET-07); Paris's arrow and Apollo's shaft strike together, and Apollo's deadly darkness hides the archer (FT03-03–FT03-04: the arrow is caught by a gust of wind and given back to Apollo as he treads Zeus's threshold).
+  4. Apollo vanishes into cloud, hiding Paris. Paris's arrow and Apollo's shaft strike Achilles's ankle together (AET-07; C-013; FT03-03). Achilles draws out both. Paris's shaft falls on the road; a gust returns the divine shaft to Apollo at Zeus's threshold (FT03-04).
   5. Achilles says his heart forebodes that Apollo smote him and recalls Thetis's prophecy that by Apollo's shafts he would die before the Scaean gates (FT03-03). Dying, he still kills Orythaon, Hipponous, and Alcathous and many fleeing Trojans; his limbs grow chill, he leans on his spear, shouts a threat against the Trojans, and falls and dies (FT03-06).
 - **Chapter turn / outcome:** Achilles is dead. **Plot Point 1.**
 - **Continuity & rule links:** T27.03, T28.01, T28.02; AET-06, AET-07; FT02-08, FT03-01–FT03-04, FT03-06; C-013, C-018; W-001, W-002, W-003, W-009.
-- **Setups / payoffs:** Pays off Book 1 SP-13 (Xanthus's and Hector's prophecies of Achilles's death by a man and a god); seeds SP-04 (Apollo's warning and Achilles's death by Paris and Apollo).
-- **Divine mediation:** Eos's carrying-off of Memnon, Apollo's cloud and shaft, and the gods' pleasure are seen only as Cassandra perceives them from Pergamus and in her prophetic sight. FT03-05 (Hera upbraiding Apollo before the gods) is not staged.
-- **Canon basis / invented:** T27.03, T28.01–T28.02; AET-06, AET-07; FT02-08, FT03-01–FT03-04, FT03-06; C-013. `Invented (Gap)`: Cassandra's vision frame, her vantage, and the moment the Trojans first know Achilles has fallen.
+- **Setups / payoffs:** Eos's removal of Memnon establishes the first half of SP-03, echoed by Thetis in Ch. 9. Pays off Book 1 SP-13 (Xanthus's and Hector's prophecies of Achilles's death by a man and a god) and seeds SP-04 (Apollo's warning and Achilles's death by Paris and Apollo).
+- **Divine mediation:** Eos's actions and the rites at the ships reach Cassandra on Pergamus. At the Scaean tower, Cassandra perceives Apollo's warning, the two archers through his cloud, the return of his shaft, and a moment of divine pleasure. FT03-05 (Hera upbraiding Apollo before the gods) is not staged.
+- **Canon basis / invented:** T27.03, T28.01–T28.02; AET-06, AET-07; FT02-08, FT03-01–FT03-04, FT03-06; C-013, C-018. `Invented (Gap)`: the linen brought for Memnon and sent to Hecuba's hall, the exchanges with Idaeus and Polydamas, Cassandra's vision frame, the staging of Eos's petition and the two simultaneous shots, and Cassandra's announcement from the tower.
+- **Draft:** [Chapter 6 — The Grief of Eos](chapters/book-2/chapter-06.md), 3,001 words. Achilles lies dead on the Scaean gate road with his armour, shield and spear. Alexandrus is outside, unhurt and still carrying his bow. Cassandra is coming down from the tower as the news spreads.
 
 #### Chapter 7 — The Body of Achilles
 
 - **Target words:** 3,000
-- **Timeline stamp:** Tenth year — same day, afternoon → night (T28.03).
+- **Timeline stamp:** Tenth year — same day, late afternoon → night (T28.03).
 - **POV character:** Hecuba
 - **Graph route:** `troy` *(the fight before `troy`)*
+- **Handoff from Ch. 6:** Word of Achilles's death is spreading from the Scaean tower. His body and gear lie outside the gates, untouched. Alexandrus is on the road and has yet to urge the Trojans to take the body.
 - **Chapter objective:** Hecuba wants to know whether the Trojans can seize Achilles's body and what the day has cost her city.
 - **Core beats:**
   1. Paris urges the Trojans to seize Achilles's corpse and drag it into Troy with Hector's horses (FT03-07). Glaucus, Aeneas, Agenor, and others attack the body; Aias son of Telamon bestrides it and defends it (FT03-07; AET-08).

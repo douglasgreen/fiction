@@ -687,6 +687,8 @@ digraph StoryMap {
     // Book 2 Ch. 5 (FT02-04–FT02-07): the Achaean advance from the ships
     // uses the existing foot and chariot edges below. The battle, the
     // retreat towards the shore and the reports to Priam's hall stay in troy.
+    // Book 2 Ch. 6 (FT03-01–FT03-02): Achilles advances again after
+    // Antilochus's burial. Cassandra watches from within troy.
     achaean_camp -> troy [
         label="Achaeans carry the war to Troy: Achilles drives the Trojans inside and kills\nHector before the Scaean gates (Iliad XX–XXII); time not stated",
         mode="foot", time="unstated",
@@ -697,6 +699,8 @@ digraph StoryMap {
     // It also covers the earlier move from Priam's vineyard to Achilles's
     // quarters, recalled before Patroclus's voyage with Lycaon (IL21-02).
     // At the Ch. 26–27 handoff the Achaean footmen return by this edge (IL23-01).
+    // Book 2 Ch. 6: the Pylians carry Antilochus back at dawn (FT03-01).
+    // Cassandra perceives their arrival and the shore burial from Pergamus.
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
@@ -773,6 +777,7 @@ digraph StoryMap {
     // Ch. 26: Athena descends before bringing Hector to a stand (IL22-03).
     // Ch. 28: Iris brings Zeus's message to Priam; Hermes descends to the
     // plain to meet the chariot and waggon at the river (IL24-04, IL24-07).
+    // Book 2 Ch. 6: Apollo descends to the Scaean gate road (FT03-02).
     olympus -> troy [
         label="Athena descends to the field before Troy to break the truce; later Hera and\nAthena come to help the Achaeans against Ares (IL04-01–IL04-02; IL05-10)",
         mode="divine", time="unstated",
@@ -780,6 +785,10 @@ digraph StoryMap {
     ];
     // At the Ch. 28–29 handoff Hermes leaves the Trojans at the Xanthus ford
     // and returns to Olympus (Iliad XXIV, line 2344).
+    // Book 2 Ch. 6: Apollo's return is glimpsed at Zeus's threshold, where
+    // the wind gives him back his shaft (FT03-04). The Aesopus and
+    // Paphlagoneion appear only in Cassandra's sight as the Light
+    // Breathings take Memnon off the plain (FT02-08; C-018).
     troy -> olympus [
         label="Iris takes the wounded Aphrodite to Olympus; later the wounded Ares goes to\nOlympus, and Hera and Athena return (IL05-07; IL05-10)",
         mode="divine", time="unstated",
