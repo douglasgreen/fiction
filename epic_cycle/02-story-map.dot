@@ -506,8 +506,8 @@ digraph StoryMap {
         label="Odysseus brings Neoptolemus from Scyros and gives him\nAchilles' arms; ghost of Achilles appears (Little Iliad Fr.1).\nP05: Odysseus and Diomedes bring Neoptolemus in Fall of Troy\nVI–VII; he wears his father's arms and kills Eurypylus (FT08).\nP07: Sophocles's Philoctetes places Neoptolemus with Odysseus at Lemnos\nbefore Philoctetes is fetched (C-024 rules the Tier 1 order);\nNeoptolemus reports a two-day voyage to Sigeum (lines 10092–10093),\na Tier 3 duration only",
         mode="ship", time="unstated"
     ];
-    troy -> white_island [
-        label="Thetis catches Achilles from the pyre and transports him\nto the White Island (Aethiopis Fr.1)",
+    achaean_camp -> white_island [
+        label="Thetis catches Achilles from the pyre at the ships and transports him\nto the White Island (Aethiopis Fr.1; C-019)",
         mode="divine", time="unstated"
     ];
     troy -> mount_ida [
@@ -673,9 +673,9 @@ digraph StoryMap {
         note="pre-war voyage"
     ];
     troy -> lycia [
-        label="Apollo removes Sarpedon's body from the field and prepares it;\nDeath and Sleep carry it to Lycia for burial (Iliad XVI, lines 1586–1588)",
+        label="Apollo prepares Sarpedon; Death and Sleep carry him to Lycia (IL16-09).\nApollo takes Glaucus from his pyre and gives him to the winds to carry to Lycia (FT04-01).",
         mode="divine", time="unstated",
-        note="Offstage in Book 1 Ch. 21. The Achaeans have already taken the armour towards the ships by the foot route."
+        note="Sarpedon's passage is offstage in Book 1 Ch. 21. In Book 2 Ch. 9 the Glaucus pyre is outside the Dardanian gate; the destination reaches Hecuba through Cassandra's sight."
     ];
     lemnos -> achaean_camp [
         label="Eueneus son of Jason sends wine from Lemnos to the ships\nfor the feast on the burial day (Iliad VII, line 772; IL07-08)",
@@ -708,6 +708,9 @@ digraph StoryMap {
     // and the hall within troy. Idaeus goes from the hall to the gate watch.
     // The laying-out and the Nereids' arrival from the near shore are local
     // to achaean_camp and reach Cassandra in prophetic sight, not by travel.
+    // Book 2 Ch. 9: Idaeus goes to the camp gate under his herald's staff
+    // and returns on the reverse foot edge. The Argives carry the urn from
+    // their camp to the Hellespont foreland (troy) on that reverse edge.
     troy -> achaean_camp [
         label="Trojans break the Achaean wall and press the ships; fire is thrown on\nProtesilaus's ship (Iliad XII–XVI); time not stated",
         mode="foot", time="unstated",
@@ -738,7 +741,15 @@ digraph StoryMap {
     mount_ida -> achaean_camp [
         label="Meriones and the woodcutters bring Ida oak to the shore for the pyre\n(Iliad XXIII, line 2132; IL23-03)",
         mode="foot with pack mules", time="unstated",
-        note="Men and mules carry the split wood down through the brush and across the plain. They arrive the same day, before the procession; Briseis sees the loads and hears where they came from."
+        note="In Book 1 Ch. 27, men and mules bring the split wood down through the brush and across the plain. They arrive the same day; Briseis sees the loads. Book 2 Ch. 9 reuses the Ida round trip for Achilles's pyre (FT03-14), with no stated travel time."
+    ];
+    olympus -> aeolus [
+        label="Zeus sends Hermes to Aeolus to summon the winds for Achilles's pyre (FT03-14)",
+        mode="divine", time="unstated"
+    ];
+    aeolus -> achaean_camp [
+        label="Aeolus sends the North and West winds to fan Achilles's pyre at the ships (FT03-14)",
+        mode="divine", time="unstated"
     ];
     olympus -> mount_ida [
         label="Zeus seats himself on Mount Ida (Gargarus) to watch the battle\n(Iliad VIII, line 784; XI, lines 1058–1060)",

@@ -1161,22 +1161,23 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 #### Chapter 9 — The Pyre
 
 - **Target words:** 3,000
-- **Timeline stamp:** Tenth year — days after the laying-out: the pyre → the burial (T29.02–T29.03, T30.01).
+- **Timeline stamp:** Tenth year — the eighteenth day, after seventeen days and nights of mourning → the following day (T29.02–T29.03, T30.01; OD24-02).
 - **POV character:** Hecuba
-- **Graph route:** `troy` *(the pyre at `achaean_camp`; Thetis: `troy` → [divine, time unstated] → `white_island`, offstage to Hecuba; Glaucus: `troy` → [divine, time unstated] → `lycia`)*
+- **Graph route:** Within `troy`: Priam's hall → Scaean gates and tower → Priam's court → Dardanian gate and the pyre outside it → back inside the gate, on foot. Idaeus goes `troy` ↔ `achaean_camp` on foot and speaks under his herald's staff at the camp gate. Offstage: the woodcutters use `achaean_camp` ↔ `mount_ida` (foot with pack mules); the Argives carry the funeral vessels `achaean_camp` → `troy` (foot, Hellespont foreland). Hermes goes `olympus` → `aeolus`; the winds go `aeolus` → `achaean_camp`; Thetis takes Achilles `achaean_camp` → `white_island`; the winds bear Glaucus `troy` → `lycia` at Apollo's bidding. All travel times are unstated.
 - **Handoff from Ch. 8:** The Achaeans have been mourning without taking the field. Achilles is still laid out in his quarters; Cassandra has warned Priam of Calliope's words and is watching for the pyre. Glaucus's burial is still ahead.
 - **Chapter objective:** Hecuba wants to know what the smoke over the Achaean camp means and whether the gods have at last turned from the Achaeans.
 - **Core beats:**
   1. The Achaeans build Achilles's pyre from wood brought from Ida; they offer Trojan captives, horses, bulls, sheep, swine, mantles, gold, amber, oil, honey, wine, and incense; the Myrmidons cut their hair and Briseis lays her shorn tresses on the corpse; Zeus sends Hermes to Aeolus to summon the North Wind and West Wind; the pyre burns all day and night (FT03-14).
-  2. The Myrmidons gather Achilles's bones into a silver casket banded and starred with gold, then into a golden vase given by Thetis (made by Hephaestus, a gift of Dionysus); the Argives raise a barrow on the foreland's uttermost end beside the Hellespont (FT03-15). In the *Odyssey*, after seventeen days of mourning Achilles is burned on the eighteenth, his white bones placed in a golden vase made by Hephaestus, a gift of Dionysus, with Patroclus's bones, Antilochus's separate, and a tomb raised on a point jutting over the Hellespont (OD24-02; C-019).
-  3. Achilles's immortal horses mourn and wish to go to Podarge; the Fates hold them to serve Neoptolemus, the fourth after Poseidon, Peleus, and Achilles, and to bear him after death to the Elysian Plain by Zeus's decree (FT03-16).
-  4. Poseidon tells Thetis to end her mourning: Achilles will not abide with the dead but dwell with the gods like Herakles and Dionysus; Poseidon gives him a holy island in the Euxine Sea where he will be honoured as a god with incense and sacrifice; Thetis is comforted; the host goes to the ships; the Muses return to Helicon; the Nereids sink beneath the sea (FT03-17). Under C-019 the Euxine island is the White Island, where Thetis takes Achilles (AET-09).
+   2. As the fire burns, Poseidon tells Thetis that Achilles will dwell with the gods like Heracles and Dionysus. He gives Achilles a holy island in the Euxine, where he will receive incense and sacrifice (FT03-17). Thetis catches Achilles from the fire and takes him to that same island, the White Island (AET-09; C-019).
+   3. At dawn the Myrmidons quench the pyre with wine, gather Achilles's mortal bones in a silver casket banded and starred with gold, and put it into the golden urn made by Hephaestus. The urn, a gift from Dionysus to Thetis, already holds Patroclus's bones. Antilochus's bones are in a separate vessel under the same barrow on the Hellespont foreland (FT03-15; OD24-02; C-019).
+   4. The host returns to the ships, the Muses go back to Helicon, and the Nereids sink beneath the sea (FT03-17). Thetis has told Aias to wait for her and the prizes (FT04-03). Achilles's immortal horses mourn and wish to go to Podarge; the Fates hold them to serve Neoptolemus, the fourth after Poseidon, Peleus, and Achilles, and to bear him after death to the Elysian Plain by Zeus's decree (FT03-16).
   5. The Trojans burn Glaucus before the Dardanian gate; Apollo catches him from the pyre and gives him to the winds, which bear him to Lycia, where a granite rock and a stream called Glaucus are made for his monument (FT04-01).
 - **Chapter turn / outcome:** Achilles is honoured as a god and taken from the pyre; the Achaeans turn next to prizes and games; the gods have not turned from them.
-- **Continuity & rule links:** T29.02–T29.03, T30.01; AET-09, AET-10; FT03-14–FT03-17, FT04-01; C-019; OD24-02; W-002, W-006, W-009; `achaean_camp`, `white_island`, `lycia`, `mount_ida`.
+- **Continuity & rule links:** T29.02–T29.03, T30.01; AET-09, AET-10; FT03-14–FT03-17, FT04-01, FT04-03; C-019; OD24-02; W-002, W-003, W-006, W-009; `troy`, `achaean_camp`, `mount_ida`, `olympus`, `aeolus`, `white_island`, `lycia`.
 - **Setups / payoffs:** Pays off SP-03 and Book 1 SP-14. The golden urn kept in Achilles's quarters since Book 1 Ch. 27 already holds Patroclus's bones; it is the vessel shared at this burial. Seeds SP-13.
-- **Divine mediation:** The winds, the White Island, and Apollo's carrying of Glaucus are mediated through what Hecuba sees from Troy (the pyre's flame and smoke) and through report.
-- **Canon basis / invented:** T29.02–T29.03, T30.01; AET-09, AET-10; FT03-14–FT03-17, FT04-01; C-019. `Invented (Gap)`: Hecuba's vigil over the burning pyre, the palace's talk, and the way the news of the White Island reaches Troy.
+- **Divine mediation:** Hecuba sees the winds rise at Achilles's pyre and Glaucus's covered body lifted from the fire. Cassandra reports what she perceives of the shore rites, Poseidon's promise, Thetis's passage, and Glaucus's burial in Lycia. Aeneas names Apollo at the Dardanian gate.
+- **Canon basis / invented:** T29.02–T29.03, T30.01; AET-09, AET-10; FT03-14–FT03-17, FT04-01, FT04-03; OD24-02; C-019. `Invented (Gap)`: Hecuba's vigil and her decision to let the Lycians burn Glaucus outside the gate; Ianeus, his mother, and the inquiry Idaeus takes to Talthybius; Cassandra's accounts to Hecuba; placement of Poseidon's consolation before the fire goes out so the translation happens while the pyre is still burning.
+- **Draft:** [Chapter 9 — The Pyre](chapters/book-2/chapter-09.md), 2,970 words. Hecuba returns through the Dardanian gate after Glaucus's rite. Achilles and Patroclus share the urn beneath the new barrow; the fleet stays put and the games have yet to begin.
 
 #### ACT II — THE ARMS AND THE HORSE (Chapters 10–21)
 
@@ -1186,6 +1187,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Timeline stamp:** Tenth year — the day after Achilles's burial (T30.02).
 - **POV character:** Cassandra
 - **Graph route:** `troy` *(the games at `achaean_camp` are perceived in Cassandra's prophetic sight; not her movement)*
+- **Handoff from Ch. 9:** Cassandra has seen the funeral rites and told Hecuba that Thetis asked Aias to wait for her. Achilles's arms remain at his hut; the prizes for the games have not been set out.
 - **Chapter objective:** Cassandra wants to understand what the Greeks honour and what their prizes mean for Troy.
 - **Core beats:**
   1. Dawn: Diomedes urges an attack; Aias answers that they must wait for Thetis, who had told him the day before that she would set prizes for Achilles's funeral games; Thetis comes from the sea and sets the prizes (FT04-03). Nestor sings of Thetis and the wedding of Peleus on Pelion; Thetis gives him fleet horses Telephus had given Achilles when Achilles healed him (FT04-04).
@@ -1586,7 +1588,9 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | :--- | :--- | :--- | :--- |
 | Ch. 4 (offstage to Cassandra) | `troy` → `lesbos` → `troy` | `troy -> lesbos`, `lesbos -> troy` (AET-04) | ship / unstated |
 | Ch. 5 (reported to Hecuba) | Achaean advance: `achaean_camp` → `troy` | Existing foot and chariot edges (FT02-04) | foot and chariot / unstated |
-| Ch. 9 (offstage to Hecuba) | `troy` → `white_island`; `troy` → `lycia` | `troy -> white_island` (divine, AET-09); `troy -> lycia` (divine, FT04-01) | divine / unstated |
+| Ch. 9 (offstage to Hecuba) | Idaeus: `troy` ↔ `achaean_camp`; burial vessels: `achaean_camp` → `troy` | Existing foot edges; shore to foreland for the burial (FT03-15) | foot / unstated |
+| Ch. 9 (offstage to Hecuba) | Woodcutters: `achaean_camp` ↔ `mount_ida` | Existing pack-mule edges (FT03-14) | foot with pack mules / unstated |
+| Ch. 9 (offstage to Hecuba) | Hermes and winds: `olympus` → `aeolus` → `achaean_camp`; Thetis: `achaean_camp` → `white_island`; Glaucus: `troy` → `lycia` | `olympus -> aeolus`, `aeolus -> achaean_camp` (FT03-14); `achaean_camp -> white_island` (AET-09); `troy -> lycia` (FT04-01) | divine / unstated |
 | Ch. 13 (offstage to Cassandra) | `achaean_camp` → `lemnos` → `troy` | `achaean_camp -> lemnos`, `lemnos -> troy` (LIL-07; FT09-06–FT09-07) | ship / unstated |
 | Ch. 15 | `achaean_camp` → `scyros` (offstage, the envoys), then `scyros` → `troy` (Neoptolemus) | `achaean_camp -> scyros`, `scyros -> troy` (LIL-10; FT07-04–FT07-06) | ship / unstated |
 | Ch. 18 (offstage divine) | Ares to `thrace`; Athena to `athens` | No route node for a god's withdrawal is staged; the divine departure is perceived only as the storm and the thunder (FT08-07) | divine / unstated |
@@ -1596,9 +1600,9 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | Ch. 27 | Captives to the ships at `troy`; the fleet: `troy` → `thrace` | `troy -> achaean_camp` (captives to the ships); `troy -> thrace` (HE-06; FT14-08–FT14-09) | ship / unstated |
 | Ch. 29 (offstage) | The stone of Hecuba carried across the Hellespont | `thrace -> troy` (FT14-08; the far side of the Hellespont) | ship / unstated |
 
-- **Single-node POV routes:** Ch. 1–3, 5–8, 10–12, 14, 16–17, 20, and 23–26 are staged at `troy`; Ch. 28–30 are staged at `thrace`.
+- **Single-node POV routes:** Ch. 1–3, 5–12, 14, 16–17, 20, and 23–26 are staged at `troy`; Ch. 28–30 are staged at `thrace`.
 - **Stated durations:** every edge used is `time="unstated"`. The stated durations in the Book 2 span are the tenth year of the war (FT06-02; FT08-09), the three days of building the Horse (FT12-04), the two-day burial truce (FT07-03), the seventeen days of mourning before Achilles's pyre (OD24-02), and the three dawns at the Thracian Chersonesus (HE-06). No travel duration is invented.
-- **Offstage / non-POV movements** (cited but not part of the POV's own route): Achilles `troy -> lesbos -> troy` (Ch. 4); Odysseus and Diomedes `achaean_camp -> lemnos -> troy` (Ch. 13); Odysseus and Diomedes `achaean_camp -> scyros` and Neoptolemus `scyros -> troy` (Ch. 15–16); Thetis `troy -> white_island` and Apollo `troy -> lycia` (Ch. 9); Aeneas's followers `troy -> mount_ida` (Ch. 21); the main body `troy -> tenedos` (Ch. 19) and `tenedos -> troy` (Ch. 22); the fleet `troy -> thrace` (Ch. 27); the stone across the Hellespont (Ch. 29). Each is on an existing DOT edge or explicitly noted as a divine withdrawal with no route node.
+- **Offstage / non-POV movements** (cited but not part of the POV's own route): Achilles `troy -> lesbos -> troy` (Ch. 4); the pyre and burial routes for Ch. 9 are listed above (Helicon is named in Cassandra's account but the Muses' withdrawal is unstaged); Odysseus and Diomedes `achaean_camp -> lemnos -> troy` (Ch. 13); Odysseus and Diomedes `achaean_camp -> scyros` and Neoptolemus `scyros -> troy` (Ch. 15–16); Aeneas's followers `troy -> mount_ida` (Ch. 21); the main body `troy -> tenedos` (Ch. 19) and `tenedos -> troy` (Ch. 22); the fleet `troy -> thrace` (Ch. 27); the stone across the Hellespont (Ch. 29). Each is on a mapped edge or explicitly noted as a divine withdrawal with no route node.
 - **No superseded or invented route is used.** The dashed `sparta -> troy` edge (C-004) is not used. No travel duration is stated that the source does not state.
 
 #### 2. Timeline coverage (T24.01–T49.03)
