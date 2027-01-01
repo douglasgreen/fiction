@@ -25,15 +25,22 @@
 - **Ending promise:** A costly, clear-eyed restoration rather than triumphal conquest: Troy falls and its captives are counted; Orestes is judged rather than simply pardoned; Odysseus comes home only to cleanse his house and meet the *Telegony*'s final cost; the trilogy closes with the next generation inheriting both a fragile peace and the unpaid debts of the heroes.
 
 ## Form and Voice
-- **POV person & scope:** Third-person limited; one POV character per chapter; close narrative distance. Gods and divine action enter only through a POV character's perception, omen, ritual, or prophecy—never through an omniscient divine camera.
+- **POV person & scope:** Third-person omniscient; no restriction to one observer per chapter. The narrator may enter any character's mind, move between places and times, and stage divine scenes directly, including on Olympus, as the Homeric and Cyclic sources do. The named anchor characters remain the trilogy's principal through-lines but are not exclusive POVs.
 - **Tense:** Past
-- **Narrative distance:** Close (body, senses, memory, and pressured thought; summary is reserved for brief transitions across long stretches of time)
-- **POV rotation plan (if any):** Rotation by chapter only, signaled by the chapter heading and a clear opening; no mid-chapter switches. Anchor POVs:
+- **Narrative distance:** Flexible — close and sensory inside a character's experience when the moment demands it, widening to panoramic overview for battle, the city, and the gods. Summary is reserved for transitions across long stretches of time; the narrator is never confined to a single character's perception.
+- **POV rotation plan (if any):** No POV rotation and no one-observer-per-chapter rule. A chapter may move freely among characters, scenes, and divine spaces; chapter headings still orient the reader. Principal through-lines (bookkeeping only, not exclusive POVs):
   - Book 1 (*The War for Troy*): Achilles, Helen, Briseis.
   - Book 2 (*The Burning of Ilium*): Cassandra, Neoptolemus, Hecuba.
   - Book 3 (*The Returns*): Odysseus, Penelope, Orestes.
-  A POV may hold consecutive chapters when its causal thread requires it; every chapter still maps to one anchor.
-- **Reliability note (if any):** All POVs are honest within their limited knowledge; no unreliable-narrator twist. Gaps and misreadings come from constrained information, self-justification, ambiguous prophecy, and memory, not from withheld authorial facts.
+- **Reliability note (if any):** The narrator is reliable and omniscient, and may disclose facts, motives, and outcomes the characters cannot know. Characters remain limited to their own knowledge and may be mistaken; dramatic irony is permitted. There is no unreliable-narrator twist.
+
+## Content and Description Level
+Locked to the level of the original source material: a faithful modern adaptation would carry a hard R / TV-MA rating for extreme, graphic violence and sexual assault, while sexual intimacy itself remains non-explicit. Write in the unflinching, character-driven prose of modern grimdark fantasy (comparable to George R. R. Martin's *A Song of Ice and Fire* or Joe Abercrombie's *The First Law*), not YA or sanitized myth.
+
+- **Violence — direct, sustained, and graphic:** Depict on the page the anatomical battlefield wounds and named deaths of the *Iliad* (spears through eyeballs, shattered skulls, spilled brains, severed heads rolling in the dirt, torn limbs, spilled bowels), the desecration of Hector's corpse, human sacrifice (Polyxena at Achilles's tomb; the twelve Trojan youths for Patroclus), the sack's atrocities (Astyanax hurled from the wall, Priam beheaded at the altar, Cassandra assaulted in Athena's fane), the slaughter of the suitors, the hanging of the twelve enslaved women with their feet twitching, and the mutilation of Melanthius. Do not cut away to aftermath or summary; render violence with concrete sensory detail and moral weight, without inventing sadism beyond what the sources support.
+- **Sex — non-explicit, in the ancient epic manner:** Consensual sex uses the sources' euphemism and scene transition ("going to bed", "mingling in love") rather than anatomically explicit description. Render physical and emotional intimacy as grounded, imperfect, and character-driven — Hector and Andromache's farewell, Odysseus and Penelope's reunion — rather than formal mythic speeches. No pornographic or anatomically explicit sexual description.
+- **Sexual violence and coercion — unvarnished but never titillating:** Confront war brides, concubinage, and assault directly: Chryseis and Briseis as war prizes, Andromache's captivity, Aias the Lesser dragging Cassandra from Athena's altar and assaulting her, Agamemnon's bed with Cassandra, the danger to Polyxena and the enslaved women. Render the act and its violence, coercion, and consequences honestly; do not hide it behind euphemism or aftermath, and do not eroticize it or present it for titillation.
+- **Source standard:** Where the *Iliad* or *Odyssey* survives in full, match its density of gore; where the Cycle survives only in summaries and fragments, match the brutality those summaries state rather than diluting it.
 
 ## Scale
 - **Target total words:** 270,000 total — three novels at ~90,000 words each (within the Literary/Historical 80,000–100,000 benchmark)
@@ -43,11 +50,11 @@
 - **Revision buffer:** 20% schedule and word buffer; four dedicated passes per novel (structural, story-bible/continuity/graph, line edit, copyedit/proofread) plus Pandoc manuscript build
 
 ## Chronological Novel Sequence Plan
-All novels and chapters follow strict in-world chronological order. Flashbacks are limited to brief POV memory or report; no chapter may reorder events for effect.
+All novels and chapters follow strict in-world chronological order. Flashbacks are limited to brief character memory or narrator report; no chapter may reorder events for effect.
 
 | Book | Working title | Epic Cycle span | Primary cycle / dramatic sources | Chronology rule | Ending turn |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | *The War for Troy* | *Cypria* → *Iliad* (through Hector's funeral) | Hesiod *Cypria* fragment; *Iliad* (Butler); *Iphigenia in Aulis* (Aulis gathering only); *Rhesus* (Iliad X episode) | Compress pre-war and first nine years through tightly dated scenes and POV memory; then follow the *Iliad*'s ~51 days sequentially | Achilles' wrath is spent and Hector is buried, but Achilles' death and Troy's fall remain unpaid; the war is not won |
+| **1** | *The War for Troy* | *Cypria* → *Iliad* (through Hector's funeral) | Hesiod *Cypria* fragment; *Iliad* (Butler); *Iphigenia in Aulis* (Aulis gathering only); *Rhesus* (Iliad X episode) | Compress pre-war and first nine years through tightly dated scenes and character memory; then follow the *Iliad*'s ~51 days sequentially | Achilles' wrath is spent and Hector is buried, but Achilles' death and Troy's fall remain unpaid; the war is not won |
 | **2** | *The Burning of Ilium* | *Aethiopis* → *Little Iliad* → *Sack of Ilium* and immediate sack aftermath | Hesiod *Aethiopis*, *Little Iliad*, *Sack of Ilium* fragments; *Fall of Troy* (Quintus, Books I–XIV); Sophocles *Ajax* and *Philoctetes*; Euripides *Trojan Women* and *Hecuba*; *Aeneid* Book II as parallel atmosphere only | Strict chronological order from Hector's funeral through Penthesilea, Memnon, Achilles' death, the arms contest, Philoctetes/Neoptolemus, the Wooden Horse, the sack, and captivity | Troy burns; the Greeks win but lose the moral peace at once; the fleet prepares to sail into the Returns |
 | **3** | *The Returns* | *Returns* → *Odyssey* → *Telegony*, interleaving the House of Atreus/Argos strand | Hesiod *Returns* and *Telegony* fragments; *Odyssey* (Butler); *House of Atreus* (Aeschylus); *Electra* (Sophocles and Euripides); *Orestes*; *Iphigenia in Tauris*; *Trojan Women*/*Hecuba* only as bridge from the sack | Shared chronology interleaves Mycenae/Argos (Agamemnon's return, murder, Orestes' revenge and judgment) with Ithaca/Phaeacia (Odysseus' ten-year return); no whole-play blocks presented out of order | Orestes is judged; Odysseus restores his house; Telegonus's arrival closes the cycle with a hard-won, costly peace for the next generation |
 
@@ -97,8 +104,8 @@ The collections contain extra plays and adjacent myths that are **not** events o
 ## Constraints and Non-Negotiables
 - **Locked decisions:**
   - Three novels in strict chronological cycle order: Book 1 *Cypria* → *Iliad*; Book 2 *Aethiopis* → *Sack of Ilium* and aftermath; Book 3 *Returns* → *Odyssey* → *Telegony*.
-  - Chapter order equals in-world chronological order; no reordering for suspense; no flashback chapters beyond brief POV memory/report.
-  - Third-person limited, past tense, one POV per chapter; anchor POVs fixed per book as listed above.
+  - Chapter order equals in-world chronological order; no reordering for suspense; no flashback chapters beyond brief character memory/narrator report.
+  - Third-person omniscient, past tense; no one-POV-per-chapter restriction; the narrator may enter any character, place, or divine scene directly. The Book 1–3 anchor characters are principal through-lines, not exclusive POVs.
   - Scale locked at 3 × ~90,000 words, 3 × 30 chapters, ~3,000 words/chapter.
   - Cycle outcomes are fixed; source contradictions must be ruled on and recorded in `01-story-bible.md` before outlining.
   - Out-of-cycle plays and the *Aeneid* are reference only; they never supply canonical plot events.
@@ -107,8 +114,8 @@ The collections contain extra plays and adjacent myths that are **not** events o
   - No plot events, major characters, or endings from non-cyclic plays listed in [Out-of-Cycle Material](#out-of-cycle-material-explicitly-excluded-from-plot-canon).
   - No *Aeneid*-only events or Roman additions treated as Epic Cycle canon; the Dryden *Aeneid* is public-domain reference material only and never supplies canonical plot events.
   - No post-classical monotheistic/Christian framing, modern psychology jargon, modern slang/profanity, or modern political speeches; no anachronistic technology, medicine, food, or objects outside the setting established in the Story Bible.
-  - No gratuitous or graphic torture or sexual violence; war, captivity, rape, and murder are shown through consequence and aftermath, never titillation.
-  - No comic-book gods, "chosen one" prophecy mechanics, resurrection of canonical dead, or softening of fixed deaths/outcomes; no omniscient god-POV.
+  - Do not sanitize, censor, or move off the page the source's canonical violence, sexual coercion, or murder into consequence-only aftermath; no pornographic or anatomically explicit sexual description; no eroticizing or titillating presentation of sexual violence; no invented sadism beyond the sources. Follow the [Content and Description Level](#content-and-description-level) above.
+  - No comic-book gods, "chosen one" prophecy mechanics, resurrection of canonical dead, or softening of fixed deaths/outcomes; direct divine scenes are permitted as the sources present them, without making the gods comic-book or mechanically omniscient.
   - No direct borrowing of phrasing from modern translations or modern retellings; final prose must be original.
 - **Format / toolchain requirements:**
   - Markdown canon and chapters. Working files live at `epic_cycle/00-project-charter.md`, `epic_cycle/01-story-bible.md`, `epic_cycle/02-story-map.dot`, and `epic_cycle/03-chapter-outline.md`; chapters live under `epic_cycle/chapters/book-1/`, `book-2/`, and `book-3/` (one Markdown file per chapter).
@@ -121,6 +128,8 @@ The collections contain extra plays and adjacent myths that are **not** events o
 | :--- | :--- | :--- | :--- |
 | 2026-12-19 | Initial charter locked; sources converted from Project Gutenberg HTML to cleaned Markdown | Step 1 scope, type, goals, POV, scale, and chronological trilogy plan | `epic_cycle/00-project-charter.md`, `epic_cycle/markdown/*.md`, `epic_cycle/tools/convert_gutenberg_sources.py` |
 | 2026-12-19 | Replaced the 1951 Rolfe Humphries *Aeneid* with John Dryden's 1697 public-domain translation; re-converted `the-aeneid.md` and updated source inventory, constraints, rights note, and converter mapping | User supplied Dryden translation as `epic_cycle/sources/The Aeneid by Virgil.htm` | `epic_cycle/sources/The Aeneid by Virgil.htm`, `epic_cycle/markdown/the-aeneid.md`, `epic_cycle/tools/convert_gutenberg_sources.py`, `epic_cycle/00-project-charter.md` |
+| 2027-01-01 | POV changed from limited single-observer narration (one anchor character per chapter; divine scenes only through mortal perception) to third-person omniscient; direct divine scenes permitted | User direction: a single limited observer per chapter puts the narrative too far from the action | `epic_cycle/00-project-charter.md`, `epic_cycle/01-story-bible.md`, `epic_cycle/01-story-bible-plan.md`, `epic_cycle/03-chapter-outline.md`, `epic_cycle/notes/R5-omniscient-pov-and-content-level.md` |
+| 2027-01-01 | Content and description level changed from restricting graphic torture/sexual violence to the source-matched hard-R violence and non-explicit-sex standard; added Content and Description Level section | User direction: match the level of description of sex and violence to the original source material | `epic_cycle/00-project-charter.md`, `epic_cycle/01-story-bible.md`, `epic_cycle/03-chapter-outline.md`, `epic_cycle/notes/R5-omniscient-pov-and-content-level.md` |
 
 ## Step 1 Charter Gate Checklist
 - [x] Starting material classified (document-based) and sources inventoried.
@@ -129,6 +138,7 @@ The collections contain extra plays and adjacent myths that are **not** events o
 - [x] Logline names protagonists, goal, opposition, and stakes.
 - [x] Primary genre/subgenre, audience, tone words, comps, reader promise, and ending promise chosen.
 - [x] POV person, tense, distance, rotation plan, and reliability note locked.
+- [x] Content and description level locked to the original source material and propagated to the Story Bible.
 - [x] Thematic question stated as a tension, not a moral.
 - [x] Total word count, chapter count, and words per chapter are realistic.
 - [x] Non-negotiables and forbidden elements recorded for propagation to the Story Bible watchlist.

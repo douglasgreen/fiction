@@ -2,9 +2,13 @@
 
 - **Status:** Step 3 outline complete for all three books: **Book 1 — *The War for Troy***, **Book 2 — *The Burning of Ilium***, and **Book 3 — *The Returns*** below.
 - **Canon source:** `epic_cycle/01-story-bible.md` **v1.0** (frozen 2026-12-28) and `epic_cycle/02-story-map.dot` (50 nodes; 95 directed edges after the two Book 1 and four Book 3 route repairs recorded in the book audits; the Book 2 outline adds no node or edge).
-- **Charter:** `epic_cycle/00-project-charter.md` (locked 2026-12-19).
+- **Charter:** `epic_cycle/00-project-charter.md` (locked 2026-12-19; amended 2027-01-01 for third-person omniscient narration and source-matched content level).
 - **Method:** `docs/plot-and-outline.md` (Step 3), with `docs/story-map.md` for route tagging.
 - **Citation convention:** `CYP-`, `IL-`, `IA-`, `RH-`, `AET-`, `LIL-`, `SAC-`, `FT`, `AJ-`, `PH-`, `TW-`, `HE-`, `OD-`, `AG01-`, `LB01-`, `FU01-`, `EL01-`, `IT01-`, `RET-`, and `TEL-` IDs and `Tn` rows refer to `01-story-bible.md` v1.0; `C-###`, `Q-###`, and `G-###` are its registers; `W-###` are its World Rules. `Invented (Gap)` marks deliberate invention in a source-silent space, per the charter's Fixed vs. Invented rule and the Story Bible's source-basis labels. Every `Invented (Gap)` element named in a chapter card is recorded in the story bible through plan §6 R5.
+
+## Narration and Content Level (all books)
+- **Narration:** Third-person omniscient, past tense (charter amended 2027-01-01). The narrator may enter any character's mind, move between places and scenes within a chapter, and stage divine scenes directly, including on Olympus. Each chapter's **Narrative focus** (and the overview tables' **Narrative focus** column) is a bookkeeping label for its principal through-line; it is **not** an exclusive POV and does not restrict what the chapter may stage. Scenes that a limited perspective would have kept away from the chapter's principal character may now be staged directly whenever the chronology allows.
+- **Content and description level:** Hard R / TV-MA, matched to the Greek Epic Cycle. Violence is direct, sustained, and graphic on the page (anatomical wounds, named deaths, desecration, human sacrifice, massacre, hanging, mutilation), ending in the same unflinching register as the *Iliad* and *Odyssey*. Consensual sex is non-explicit and euphemistic in the ancient epic manner, but intimacy should be grounded, physical, and emotionally raw rather than formal mythic speech. Sexual coercion, concubinage, and assault are confronted directly and unvarnished, including the experience of the women taken as prizes, and are never eroticized or used as titillation. No chapter is to sanitize source violence into consequence-only aftermath.
 
 ---
 
@@ -16,14 +20,14 @@
 - **Chapter count:** 30 (chapters 1–30)
 - **Word targets:** average 3,000; range 2,900–3,100 (charter range 2,700–3,300)
 - **Act budgets:** Act I (ch. 1–9) 27,000 / Act II (ch. 10–22) 39,000 / Act III (ch. 23–30) 24,000
-- **POV plan:** rotating third-person limited, past tense, one POV per chapter, anchor POVs only:
-  - **Achilles** (13 chapters): 3, 4, 5, 6, 9, 13, 17, 21, 22, 24, 25, 26, 28
-  - **Briseis** (9 chapters): 8, 10, 11, 16, 19, 20, 23, 27, 30
-  - **Helen** (8 chapters): 1, 2, 7, 12, 14, 15, 18, 29
+- **Narrative plan:** third-person omniscient, past tense; no POV rotation and no one-observer-per-chapter rule (charter amended 2027-01-01). Each chapter may move freely among characters, places, and divine scenes. Principal through-lines for bookkeeping only (not exclusive POVs):
+  - **Achilles** (chapter focus in 13): 3, 4, 5, 6, 9, 13, 17, 21, 22, 24, 25, 26, 28
+  - **Briseis** (chapter focus in 9): 8, 10, 11, 16, 19, 20, 23, 27, 30
+  - **Helen** (chapter focus in 8): 1, 2, 7, 12, 14, 15, 18, 29
 - **Thematic question (trilogy):** Can a person break the cycle of vengeance and war without betraying the dead—or does justice always demand another blood price?
 - **Book 1 dramatic question:** Can Achilles' wrath be spent before it consumes everyone he loves—and when he returns, what is left for him to ransom?
 - **Ending contract:** Achilles' wrath is spent and Hector is buried, but Achilles' death and Troy's fall remain unpaid; the war is not won. (Charter, Book 1 ending turn.)
-- **Chronology rule:** strict in-world chronological order; the pre-war period and the first nine years are compressed through tightly dated scenes and POV memory, then the *Iliad*'s ~51 days follow sequentially.
+- **Chronology rule:** strict in-world chronological order; the pre-war period and the first nine years are compressed through tightly dated scenes and character memory, then the *Iliad*'s ~51 days follow sequentially.
 
 ### Chronology model (relative time)
 
@@ -40,7 +44,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 ### Spine
 
-- **Protagonist:** Achilles, son of Peleus and Thetis, leader of the fifty Myrmidon ships; with Helen and Briseis as the other two anchor POVs whose lives the war holds.
+- **Protagonist:** Achilles, son of Peleus and Thetis, leader of the fifty Myrmidon ships; with Helen and Briseis as the other two narrative anchors whose lives the war holds.
 - **External want:** satisfaction from Agamemnon for the seizure of Briseis; after Patroclus's death, Hector's death.
 - **Internal need:** to learn that the honour he defends is paid for in the lives of those he loves, and to choose to be a mortal among mortals rather than a name they die for.
 - **Opposition:** Agamemnon's royal claim and the Achaean honour system; Hector and the Trojan army; the divided will of the gods (Zeus's promise to honour Achilles, Apollo's shielding of Hector, Artemis's demand at Aulis).
@@ -76,9 +80,10 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 ### Information plan
 
-- **Limited POVs, fair play.** Each chapter gives the reader only what its POV sees, hears, or remembers. The reader knows more than any one character because the three POVs together disclose the whole: Helen knows the Judgment and Aphrodite's workings in Troy; Achilles knows the Aulis substitution and Thetis's warnings; Briseis knows Lyrnessus and the household of Achilles.
-- **Cross-POV consistency.** Where two POVs touch the same event (the seizure of Briseis in Ch. 9–10; Patroclus's body in Ch. 22–23; the war during Battle Day 1), time, place, and knowledge must match exactly.
-- **No knowledge leaks.** Helen does not know Zeus's promise to Thetis; Briseis does not know the content of the embassy except as camp rumour; Achilles does not know the Trojan council; Briseis does not know Achilles's grief until she is returned.
+- **Omniscient narration, fair play.** The narrator may disclose the whole: Helen's Troy, Achilles's camp, Olympus, the Trojan councils, and the battlefield alike. Each character still knows only what they can know, and dramatic irony is deliberate: the reader may know what Helen, Achilles, or Briseis does not.
+- **Cross-strand consistency.** Where the Homeric strands touch the same event (the seizure of Briseis in Ch. 9–10; Patroclus's body in Ch. 22–23; the war during Battle Day 1), time, place, and knowledge must match exactly across scenes.
+- **Character knowledge consistency.** Helen does not know Zeus's promise to Thetis; Briseis does not know the content of the embassy except as camp rumour; Achilles does not know the Trojan council; Briseis does not know Achilles's grief until she is returned. The narrator may tell the reader any of these facts directly.
+- **Content focus.** The war-prize system and the captive women's experience are rendered directly through Briseis, Chryseis, Helen, Andromache, and the Trojan women — including concubinage, sexual coercion, and the vulnerability of captives — without euphemism or eroticization (charter § Content and Description Level).
 - **Seeded revelations (reader only):** Iphigeneia vanishes and is made immortal at Aulis (Ch. 5; C-045); Helen is at Troy for twenty years by the *Iliad*'s end (Q-009); Achilles's death will follow Hector's (Ch. 22, 23, 26); Astyanax's fate is foreshadowed (Ch. 14, 26; IL24-15).
 
 ### Setup / Payoff Ledger
@@ -87,13 +92,13 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | SP-01 | Judgment of Paris / Aphrodite's promise of Helen | Ch. 1 (Alexandrus's account) | Ch. 2 (Helen leaves under Aphrodite) | Ch. 12 (Aphrodite saves Paris and brings Helen to him) | The goddess who gave Helen keeps them both. |
 | SP-02 | Agamemnon's refusal to ransom Chryseis; Apollo's plague | Ch. 9 | Ch. 9 (plague) | Ch. 10 (Chryseis returned; plague lifts) | Establishes the rhythm of the war: a king takes a prize; the army pays. |
-| SP-03 | The false marriage: Iphigeneia summoned as Achilles's bride | Ch. 4 | Ch. 4 (Achilles denies the marriage) | Ch. 5 (the substitution; the fleet released) | Under Q-006/C-045 she survives; her destination is not shown from Achilles's POV. |
+| SP-03 | The false marriage: Iphigeneia summoned as Achilles's bride | Ch. 4 | Ch. 4 (Achilles denies the marriage) | Ch. 5 (the substitution; the fleet released) | Under Q-006/C-045 she survives; her removal to Tauri may be staged directly under omniscient narration. |
 | SP-04 | Helen's purple web embroidered with the battles of the war | Ch. 12 (IL03-04) | Ch. 26 (Hector's death) | Ch. 29 (twenty years; laments) | She weaves the war she is said to have caused. |
 | SP-05 | Secret meeting of Achilles and Helen | Ch. 7 (CYP-35) | Ch. 12 and 14 (Helen's Troy) | Ch. 29 (Hector's burial) | Dialogue is `Invented (Gap)`; the source states only that they met. |
 | SP-06 | Patroclus's promise to make Briseis Achilles's wife (IL19-06) | Ch. 8 / Ch. 10 (memory) | Ch. 19 and 21 (Patroclus's care and death) | Ch. 23 (Briseis laments Patroclus) | Must remain a promise, not a marriage. |
 | SP-07 | Thetis's two fates: glory and early death, or home and long life (IL09-06) | Ch. 3 (brief memory) | Ch. 17 (refuses the gifts) | Ch. 22 (chooses death to kill Hector) | |
 | SP-08 | The Achaean wall built after Battle Day 1 (IL07-05–IL07-07) | Ch. 15 | Ch. 20 (breached, IL12-06) | After the war (IL12-01; not in Book 1) | Seed only in Book 1. |
-| SP-09 | Thetis's prayer to Zeus (IL01-11; T23.05) | Ch. 10 | Ch. 16 (Zeus favours the Trojans, IL08-02) | Ch. 22 (Achilles's choice) | Mediated: Achilles's prayer, Thetis's promise, the Achaeans' losses. |
+| SP-09 | Thetis's prayer to Zeus (IL01-11; T23.05) | Ch. 10 | Ch. 16 (Zeus favours the Trojans, IL08-02) | Ch. 22 (Achilles's choice) | Staged through Achilles's prayer, Thetis's promise, and the Achaeans' losses; direct divine scenes are also permitted. |
 | SP-10 | Astyanax, son of Hector, and Andromache's fear (IL06-10) | Ch. 14 | Ch. 26 (Andromache's lament, IL22-07) | Ch. 29 (Hector's burial) | Foreshadows Book 2's sack (IL24-15). |
 | SP-11 | Hector refuses Polydamas's advice to retreat (IL18-04) | Ch. 18 (after the raid) | Ch. 26 (Hector stands outside) | Ch. 29 (burial) | |
 | SP-12 | Thetis's promise of new armour from Hephaestus (IL18-02, IL18-05–IL18-07) | Ch. 22 | Ch. 23 (Thetis brings it) | Ch. 24–26 (worn in battle) | |
@@ -103,7 +108,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 ### Chapter Overview
 
-| Ch. | POV | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
+| Ch. | Narrative focus | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | 1 | Helen | Pre-war Y0, Day 1–3 | `sparta` | 3,000 | Menelaus sails; Helen left as hostess to Alexandrus | Setup: SP-01 |
 | 2 | Helen | Pre-war Y0, night → Troy | `sparta` → `sidon` → `troy` | 3,000 | Storm, Sidon, marriage at Troy; ten pre-war years begin | Setup: SP-01 |
@@ -144,13 +149,13 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Pre-war, Year 0 — Day 1 (Alexandrus arrives) → Day 3 (Menelaus sails for Crete). Exact day spans are `Invented (Gap)`; canon gives the sequence only (T06–T07).
-- **POV character:** Helen
+- **Narrative focus:** Helen
 - **Graph route:** `sparta` *(no movement; the house of Menelaus)*
 - **Chapter objective:** Helen wants to understand why a Trojan prince has come to Menelaus's house and to keep her household steady while her husband is away.
 - **Core beats:**
   1. Helen in Sparta: wife of Menelaus, mother of Hermione; a brief memory of Theseus carrying her off and of Aphidna and Athens sacked by her brothers (T01; CYP-18); Castor and Polydeuces alive and famous; the stories people tell about her face.
   2. Alexandrus lands in Lacedaemon with Aeneas and his ships; he is entertained first by the sons of Tyndareus and then by Menelaus (T06; CYP-10). At the feast he gives Helen gifts (CYP-10).
-  3. Alexandrus tells of the Judgment on Mount Ida: the three goddesses and Aphrodite's promise to give him the most beautiful woman (T04; CYP-08). This is reported speech, not a staged scene on Olympus or Ida.
+  3. Alexandrus tells of the Judgment on Mount Ida: the three goddesses and Aphrodite's promise to give him the most beautiful woman (T04; CYP-08). It may be shown as Alexandrus's report or as a brief direct scene on Ida.
   4. Menelaus takes his guest's part; then he sails for Crete, ordering Helen to furnish the guests with all they need until they depart (T07; CYP-11).
   5. Helen is left as hostess. She has been carried off once before (T01); she does not yet fear Alexandrus, but she understands that a guest can become something else.
 - **Chapter turn / outcome:** Menelaus's ship leaves the harbour; Helen is alone in her own house with the guest whom the goddess promised him.
@@ -162,7 +167,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Pre-war, Year 0 — night of departure → arrival at Troy (days unstated; C-004 supersedes the three-day voyage of CYP-14).
-- **POV character:** Helen
+- **Narrative focus:** Helen
 - **Graph route:** `sparta` → [ship, night, Hera's storm, time unstated] → `sidon` → [ship, time unstated] → `troy` *(total: unstated)*
 - **Chapter objective:** Helen wants to go with Alexandrus and to believe it is a goddess's will rather than her own; after the storm she wants to reach Troy alive.
 - **Core beats:**
@@ -174,18 +179,18 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Chapter turn / outcome:** Helen is married at Troy; the war is still only prophecy; she becomes a Trojan for ten years before the Greeks arrive.
 - **Continuity & rule links:** C-004, C-005, C-034, C-041, C-043; W-001, W-002; CYP-12–CYP-17, IL06-05, IL21-06; `sparta`, `sidon`, `troy`, `crete`.
 - **Setups / payoffs:** SP-01.
-- **Canon basis / invented:** T08–T09; CYP-09, CYP-12–CYP-17; IL06-05. `Invented (Gap)`: the sensory form of Aphrodite's compulsion, the taking of Sidon on stage, dialogue, and the ten-year transition.
+- **Canon basis / invented:** T08–T09; CYP-09, CYP-12–CYP-17; IL06-05. `Invented (Gap)`: the sensory form of Aphrodite's compulsion, the taking of Sidon on stage, dialogue, and the ten-year transition. Content note: the union of Helen and Alexandrus is rendered in the ancient epic's non-explicit, euphemistic terms, with Aphrodite's compulsion shown directly.
 
 #### Chapter 3 — The Mistaken City
 
 - **Target words:** 3,100
 - **Timeline stamp:** Pre-war, Years 1–10 after Helen's departure — first muster at Aulis → Teuthrania → storm → Scyros. Exact years are `Invented (Gap)`; the ten-year pre-war total is canon (Q-009).
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `phthia` → [ship, time unstated; R5 edge] → `aulis` → [ship, time unstated] → `teuthrania` → [ship, storm, time unstated] → `scyros` *(total: unstated)*
 - **Chapter objective:** Achilles wants glory in the first expedition and wants to see Ilium taken.
 - **Core beats:**
   1. Phthia: Menelaus and Agamemnon's call goes out through Hellas; Achilles brings fifty Myrmidon ships (IL02-09), and with them the ashen spear Cheiron cut and Hephaestus headed for Peleus (CYP-05). A brief memory of Thetis's two fates: stay and die with glory, or go home and live long (IL09-06).
-  2. Aulis: the leaders gather and sacrifice; the serpent eats eight sparrows and their mother, nine in all; Calchas foretells nine years of fighting and Troy in the tenth (CYP-22; IL02-07). Odysseus's feigned madness, exposed by Palamedes through Telemachus (T10; CYP-21), is briefly reported.
+  2. Aulis: the leaders gather and sacrifice; the serpent eats eight sparrows and their mother, nine in all; Calchas foretells nine years of fighting and Troy in the tenth (CYP-22; IL02-07). Odysseus's feigned madness, exposed by Palamedes through Telemachus (T10; CYP-21), is briefly reported or staged directly.
   3. The expedition sails, lands at Teuthrania in Mysia, and sacks it, taking it for Ilium; Telephus comes to the rescue, kills Thersander son of Polyneices, and is wounded by Achilles (T12; CYP-23).
   4. A storm from Mysia scatters the fleet; Achilles puts in at Scyros and marries Deidameia, daughter of Lycomedes (T13; CYP-24; LIL-18). The chapter ends at Scyros with the storm behind him and the war not yet begun.
 - **Chapter turn / outcome:** The first expedition is a mistake and a scattering; Achilles is married at Scyros while the host is driven back to its own homes.
@@ -197,11 +202,11 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Pre-war, Year 10 — second muster at Aulis: the day Iphigeneia arrives.
-- **POV character:** Achilles
-- **Graph route:** `scyros` → [ship, time unstated] → `aulis` *(total: unstated; Telephus's healing at `argos` is reported through the existing `teuthrania -> argos` edge and is not staged as Achilles's movement)*
+- **Narrative focus:** Achilles
+- **Graph route:** `scyros` → [ship, time unstated] → `aulis` *(total: unstated; Telephus's healing at `argos` may be staged directly through the existing `teuthrania -> argos` edge; it is not Achilles's movement)*
 - **Chapter objective:** Achilles wants the fleet to sail at last; then he wants to know why Agamemnon has used his name for a marriage he never sought.
 - **Core beats:**
-  1. The summons reaches Scyros; Achilles leaves Deidameia and sails to the second muster at Aulis (T15.01). Telephus, guided by an oracle, has been healed by Achilles and becomes the fleet's guide toward Ilium (T14; CYP-25) — reported.
+  1. The summons reaches Scyros; Achilles leaves Deidameia and sails to the second muster at Aulis (T15.01). Telephus, guided by an oracle, has been healed by Achilles and becomes the fleet's guide toward Ilium (T14; CYP-25) — may be staged directly.
   2. The fleet is detained: Agamemnon shot a stag at the chase and boasted that he surpassed Artemis; Artemis sends stormy winds and prevents sailing (CYP-26; T15.01). Calchas proclaims that Iphigeneia must be sacrificed to Artemis for the voyage and the sack of Troy (CYP-27; T15.02).
   3. Agamemnon first orders Talthybius to dismiss the army, is persuaded by Menelaus, and writes to Clytemnestra to send Iphigeneia under the pretext of marriage to Achilles (IA-08–IA-10). He then writes a second letter cancelling the summons and sends the Old Man to intercept Clytemnestra's chariot; Menelaus seizes it; the brothers quarrel; Menelaus yields his claim and urges disbanding the army (IA-11–IA-22). Agamemnon says Calchas and Odysseus will turn the army against them (IA-23).
   4. A Messenger announces Iphigeneia's arrival with Clytemnestra and infant Orestes (IA-20; T15.05). Agamemnon receives them and tries to send Clytemnestra back to Argos; she refuses (IA-25–IA-31).
@@ -215,8 +220,8 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Pre-war, Year 10 — same day, afternoon → evening: the altar and the sailing.
-- **POV character:** Achilles
-- **Graph route:** `aulis` *(Iphigeneia's removal is divine: `aulis` → [divine, time unstated] → `tauris`, not perceived by Achilles and not staged as a scene)*
+- **Narrative focus:** Achilles
+- **Graph route:** `aulis` *(Iphigeneia's removal is divine: `aulis` → [divine, time unstated] → `tauris`; it may be staged directly as a divine scene)*
 - **Chapter objective:** Achilles wants to save Iphigeneia; when she refuses rescue, he wants to keep his word at the altar.
 - **Core beats:**
   1. Achilles returns to the house and hears the end of Clytemnestra's confrontation with Agamemnon and Iphigeneia's supplication to her father to let her live (IA-41–IA-48). Agamemnon admits his secret is betrayed.
@@ -224,7 +229,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   3. Iphigeneia resolves to die gloriously for Greece and refuses rescue; she asks her mother not to hate Agamemnon and to train Orestes to be a man (IA-52–IA-57). Achilles offers to save her and take her home; she refuses. Achilles vows to place his arms by the altar and not allow her death (IA-55).
   4. Iphigeneia goes crowned to Artemis's altar; Talthybius proclaims silence; Calchas puts a sharp knife in a golden canister and crowns her; Achilles circles the altar with the canister and lustral waters and prays to Artemis (IA-58–IA-62; T15.11).
   5. Calchas takes the knife, prays, and views her neck; the blow sounds, but Iphigeneia has vanished and a stag lies panting on the altar, its blood wetting the altar (IA-63).
-  6. Calchas declares that Artemis has brought the stag, prefers it to the virgin, and grants a fair sail and the attack on Troy; the army prepares to sail (IA-64–IA-67; T15.12–T15.13). Achilles hears Agamemnon say that Iphigeneia has companionship with the gods. Under CYP-28, Artemis has taken her to the Tauri and made her immortal (T15.14); Achilles does not see this and it is not staged in his POV.
+  6. Calchas declares that Artemis has brought the stag, prefers it to the virgin, and grants a fair sail and the attack on Troy; the army prepares to sail (IA-64–IA-67; T15.12–T15.13). Achilles hears Agamemnon say that Iphigeneia has companionship with the gods. Under CYP-28, Artemis has taken her to the Tauri and made her immortal (T15.14); this divine removal may be staged directly.
 - **Chapter turn / outcome:** Iphigeneia is spared by the goddess, the fleet is released, and Achilles has sworn to a rescue the goddess has already performed.
 - **Continuity & rule links:** C-045, Q-006, Q-024; W-001, W-002; `aulis`; CYP-28; IA-60–IA-67.
 - **Setups / payoffs:** Pays off SP-03.
@@ -234,7 +239,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 2,900
 - **Timeline stamp:** Pre-war, Year 10 → War Year 1: the fleet sails from Aulis to Tenedos, then attempts to land at Ilium.
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `aulis` → [ship, time unstated] → `tenedos` → [ship, time unstated] → `troy` *(Philoctetes's removal is `tenedos` → [ship, time unstated] → `lemnos`, not Achilles's route)*
 - **Chapter objective:** Achilles wants to land at Troy and take the city; when Troy holds, he wants to keep the host from sailing home.
 - **Core beats:**
@@ -250,8 +255,8 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** War Year 1 (the first year of fighting at Troy).
-- **POV character:** Helen
-- **Graph route:** `troy` *(Achilles's approach and return, offstage to Helen's own movement: `achaean_camp` → [foot, time unstated] → `troy` → [foot, time unstated] → `achaean_camp`)*
+- **Narrative focus:** Helen
+- **Graph route:** `troy` *(Achilles's approach and return may be staged directly, not only Helen's own movement: `achaean_camp` → [foot, time unstated] → `troy` → [foot, time unstated] → `achaean_camp`)*
 - **Chapter objective:** Helen wants to see the Greeks' best man face to face and to learn what the war sees when it looks at her.
 - **Core beats:**
   1. Troy under siege in the war's first year: Priam's household, Hecuba, Andromache, Hector, Alexandrus, and Cassandra's true warnings ignored (CYP-09).
@@ -267,7 +272,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** War Year 1 — the sack of Lyrnessus; then a compressed transition through War Years 1–9 to the eve of the tenth year.
-- **POV character:** Briseis
+- **Narrative focus:** Briseis
 - **Graph route:** `lyrnessus` → [unspecified, time unstated; R5 edge] → `achaean_camp` *(Achilles's attack route: `achaean_camp` → [foot, time unstated] → `troy` → [unspecified, time unstated] → `lyrnessus`)*
 - **Chapter objective:** Briseis wants to keep her city and her family alive; when the city falls, she wants to stay alive and to understand what has become of her.
 - **Core beats:**
@@ -285,8 +290,8 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — plague days 1–9; day 10 (assembly).
-- **POV character:** Achilles
-- **Graph route:** `achaean_camp` *(Chryseis's voyage, offstage: `achaean_camp` → [ship, time unstated] → `chryse` and return)*
+- **Narrative focus:** Achilles
+- **Graph route:** `achaean_camp` *(Chryseis's voyage may be staged directly: `achaean_camp` → [ship, time unstated] → `chryse` and return)*
 - **Chapter objective:** Achilles wants to stop the plague that is killing the army; then he wants satisfaction from Agamemnon.
 - **Core beats:**
   1. Chryses, priest of Apollo at Chryse, comes to the ships to ransom his daughter Chryseis with Apollo's sceptre and suppliant's wreath; Agamemnon refuses, saying she shall grow old in his house at Argos; Chryses prays to Apollo (IL01-02–IL01-03).
@@ -305,7 +310,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — day 10 afternoon → the twelfth day after (night).
-- **POV character:** Briseis
+- **Narrative focus:** Briseis
 - **Graph route:** `achaean_camp` *(Briseis is moved from Achilles's compound to Agamemnon's compound within the camp; no map node changes)*
 - **Chapter objective:** Briseis wants to survive being taken from Achilles's protection and to understand what will become of her.
 - **Core beats:**
@@ -317,13 +322,13 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Chapter turn / outcome:** Briseis is Agamemnon's prize now, and Achilles's prayer has set the gods in motion; the camp sleeps before the battle, not knowing what will come.
 - **Continuity & rule links:** IL01-08–IL01-12, IL01-15, IL19-06; T23.03–T23.05; W-001, W-002, W-010.
 - **Setups / payoffs:** Pays off SP-02; seeds SP-09.
-- **Canon basis / invented:** T23.03–T23.05; IL01-08–IL01-12, IL01-15, IL19-06. `Invented (Gap)`: Briseis's movements inside the camp, her interactions with the captive women, and her distant view of Achilles on the shore. Divine mediation: Thetis appears to Achilles, not to Briseis; Briseis learns it through Patroclus's report.
+- **Canon basis / invented:** T23.03–T23.05; IL01-08–IL01-12, IL01-15, IL19-06. `Invented (Gap)`: Briseis's movements inside the camp, her interactions with the captive women, and her distant view of Achilles on the shore. Divine action: Thetis's appearance to Achilles may be staged directly; it is no longer restricted to Briseis's report through Patroclus.
 
 #### Chapter 11 — Nine Years Gone
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — night after the twelfth day (Zeus's lying dream) → Battle Day 1 dawn.
-- **POV character:** Briseis
+- **Narrative focus:** Briseis
 - **Graph route:** `achaean_camp`
 - **Chapter objective:** Briseis wants to see how the war is decided and whether the Achaeans will sail home.
 - **Core beats:**
@@ -341,7 +346,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, morning.
-- **POV character:** Helen
+- **Narrative focus:** Helen
 - **Graph route:** `troy`
 - **Chapter objective:** Helen wants to see the men who have come to take her back and to know what they will do; later she wants to avoid Aphrodite's summons to Paris.
 - **Core beats:**
@@ -353,7 +358,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   6. Aphrodite, disguised as an old wool-worker, summons Helen; Helen rebukes the goddess; Aphrodite threatens; Helen goes to Paris; Paris recalls their first union on the island of Cranae; Helen despises him (IL03-09).
 - **Chapter turn / outcome:** The duel that might have ended the war is broken by a goddess; Helen is set beside the man who brought her to Troy while both armies remain on the field.
 - **Continuity & rule links:** IL03-01–IL03-10; T23.07; C-005; Q-010; W-001; W-010.
-- **Divine mediation:** Aphrodite appears directly to Helen (IL03-09); the gods' council is not staged.
+- **Divine action:** Aphrodite appears directly to Helen (IL03-09). Divine action may be staged directly, including on Olympus.
 - **Setups / payoffs:** Pays off SP-01; seeds SP-04 (Helen's web).
 - **Canon basis / invented:** T23.07; IL03-01–IL03-10. `Invented (Gap)`: Helen's private thoughts, the physical detail of the walls and chamber.
 
@@ -361,24 +366,24 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 2,900
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, afternoon.
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `achaean_camp`
 - **Chapter objective:** Achilles wants to know whether the Achaeans can win without him.
 - **Core beats:**
   1. The truce breaks: Athena, in the guise of Laodocus, persuades Pandarus to shoot Menelaus; Athena turns the arrow aside; it grazes him; Agamemnon fears for him; Machaon son of Asclepius draws out the arrow and applies drugs that Cheiron had given Asclepius (IL04-01–IL04-04). The battle joins.
   2. First kills: Antilochus kills Echepolus; Agenor kills Elephenor; Aias kills Simoeisius; Antiphus kills Leucus; Odysseus kills Democoon; Peirous kills Diores; Thoas kills Peirous (IL04-06). The Achaeans march silently, the Trojans clamorous (IL04-07).
   3. Diomedes's aristeia: Athena puts valour into Diomedes; Pandarus wounds him in the shoulder; he prays to Athena; she restores his strength and tells him he may wound Aphrodite if she enters the battle, but no other god (IL05-03). He kills Pandarus and wounds Aeneas with a stone (IL05-05); Aphrodite rescues Aeneas and is wounded in the hand (IL05-06); Apollo catches Aeneas up, heals him in Pergamus with Leto and Artemis, and makes a phantom in his likeness (IL05-08); Sarpedon kills Tlepolemus and is wounded in the thigh, carried to Zeus's oak and revived by the north wind (IL05-09); Hera and Athena come to Diomedes; Athena drives his chariot and he wounds Ares in the stomach; Ares goes to Olympus and Paeeon heals him (IL05-10).
-  4. Achilles's perception: from the ships he watches the Achaeans drive the Trojans back; afterward he hears the men's account, including Diomedes's claim that he wounded the goddess and the god; Patroclus brings him the story. Achilles refuses to join, and the sight of their success without him is its own wound (`Invented (Gap)` staging).
+  4. Achilles at the ships: he may be shown watching the Achaeans drive the Trojans back and receiving the men's account, including Diomedes's claim that he wounded the goddess and the god (Patroclus brings him the story), while the battle and divine wounds are also staged directly. Achilles refuses to join, and the sight of their success without him is its own wound (`Invented (Gap)` staging).
 - **Chapter turn / outcome:** The Achaeans are winning without Achilles, and the gods themselves are bleeding; his anger has not yet cost him or them anything, which makes it harder to let go.
 - **Continuity & rule links:** IL04-01–IL05-10; T23.08–T23.09; W-001; W-008.
-- **Divine mediation:** Diomedes's own report to the camp (`Invented (Gap)`) relays Athena's aid and the wounds he gave Aphrodite and Ares; no divine camera.
+- **Divine action:** Athena's aid to Diomedes and the wounds he gives Aphrodite and Ares may be staged directly, not only through Diomedes's report to the camp (`Invented (Gap)` for the report).
 - **Canon basis / invented:** T23.08–T23.09; IL04-01–IL05-10. `Invented (Gap)`: the watching and reporting scenes at the Myrmidon ships.
 
 #### Chapter 14 — The House of Priam
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, afternoon.
-- **POV character:** Helen
+- **Narrative focus:** Helen
 - **Graph route:** `troy`
 - **Chapter objective:** Helen wants to keep her place in Priam's house and to meet Hector's judgement.
 - **Core beats:**
@@ -389,35 +394,35 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   5. Hector and Andromache at the Scaean gates: Andromache with the nurse carrying Astyanax (named Scamandrius by Hector, called Astyanax by the people); her plea; her story (Achilles killed her father Eetion and her seven brothers, took her mother); Hector's answer and his prayer for his son; the child frightened by the helmet; Andromache goes home and mourns Hector while he is still alive (IL06-08–IL06-11). Helen sees Andromache return.
 - **Chapter turn / outcome:** Helen sees the household's love and its doom: Hector, the city's defence, goes out knowing Troy will fall, and Andromache mourns him alive.
 - **Continuity & rule links:** IL06-01–IL06-11; T23.10; W-001; W-006; W-010; W-011.
-- **Divine mediation:** Athena's rejection is signalled by the ritual's failure and the matrons' return; Helen observes Hecuba's procession from the palace.
+- **Divine action:** Athena's rejection is signalled by the ritual's failure and the matrons' return; Hecuba's procession may be observed from the palace or staged directly.
 - **Setups / payoffs:** Seeds SP-10 (Astyanax and Andromache's fear).
-- **Canon basis / invented:** T23.10; IL06-01–IL06-11. `Invented (Gap)`: Helen's vantage points and her exchange with Andromache after the gates.
+- **Canon basis / invented:** T23.10; IL06-01–IL06-11. `Invented (Gap)`: Helen's vantage points and her exchange with Andromache after the gates. Content note: Hector and Andromache's farewell is rendered with grounded, physical, emotional intimacy rather than formal mythic speech; consensual intimacy remains non-explicit in the ancient epic manner (charter § Content and Description Level).
 
 #### Chapter 15 — The Duel and the Wall
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 1, evening → nightfall.
-- **POV character:** Helen
+- **Narrative focus:** Helen
 - **Graph route:** `troy`
 - **Chapter objective:** Helen wants to know whether the Trojans will give her back to end the war; she must listen while they decide.
 - **Core beats:**
   1. Opening kills: Alexandrus kills Menesthius; Hector kills Eioneus; Glaucus kills Iphinous (IL07-01). Athena and Apollo agree to stop the fighting; Helenus tells Hector to challenge the Achaeans to single combat; the two gods perch on Zeus's oak in the likeness of vultures (IL07-02).
   2. Hector challenges; Menelaus volunteers; Agamemnon restrains him; nine men rise; the lot chooses Aias son of Telamon (IL07-03).
   3. Duel: Aias's seven-fold shield made by Tychius of Hyle; Aias wounds Hector's neck; Apollo raises Hector; heralds Talthybius and Idaeus part them; Aias gives Hector a silver-studded sword with baldric; Hector gives Aias a purple girdle (IL07-04).
-  4. Trojan council (reported to Helen by the palace): Antenor advises returning Helen; Paris refuses but offers to restore the treasure and add more; Priam sends Idaeus to propose a burial truce (IL07-06). Diomedes rejects returning Helen or the treasure; Agamemnon grants the burial truce (IL07-07).
+  4. Trojan council: Antenor advises returning Helen; Paris refuses but offers to restore the treasure and add more; Priam sends Idaeus to propose a burial truce (IL07-06). Diomedes rejects returning Helen or the treasure; Agamemnon grants the burial truce (IL07-07).
   5. Both sides bury their dead; the Achaeans build the wall and trench by nightfall; wine from Lemnos is sold by Eueneus son of Jason (IL07-07–IL07-09). The Trojans feast; Zeus thunders.
   6. Helen's response: Antenor would have given her back; Paris and the war will keep her.
 - **Chapter turn / outcome:** The chance to end the war by returning Helen is refused; both sides entrench for a long siege.
 - **Continuity & rule links:** IL07-01–IL07-09; T23.11; C-022 (gift exchange: Aias gives the sword, Hector gives the girdle).
 - **Setups / payoffs:** Seeds SP-08 (the Achaean wall).
 - **Canon basis / invented:** T23.11; IL07-01–IL07-09. `Invented (Gap)`: Helen's hearing of the council's decision and her private response.
-- **POV mediation:** The duel and the burial are seen from the Trojan wall and the palace; the council's words and the Achaean reply reach Helen only by report (Idaeus and the household), not as a staged scene outside her POV.
+- **Staging note:** Under omniscient narration, the duel, the burial, the Trojan council, and the Achaean reply may all be staged directly, from the wall, the palace, the council chamber, or the field; Helen's reaction may still be shown as one strand.
 
 #### Chapter 16 — A Thousand Fires
 
 - **Target words:** 2,900
 - **Timeline stamp:** Iliad Y10 — Battle Day 2, dawn → nightfall.
-- **POV character:** Briseis
+- **Narrative focus:** Briseis
 - **Graph route:** `achaean_camp`
 - **Chapter objective:** Briseis wants to survive the day and read what the battle means for the women of the camp.
 - **Core beats:**
@@ -429,14 +434,14 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   6. Night falls; Hector leads the Trojans back and addresses them; they bivouac on the plain with a thousand watchfires, fifty men by each fire, horses waiting till dawn (IL08-09). Briseis sees the fires from the ships; the camp fears; the wounded Teucer is brought in.
 - **Chapter turn / outcome:** The war has turned against the Achaeans; the Trojans are camped on the plain, and Achilles's absence is now dangerous.
 - **Continuity & rule links:** IL08-01–IL08-09; T23.12; W-009.
-- **Divine mediation:** Zeus's scales and lightning reach Briseis as the sudden rout and storm; she hears the Achaeans' account.
+- **Divine action:** Zeus's scales and lightning may be staged directly, including on Olympus, and are experienced on the field as the sudden rout and storm; the Achaeans' account follows.
 - **Canon basis / invented:** T23.12; IL08-01–IL08-09. `Invented (Gap)`: Briseis's ministrations to the wounded and her conversations with the captive women.
 
 #### Chapter 17 — The Embassy
 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — night after Battle Day 2, evening → midnight.
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `achaean_camp` *(threatened route `achaean_camp` → [ship, 3 days] → `phthia`, not taken)*
 - **Chapter objective:** Achilles wants to be honoured, and to decide whether to accept the offered compensation or sail home.
 - **Core beats:**
@@ -455,8 +460,8 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — night after Battle Day 2, midnight → dawn.
-- **POV character:** Helen
-- **Graph route:** `troy` *(the raid, offstage to Helen's own movement: `achaean_camp` → [foot, time unstated] → `troy` → [horses, time unstated] → `achaean_camp`; the Thracian route: `thrace` → [ship, time unstated] → `troy`)*
+- **Narrative focus:** Helen
+- **Graph route:** `troy` *(the raid may be staged directly, not only Helen's own movement: `achaean_camp` → [foot, time unstated] → `troy` → [horses, time unstated] → `achaean_camp`; the Thracian route: `thrace` → [ship, time unstated] → `troy`)*
 - **Chapter objective:** Helen wants to know whether the Trojans' new ally can break the Achaeans and save Troy.
 - **Core beats:**
   1. Night in Troy: the Trojans and allies, victorious, camp on the plain before Troy (RH-02). Trojan pickets report beacons through half the night in the Argive line and tumult around Agamemnon's tent; Hector reads it as Greek flight and wants to attack; Aeneas advises sending a spy; Hector yields (RH-02–RH-05; T23.14.01).
@@ -466,7 +471,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   5. Dawn in Troy: the wounded Thracian Charioteer reports that the king is slain and the camp surprised; he accuses Hector, who rejects the charge and blames Odysseus; Hector orders the wounded man housed and the Thracian dead buried where the cart-road branches (RH-28–RH-33; T23.14.07). The Muse of the Mountains appears in the air holding Rhesus's body, laments, curses Odysseus, Diomedes, and Helen, and speaks of Rhesus's spirit dwelling under Pangaion (RH-34–RH-40; T23.14.08) — mediated through Helen's sight and hearing from the Trojan wall (`Invented (Gap)` for her exact vantage). Hector orders the allies to arm at dawn (RH-41; T23.14.09).
 - **Chapter turn / outcome:** The Thracian reinforcement is destroyed in one night; Helen hears her name in the Muse's curse; Troy's hope turns to grief, and the Achaeans have struck back from the darkness.
 - **Continuity & rule links:** (Tier 1 *Iliad* X; Tier 3 *Rhesus* expansion; C-007–C-012.) IL10-01–IL10-09; RH-02–RH-41; T23.14.01–T23.14.09; C-007, C-008, C-009, C-010, C-011, C-012; `troy`, `achaean_camp`, `thrace`, `mount_ida`.
-- **Continuity guardrails:** do not use the Tier 3 wolf-skin in Hector's tent (C-010), the white armour (C-008), the Strymon/Muse parentage (C-007), the unguarded Thracian camp (C-011), or the Muse's attribution of the killing to Odysseus (C-012). Under C-009, Hector's claim that Odysseus had already stolen Athena's image is a Tier 3 variant; in Helen's POV it may be reported as Hector's belief, never as fact.
+- **Continuity guardrails:** do not use the Tier 3 wolf-skin in Hector's tent (C-010), the white armour (C-008), the Strymon/Muse parentage (C-007), the unguarded Thracian camp (C-011), or the Muse's attribution of the killing to Odysseus (C-012). Under C-009, Hector's claim that Odysseus had already stolen Athena's image is a Tier 3 variant; it may be shown as Hector's mistaken belief, never as fact.
 - **Setups / payoffs:** Seeds SP-11 (Hector's resolve after the raid).
 - **Canon basis / invented:** T23.14.01–T23.14.09; IL10-01–IL10-09; RH-02–RH-41. `Invented (Gap)`: Helen's vantage on the wall, her conversations with the palace, and the sensory mediation of the Muse's lament.
 
@@ -474,7 +479,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, dawn → midday.
-- **POV character:** Briseis
+- **Narrative focus:** Briseis
 - **Graph route:** `achaean_camp`
 - **Chapter objective:** Briseis wants to tend the wounded and to know whether the Achaean camp will fall.
 - **Core beats:**
@@ -492,7 +497,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, midday → afternoon.
-- **POV character:** Briseis
+- **Narrative focus:** Briseis
 - **Graph route:** `achaean_camp` *(Trojans: `troy` → [foot, time unstated] → `achaean_camp`)*
 - **Chapter objective:** Briseis wants to survive the Trojan assault and to keep the women in her care from panic.
 - **Core beats:**
@@ -502,15 +507,15 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   4. In the camp the wounded are tended and the captive women whisper; Briseis sees Hector carried out and the Achaeans rally.
 - **Chapter turn / outcome:** The wall is breached and the Trojans reach the ships, but Hector is felled; the Achaeans rally.
 - **Continuity & rule links:** IL12-01–IL14-05; T23.17–T23.19; W-001; W-005.
-- **Divine mediation:** Hera's seduction of Zeus and Poseidon's aid are not staged on Olympus; they reach Briseis as the strange golden cloud on Mount Ida, the sudden Achaean rally, and the men's reports (`Invented (Gap)`).
+- **Divine action:** Hera's seduction of Zeus and Poseidon's aid may be staged directly, including on Olympus (IL14-01–IL14-03); from Briseis's side of the camp they appear as the strange golden cloud on Mount Ida, the sudden Achaean rally, and the men's reports (`Invented (Gap)`).
 - **Canon basis / invented:** T23.17–T23.19; IL12-01–IL14-05. `Invented (Gap)`: Briseis's care of the captive women, the camp's panic, and the exact observation of the golden cloud.
 
 #### Chapter 21 — The Armour of Patroclus
 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, afternoon → evening.
-- **POV character:** Achilles
-- **Graph route:** `achaean_camp` *(Trojans: `troy` → [foot, time unstated] → `achaean_camp`; Sarpedon's body: `troy` → [divine, time unstated] → `lycia`, offstage to Achilles)*
+- **Narrative focus:** Achilles
+- **Graph route:** `achaean_camp` *(Trojans: `troy` → [foot, time unstated] → `achaean_camp`; Sarpedon's body: `troy` → [divine, time unstated] → `lycia`, may be staged directly)*
 - **Chapter objective:** Achilles wants Patroclus safe and the ships saved; then he wants to know what has happened to Patroclus.
 - **Core beats:**
   1. Zeus wakes on Ida, sees Hector fallen, and threatens Hera; she swears by the Styx; he sends her to call Iris and Apollo (IL15-01). Ares wants to avenge Ascalaphus; Athena restrains him; Poseidon yields to Zeus's order; Thoas advises falling back on the ships; Apollo heals Hector and gives him strength (IL15-03).
@@ -521,14 +526,14 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   6. Patroclus charges the wall of Troy; Apollo warns him back three times; on the fourth Apollo shouts at him and he withdraws; Apollo in the guise of Asius tells Hector to attack Patroclus (IL16-10). Patroclus kills Cebriones with a stone; fights over the body; kills nine men three times (IL16-11). Apollo strikes Patroclus from behind, knocks his helmet off, breaks his spear, and loosens his corslet; Euphorbus wounds him between the shoulders; Hector kills him with a spear in the belly (IL16-12). Patroclus foretells Hector's death at Achilles's hands; Hector strips Patroclus and pursues Automedon, but the immortal horses carry him away (IL16-13).
 - **Chapter turn / outcome:** Patroclus, in Achilles's armour, drives off the fire and kills Sarpedon, only to be killed by Hector. **All Is Lost.**
 - **Continuity & rule links:** IL15-01–IL16-13; T23.20–T23.21; W-001, W-002, W-003, W-005, W-009.
-- **Divine mediation:** Apollo's healing and aid are seen by the Trojans; Achilles sees the fire, the turn of battle, and the return of the immortal horses from the ships. The individual kills, Sarpedon's death, and Patroclus's fall reach him through returning men until Antilochus's report in Ch. 22. No divine scene is staged from Olympus.
+- **Divine action:** Apollo's healing and aid may be staged directly, including with the Trojans; Achilles may be shown at the ships watching the fire, the turn of battle, and the return of the immortal horses. The individual kills, Sarpedon's death, and Patroclus's fall may be staged directly rather than only through Antilochus's report in Ch. 22.
 - **Canon basis / invented:** T23.20–T23.21; IL15-01–IL16-13. `Invented (Gap)`: Achilles's parting words and his wait in the hut.
 
 #### Chapter 22 — The Body of Patroclus
 
 - **Target words:** 2,900
 - **Timeline stamp:** Iliad Y10 — Battle Day 3, evening → night.
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `achaean_camp`
 - **Chapter objective:** Achilles wants to learn whether Patroclus is safe; when he learns he is dead, he wants to die killing Hector.
 - **Core beats:**
@@ -542,7 +547,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 - **Continuity & rule links:** IL17-01–IL18-08; T23.22–T23.23; W-002, W-003, W-005, W-009.
 - **Setups / payoffs:** Seeds SP-12 (Thetis's promise of armour); pays off SP-09 (the Achaean losses under Zeus's favor).
 - **Canon basis / invented:** T23.22–T23.23; IL17-01–IL18-08. `Invented (Gap)`: Achilles's waiting, the sound of the retreat, and his private grief.
-- **POV mediation:** The fighting over Patroclus's body, the other heroes' kills, and the Trojan council are not staged outside Achilles's perception; they reach him only as the distant uproar, the returning men, and Antilochus's report (as established in Ch. 21), while he waits at the ships.
+- **Staging note:** Under omniscient narration, the fighting over Patroclus's body, the other heroes' kills, the Trojan council, and Achilles waiting at the ships may all be staged directly; they need not be restricted to Achilles's perception or Antilochus's report.
 
 #### ACT III — THE RANSOM (Chapters 23–30)
 
@@ -550,7 +555,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — dawn after Battle Day 3 (the dawn of Battle Day 4).
-- **POV character:** Briseis
+- **Narrative focus:** Briseis
 - **Graph route:** `achaean_camp`
 - **Chapter objective:** Briseis wants to know what will happen to her now that Patroclus is dead; then she is brought back to Achilles and must face him and her own grief.
 - **Core beats:**
@@ -569,7 +574,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, morning.
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `achaean_camp` → [foot, time unstated] → `troy` *(total: unstated)*
 - **Chapter objective:** Achilles wants to reach Hector and kill him.
 - **Core beats:**
@@ -579,14 +584,14 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
   4. Apollo warns Hector not to face Achilles; Hector withdraws; when Hector attacks anyway, Athena turns his spear aside and Apollo hides Hector in thick darkness while Achilles charges three times in vain (IL20-08).
 - **Chapter turn / outcome:** Achilles is unopposed among mortals, but the gods will not let him reach Hector yet; Aeneas is promised a future beyond Troy.
 - **Continuity & rule links:** IL20-01–IL20-08; T23.25; W-001, W-005, W-008.
-- **Divine mediation:** The gods' council and pairing are not staged; their effects are: earthquake and storm, Aeneas's sudden removal, Apollo's darkness hiding Hector.
+- **Divine action:** The gods' council and pairing may be staged directly, including on Olympus; their effects include the earthquake and storm, Aeneas's sudden removal, and Apollo's darkness hiding Hector.
 - **Canon basis / invented:** T23.25; IL20-01–IL20-08. `Invented (Gap)`: Achilles's private exchanges with the Myrmidons before the battle.
 
 #### Chapter 25 — The River
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, midday.
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `troy` *(at the ford of the Xanthus and Simois before Troy)*
 - **Chapter objective:** Achilles wants to kill until the Trojans are penned in the city and to take revenge for Patroclus.
 - **Core beats:**
@@ -604,7 +609,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — Battle Day 4, afternoon → evening.
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `troy` *(before the Scaean gates)*
 - **Chapter objective:** Achilles wants Hector's life.
 - **Core beats:**
@@ -623,8 +628,8 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 2,900
 - **Timeline stamp:** Iliad Y10 — night after Battle Day 4; the funeral day; the day of the games.
-- **POV character:** Briseis
-- **Graph route:** `achaean_camp` *(the wood is gathered from `mount_ida` per IL23-03, reported to Briseis at the camp; not her movement)*
+- **Narrative focus:** Briseis
+- **Graph route:** `achaean_camp` *(the wood is gathered from `mount_ida` per IL23-03 and may be staged directly; not Briseis's movement)*
 - **Chapter objective:** Briseis wants to mourn Patroclus and to understand what the rites and games mean to the men who won her.
 - **Core beats:**
   1. Night after Battle Day 4: the Myrmidons mourn Patroclus; Achilles vows that dogs shall eat Hector and that twelve Trojan sons will be slain before Patroclus's pyre (IL23-01). Achilles refuses to wash. Achilles is heard speaking in the dark to Patroclus; from what he says, and from the Myrmidons' talk, Briseis learns that Patroclus's ghost asked for burial, foretold Achilles's death at Troy, recalled being brought from Opoeis after killing the son of Amphidamas over dice, and asked that their bones be placed together in the golden two-handled urn given by Thetis (IL23-02).
@@ -641,7 +646,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,000
 - **Timeline stamp:** Iliad Y10 — the twelfth day after Hector's death: evening → dawn.
-- **POV character:** Achilles
+- **Narrative focus:** Achilles
 - **Graph route:** `achaean_camp` *(Priam: `troy` → [chariot, time unstated] → `achaean_camp`; return `achaean_camp` → [chariot, time unstated] → `troy`)*
 - **Chapter objective:** Achilles wants to keep grieving Patroclus and dragging Hector's body; when Priam comes, he must decide whether to give up the dead.
 - **Core beats:**
@@ -660,7 +665,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 3,100
 - **Timeline stamp:** Iliad Y10 — dawn after the ransom → ninth day, tenth-day pyre, eleventh-day burial and funeral feast.
-- **POV character:** Helen
+- **Narrative focus:** Helen
 - **Graph route:** `troy` *(Priam: `achaean_camp` → [chariot, time unstated] → `troy`)*
 - **Chapter objective:** Helen wants to mourn Hector honestly and to know what remains for Troy.
 - **Core beats:**
@@ -677,7 +682,7 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Target words:** 2,900
 - **Timeline stamp:** After Hector's burial — the night of the funeral feast → next dawn. The framing is `Invented (Gap)`; the *Aethiopis* begins after Hector's burial (AET-12), but no Book 2 event is shown.
-- **POV character:** Briseis
+- **Narrative focus:** Briseis
 - **Graph route:** `achaean_camp`
 - **Chapter objective:** Briseis wants to understand what Patroclus's death and Priam's visit have made of Achilles, and what is left for her.
 - **Core beats:**
@@ -705,14 +710,14 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 
 - **Traced routes:** every chapter's main route in the chapter cards was traced against the graph: all 30 main routes use existing nodes and directed edges. Multi-node routes occur in Ch. 2, 3, 4, 6, 8, and 24; the other 24 chapters are single-node scenes (no movement staged). No route uses the superseded dashed `sparta -> troy` edge.
 - **Stated durations:** every edge used is `time="unstated"`, except the threatened but not taken `achaean_camp -> phthia` edge (“3 days”, IL09-05, Ch. 17) and the superseded `sparta -> troy` edge (“3 days”, C-004, not used). No travel duration is invented in the outline.
-- **Offstage / non-POV movements** (cited but not part of the POV's own route): Chryseis `achaean_camp -> chryse -> achaean_camp` (Ch. 9–10); Philoctetes `tenedos -> lemnos` (Ch. 6); Achilles `achaean_camp -> troy -> achaean_camp` (Ch. 7); the Achaean attack `achaean_camp -> troy -> lyrnessus` (Ch. 8); the Trojans `troy -> achaean_camp` (Ch. 20–21); Sarpedon `troy -> lycia` (divine, Ch. 21); Priam `troy -> achaean_camp -> troy` (chariot, Ch. 28–29); Iphigeneia `aulis -> tauris` (divine, Ch. 5). Each is on an existing DOT edge.
+- **Additional cited movements** (not the chapter's main route; may be staged directly under omniscient narration): Chryseis `achaean_camp -> chryse -> achaean_camp` (Ch. 9–10); Philoctetes `tenedos -> lemnos` (Ch. 6); Achilles `achaean_camp -> troy -> achaean_camp` (Ch. 7); the Achaean attack `achaean_camp -> troy -> lyrnessus` (Ch. 8); the Trojans `troy -> achaean_camp` (Ch. 20–21); Sarpedon `troy -> lycia` (divine, Ch. 21); Priam `troy -> achaean_camp -> troy` (chariot, Ch. 28–29); Iphigeneia `aulis -> tauris` (divine, Ch. 5). Each is on an existing DOT edge.
 
 #### 2. Timeline coverage (T01–T23.32)
 
 | Timeline rows | Chapters | Notes |
 | :--- | :---: | :--- |
 | T01 | 1 (memory) | Theseus and Helen backstory |
-| T02–T03 | 3 (memory of the spear) | Divine prelude; not staged on Olympus |
+| T02–T03 | 3 (memory of the spear) | Divine prelude; may be staged directly on Olympus |
 | T04 | 1 (report) | Judgment told by Alexandrus |
 | T05 | 1–2 (reported) | Ships, Aeneas, Cassandra |
 | T06–T07 | 1 | Sparta; Menelaus leaves for Crete |
@@ -747,28 +752,28 @@ The sources give no absolute dates. Labels follow the Master Timeline's cycle-ph
 | T23.31–T23.32 | 29 | Hector's body returned; laments; burial |
 | After T23.32 | 30 | Coda; AET-12 boundary only (no Book 2 event staged) |
 
-#### 3. Word budget and POV audit
+#### 3. Word budget and narrative focus audit
 
 - **Chapter word targets:** 30 chapters, sum **90,000**; minimum 2,900, maximum 3,100, average 3,000 (charter range 2,700–3,300).
 - **Act budgets:** Act I (ch. 1–9) **27,000**; Act II (ch. 10–22) **39,000**; Act III (ch. 23–30) **24,000**.
-- **POV counts:** Achilles **13**; Briseis **9**; Helen **8**. No non-anchor POV; one POV per chapter; no mid-chapter POV switch.
+- **Narrative focus counts:** Achilles **13**; Briseis **9**; Helen **8**. These are bookkeeping labels for the chapter cards, not exclusive POV assignments; every chapter uses third-person omniscient narration with unrestricted access to characters, places, and divine scenes.
 - **Consecutive runs** (charter permits consecutive chapters when the causal thread requires): Helen 1–2, 14–15; Briseis 10–11, 19–20; Achilles 3–6, 21–22, 24–26.
-- **Overview/card agreement:** the 30 rows of the Chapter Overview table match the 30 cards in POV, target words, and turn (checked by script: 30/30).
+- **Overview/card agreement:** the 30 rows of the Chapter Overview table match the 30 cards in narrative focus, target words, and turn (checked by script: 30/30).
 
 #### 4. Continuity guardrails for drafting
 
 - **Scope:** Book 1 uses only the *Cypria*, the *Iliad*, *Iphigenia in Aulis* (the Aulis gathering only), and *Rhesus* (the *Iliad* X expansion). No Book 2–3 source may supply a plot event. Characters may know the future only through the *Iliad*'s own prophecies (Thetis, Hector, Xanthus, Calchas, Polydamas).
-- **Divine mediation:** every divine action must reach the page through the chapter POV's perception, omen, ritual, or prophecy (charter; W-001). Examples: Athena visible only to Achilles (IL01-07); Aphrodite visible to Helen (IL03-09); Thetis visible to Achilles; Xanthus speaking to Achilles (IL19-09); the Muse's vision seen by Helen from the wall; the golden cloud on Ida seen from the ships; Apollo's healing seen by the Trojans. No chapter enters Olympus as a scene.
+- **Divine action:** Divine scenes may be staged directly, including on Olympus; no chapter is restricted to mortal perception (charter amended 2027-01-01; W-001). Examples that may be shown directly: Athena restraining Achilles (IL01-07); Thetis with Zeus; Aphrodite with Helen and Paris (IL03-09); Zeus's scaling of the battle; the gods joining battle (IL20-01); Apollo's healing; the Muse's lament; the substitution at Aulis and Artemis's taking of Iphigeneia to Tauri (CYP-28).
 - **Live rulings to respect:** C-004 (Helen's route is Sparta → Sidon → Troy, not three days direct); C-005 (Helen's mother is Nemesis, father Zeus, not Leda); C-006 (*Iliad* Catalogue of Ships controls over the *Iphigenia in Aulis* Chorus catalogue); C-007–C-012 (Rhesus's parentage Eioneus; golden armour; no pre-raid image theft; Dolon's spoils on the tamarisk / at Odysseus's ship; orderly Thracian camp; Diomedes kills Rhesus, Odysseus takes the horses); C-021 (Hector kills Protesilaus, not Cycnus); C-022 (Aias gives Hector the sword, Hector gives Aias the girdle); C-026 (Philoctetes is bitten at Tenedos, not Chrysa); C-045 / Q-006 (Iphigeneia is not killed at Aulis, is made immortal by Artemis, and is not Iphianassa); Q-001 (cite cycle poems by title, not author); Q-004 (Chryseis was at Thebe visiting Eetion's sister Iphinoe on the occasion of a sacrifice to Artemis; `Invented (Gap)`, author ruling 2026-12-29); Q-009 (twenty years = ten pre-war + ten war years); Q-010 (Dioscuri buried in Lacedaemon and immortal every other day); Q-024 (Agamemnon's boast over the stag is the canonical cause of Artemis's anger).
 - **Future-book guard:** Achilles's death is not shown in Book 1. It is fixed as Paris and Apollo (C-013/AET-07) and is only foretold here (IL18-02, IL19-09, IL22-05). The White Island and the funeral of his mortal remains belong to Book 2 (C-019).
-- **Forbidden material:** no non-cyclic plays, no *Aeneid* or Seneca; no modern idiom, psychology jargon, or modern medicine; no omniscient god POV; no softening of fixed deaths (Patroclus, Hector); no Book 2 event (Penthesileia, Memnon, Achilles's death, the sack).
+- **Forbidden material:** no non-cyclic plays, no *Aeneid* or Seneca; no modern idiom, psychology jargon, or modern medicine; no softening of fixed deaths (Patroclus, Hector); no Book 2 event (Penthesileia, Memnon, Achilles's death, the sack). Content follows the charter's source-matched level: hard-R graphic violence, non-explicit consensual sex, and direct non-eroticized sexual violence.
 
 #### 5. Outline Gate Checklist
 
 - [x] Total words, chapter count, and act budget add up and fit the genre. (90,000 words; 30 chapters; 27,000 / 39,000 / 24,000; 2,900–3,100 per chapter.)
 - [x] Causal spine names protagonist, want, need, opposition, stakes, clock, and dramatic question. (See Spine.)
 - [x] Each act has its job and its turning point. (Act I ends with the withdrawal at Ch. 9; Act II turns at the failed embassy, Ch. 17, and bottoms at Patroclus's death, Ch. 21–22; Act III turns on the return, Ch. 23, and climaxes at Ch. 26.)
-- [x] Every chapter card has POV, timeline, graph route, objective, beats, turn, and continuity links.
+- [x] Every chapter card has a narrative focus, timeline, graph route, objective, beats, turn, and continuity links.
 - [x] Every route traces on the story map; access, cost, limits, and travel time check out.
 - [x] Every subplot intersects the main plot and resolves.
 - [x] Each major character has a four-beat arc.
@@ -790,14 +795,14 @@ Book 2 — *The Burning of Ilium* — follows below under its own heading, using
 - **Chapter count:** 30 (chapters 1–30)
 - **Word targets:** average 3,000; range 2,900–3,100 (charter range 2,700–3,300)
 - **Act budgets:** Act I (ch. 1–9) 27,000 / Act II (ch. 10–21) 36,000 / Act III (ch. 22–30) 27,000
-- **POV plan:** rotating third-person limited, past tense, one POV per chapter, anchor POVs only (charter):
-  - **Hecuba** (10 chapters): 1, 3, 5, 7, 9, 11, 14, 27, 28, 29
-  - **Cassandra** (11 chapters): 2, 4, 6, 8, 10, 12, 13, 20, 21, 24, 30
-  - **Neoptolemus** (9 chapters): 15, 16, 17, 18, 19, 22, 23, 25, 26
+- **Narrative plan:** third-person omniscient, past tense; no POV rotation and no one-observer-per-chapter rule (charter amended 2027-01-01). Each chapter may move freely among characters, places, and divine scenes. Principal through-lines for bookkeeping only (not exclusive POVs):
+  - **Hecuba** (chapter focus in 10): 1, 3, 5, 7, 9, 11, 14, 27, 28, 29
+  - **Cassandra** (chapter focus in 11): 2, 4, 6, 8, 10, 12, 13, 20, 21, 24, 30
+  - **Neoptolemus** (chapter focus in 9): 15, 16, 17, 18, 19, 22, 23, 25, 26
 - **Thematic question (trilogy):** Can a person break the cycle of vengeance and war without betraying the dead—or does justice always demand another blood price?
 - **Book 2 dramatic question:** When a city's fall is already written, can anyone inside it choose how to fall—and can those who take it escape the price of winning?
 - **Ending contract:** Troy burns; the Greeks win but lose the moral peace at once (Cassandra outraged in Athena's fane, Polyxena sacrificed, Astyanax killed, Hecuba turned to stone); the fleet prepares to sail into the Returns. (Charter, Book 2 ending turn.)
-- **Chronology rule:** strict in-world chronological order from Hector's funeral through Penthesileia, Memnon, Achilles's death, the arms contest, Philoctetes and Neoptolemus, the Wooden Horse, the sack, and captivity. No reordering and no flashback chapters; backstory enters only as brief POV memory or report.
+- **Chronology rule:** strict in-world chronological order from Hector's funeral through Penthesileia, Memnon, Achilles's death, the arms contest, Philoctetes and Neoptolemus, the Wooden Horse, the sack, and captivity. No reordering and no flashback chapters; backstory enters only as brief character memory or report.
 
 ### Chronology model (relative time)
 
@@ -857,10 +862,11 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 ### Information plan
 
-- **Limited POVs, fair play.** Cassandra knows by prophecy and says so, and is mocked; Hecuba learns from reports, dreams, and her own eyes; Neoptolemus knows only what the Achaean council, his arms, and the Horse reveal. The reader knows more than any one of them because the three together disclose the whole.
-- **Cross-POV consistency.** The night of the Horse is seen from outside by Cassandra (Ch. 21) and from inside by Neoptolemus (Ch. 22); time, place, and knowledge match exactly (the Argives in the Horse hear Cassandra and marvel that she knows their plan, FT12-10). The sack is seen by Neoptolemus (Ch. 22–23, 25) and by Cassandra (Ch. 24) on the same night.
-- **No knowledge leaks.** Neoptolemus does not know what the sack will cost before it happens; Cassandra cannot prevent the fall by foreknowing it; Hecuba does not know Polydore is dead until the corpse is found; the Trojans believe Sinon's lie.
+- **Omniscient narration, fair play.** The narrator may disclose the whole: Troy's palace, the Achaean camp, Olympus, the Horse's interior, and the battlefield alike. Cassandra knows by prophecy and says so, and is mocked; Hecuba learns from reports, dreams, and her own eyes; Neoptolemus knows only what the Achaean council, his arms, and the Horse reveal. Dramatic irony is deliberate: the reader may know more than any of them.
+- **Cross-strand consistency.** The night of the Horse may be staged outside with Cassandra (Ch. 21) and inside with Neoptolemus (Ch. 22); time, place, and knowledge match exactly (the Argives in the Horse hear Cassandra and marvel that she knows their plan, FT12-10). The sack may be staged with Neoptolemus (Ch. 22–23, 25) and Cassandra (Ch. 24) on the same night, and with any other character or scene directly.
+- **Character knowledge consistency.** Neoptolemus does not know what the sack will cost before it happens; Cassandra cannot prevent the fall by foreknowing it; Hecuba does not know Polydore is dead until the corpse is found; the Trojans believe Sinon's lie. The narrator may tell the reader any of these facts directly.
 - **Dramatic irony.** The reader knows what is inside the Horse, what Sinon is doing, what the theft of the Palladium means, and what awaits Polyxena and Astyanax.
+- **Content focus.** Troy's fall is rendered at the source's hard-R level: the sack's murders, the sexual assault on Cassandra, the hurling of Astyanax, Polyxena's sacrifice, and Hecuba's final transformation are staged directly, not softened into aftermath; consensual intimacy remains non-explicit (charter § Content and Description Level).
 - **Seeded revelations (reader only):** the true Palladium stays hidden while the Achaeans steal a copy (SAC-13; Q-003); the Horse is a false offering to Athena; Achilles's ghost demands Polyxena; Polymestor foretells Agamemnon's murder.
 
 ### Setup / Payoff Ledger
@@ -885,7 +891,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 ### Chapter Overview
 
-| Ch. | POV | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
+| Ch. | Narrative focus | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | 1 | Hecuba | Tenth year — after Hector's burial, day 1 | `troy` | 3,000 | Penthesileia comes from Thermodon; Priam receives her as a daughter; she vows to kill Achilles and burn the ships | Setup: SP-01 |
 | 2 | Cassandra | Tenth year — next dawn, the Amazon's battle | `troy` | 3,000 | Priam's eagle-and-dove omen; the Amazons fight; Achilles and Aias enter the battle | Payoff: SP-01 (part) |
@@ -926,7 +932,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year of the war — the day after Hector's burial; days unstated (T24.01).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `troy` *(Penthesileia comes from off-map Thermodon; no map node)*
 - **Chapter objective:** Hecuba wants to hold her household together after Hector's burial; when the Amazon comes, she wants to know whether Priam is right to hope again.
 - **Core beats:**
@@ -938,14 +944,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** The palace receives the Amazon as a daughter and a deliverer; Hecuba sees that the city's hope rests on a dream.
 - **Continuity & rule links:** T24.01; AET-02, AET-12; FT01-02–FT01-04; W-001, W-003, W-006; `troy`; charter Book 2 anchor Hecuba; C-046 (Hecuba's father Dymas) not touched.
 - **Setups / payoffs:** Seeds SP-01 (the boast and Athena's dream); opens Book 2 from the end of Book 1 (Hector buried, Troy afraid).
-- **Divine mediation:** Athena's deceitful dream is mediated through Penthesileia's telling and Cassandra's reading; no scene on Olympus.
+- **Divine action:** Athena's deceitful dream to Penthesileia may be staged directly, including on Olympus, not only through Penthesileia's telling and Cassandra's reading.
 - **Canon basis / invented:** T24.01; AET-02, AET-12; FT01-02–FT01-04. `Invented (Gap)`: the palace mourning scenes, Hecuba's conversations with Andromache and Cassandra, the staging of the feast, and the manner of Penthesileia's telling of the dream.
 
 #### Chapter 2 — The Eagle and the Dove
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — next dawn → the Amazon's battle day (T24.02).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `troy`
 - **Chapter objective:** Cassandra wants to read the omens of the day and to make someone listen before the Amazon leads the city out.
 - **Core beats:**
@@ -963,7 +969,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — same day, afternoon → the burial at dawn (T24.03, T25.01, T24.04).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `troy`
 - **Chapter objective:** Hecuba wants Penthesileia to come back alive; when the body is brought, she wants to bury her like a daughter and keep the house from despair.
 - **Core beats:**
@@ -975,15 +981,15 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** Troy's new defender is buried beside Laomedon; the Achaeans feast. The city's hope is a tomb again.
 - **Continuity & rule links:** T24.03, T25.01, T24.04 (R3 order: T24.04 follows T25.01); AET-02, AET-03; FT01-09–FT01-12; W-001, W-002, W-005, W-006; C-027 (Thersites is slain here, before Memnon arrives).
 - **Setups / payoffs:** Pays off SP-01.
-- **Divine mediation:** Aphrodite's grace on the dead Amazon, Ares's aborted descent, and Zeus's thunder reach Hecuba only as the beauty of the body, the thunder over Ida, and the report of the field.
+- **Divine action:** Aphrodite's grace on the dead Amazon, Ares's aborted descent, and Zeus's thunder may be staged directly, including on Olympus; they may also appear on the field as the beauty of the body, the thunder over Ida, and the report of the battle.
 - **Canon basis / invented:** T24.03, T25.01, T24.04; AET-02, AET-03; FT01-09–FT01-12. `Invented (Gap)`: Hecuba's reception of the body, the funeral arrangements in Troy, and the palace's grief.
 
 #### Chapter 4 — The Cup of Dardanus
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — days after Penthesileia's burial; Memnon's arrival and feast (T25.02, T26.01).
-- **POV character:** Cassandra
-- **Graph route:** `troy` *(offstage to Cassandra: Achilles `troy` → [ship, time unstated] → `lesbos` → [ship, time unstated] → `troy`, AET-04; Memnon comes from off-map Aethiopia)*
+- **Narrative focus:** Cassandra
+- **Graph route:** `troy` *(may be staged directly, not only through Cassandra: Achilles `troy` → [ship, time unstated] → `lesbos` → [ship, time unstated] → `troy`, AET-04; Memnon comes from off-map Aethiopia)*
 - **Chapter objective:** Cassandra wants to know what the purification of Achilles and the coming of Memnon mean for Troy; she watches her father stake the house on another stranger.
 - **Core beats:**
   1. Word from the Achaean camp: Achilles sails to Lesbos, sacrifices to Apollo, Artemis, and Leto, and is purified by Odysseus from the blood of Thersites (AET-04; W-007). The man who killed Hector is clean to fight again.
@@ -994,14 +1000,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** Troy puts its hope in a son of Dawn; the one counsel that might have saved the city is shouted down in the hall.
 - **Continuity & rule links:** T25.02, T26.01; AET-04, AET-05; FT02-01–FT02-03; W-001, W-003, W-006, W-007, W-010; `troy`, `lesbos`.
 - **Setups / payoffs:** Seeds SP-02 (the golden cup of Dardanus).
-- **Divine mediation:** Achilles's purification is reported from the camp; Zeus's warning comes to Cassandra as prophetic sight and a roll of thunder; no scene on Olympus.
+- **Divine action:** Achilles's purification on Lesbos may be staged directly, not only reported from the camp; Zeus's warning may be staged directly and comes to Cassandra as prophetic sight and a roll of thunder.
 - **Canon basis / invented:** T25.02, T26.01; AET-04, AET-05; FT02-01–FT02-03. `Invented (Gap)`: Cassandra's observations of the feast and of Priam's gift, her exchanges with Helen and Polyxena, and the staging of the Trojans' reaction to Polydamas.
 
 #### Chapter 5 — The Son of Dawn
 
 - **Target words:** 3,100
 - **Timeline stamp:** Tenth year — the battle day after Memnon's feast, dawn → afternoon (T27.01–T27.02).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `troy`
 - **Chapter objective:** Hecuba wants Memnon to save the city and to hold the palace while the day's news comes from the field.
 - **Core beats:**
@@ -1018,7 +1024,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — the evening of Memnon's death (Eos) → the next dawn (Antilochus's burial; Achilles's death) → evening (T27.03, T28.01–T28.02).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `troy` *(Memnon's body: `troy` → [divine, time unstated] → off-map Aesopus; Apollo's action is divine, at `troy`)*
 - **Chapter objective:** Cassandra wants to see what the gods mean by this day; she watches the last hope die and then watches Achilles come to the wall.
 - **Core beats:**
@@ -1030,14 +1036,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** Achilles is dead. **Plot Point 1.**
 - **Continuity & rule links:** T27.03, T28.01, T28.02; AET-06, AET-07; FT02-08, FT03-01–FT03-04, FT03-06; C-013, C-018; W-001, W-002, W-003, W-009.
 - **Setups / payoffs:** Pays off Book 1 SP-13 (Xanthus's and Hector's prophecies of Achilles's death by a man and a god); seeds SP-04 (Apollo's warning and Achilles's death by Paris and Apollo).
-- **Divine mediation:** Eos's carrying-off of Memnon, Apollo's cloud and shaft, and the gods' pleasure are seen only as Cassandra perceives them from Pergamus and in her prophetic sight. FT03-05 (Hera upbraiding Apollo before the gods) is not staged.
+- **Divine action:** Eos's carrying-off of Memnon, Apollo's cloud and shaft, and the gods' pleasure may be staged directly, including on Olympus; they may also be perceived from Pergamus and in Cassandra's prophetic sight. FT03-05 (Hera upbraiding Apollo before the gods) may also be staged directly.
 - **Canon basis / invented:** T27.03, T28.01–T28.02; AET-06, AET-07; FT02-08, FT03-01–FT03-04, FT03-06; C-013. `Invented (Gap)`: Cassandra's vision frame, her vantage, and the moment the Trojans first know Achilles has fallen.
 
 #### Chapter 7 — The Body of Achilles
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — same day, afternoon → night (T28.03).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `troy` *(the fight before `troy`)*
 - **Chapter objective:** Hecuba wants to know whether the Trojans can seize Achilles's body and what the day has cost her city.
 - **Core beats:**
@@ -1055,7 +1061,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 2,900
 - **Timeline stamp:** Tenth year — that night → many days (T29.01).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `troy` *(the rite at `achaean_camp` is perceived in Cassandra's prophetic sight; not her movement)*
 - **Chapter objective:** Cassandra wants to see how the Achaeans honour the dead man and what it means for Troy.
 - **Core beats:**
@@ -1066,15 +1072,15 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   5. Cassandra wakes on Pergamus with the names on her lips; the palace does not believe her; the days pass with the Achaean camp silent and the Trojans waiting (invented frame).
 - **Chapter turn / outcome:** The gods themselves mourn Achilles; the city cannot see that the grief of a goddess is the beginning of its end.
 - **Continuity & rule links:** T29.01; AET-09; FT03-10–FT03-13; W-001, W-002, W-003; `achaean_camp`, `troy`.
-- **Divine mediation:** The Achaean rite and Athena's ambrosia are mediated through Cassandra's prophetic sight; no scene on Olympus.
+- **Divine action:** The Achaean rite and Athena's ambrosia may be staged directly, including on Olympus; they need not be mediated through Cassandra's prophetic sight.
 - **Canon basis / invented:** T29.01; AET-09; FT03-10–FT03-13. `Invented (Gap)`: the vision frame on Pergamus, how Cassandra learns of the Achaean rites, and her waking.
 
 #### Chapter 9 — The Pyre
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — days after the laying-out: the pyre → the burial (T29.02–T29.03, T30.01).
-- **POV character:** Hecuba
-- **Graph route:** `troy` *(the pyre at `achaean_camp`; Thetis: `troy` → [divine, time unstated] → `white_island`, offstage to Hecuba; Glaucus: `troy` → [divine, time unstated] → `lycia`)*
+- **Narrative focus:** Hecuba
+- **Graph route:** `troy` *(the pyre at `achaean_camp`; Thetis: `troy` → [divine, time unstated] → `white_island`, may be staged directly; Glaucus: `troy` → [divine, time unstated] → `lycia`)*
 - **Chapter objective:** Hecuba wants to know what the smoke over the Achaean camp means and whether the gods have at last turned from the Achaeans.
 - **Core beats:**
   1. The Achaeans build Achilles's pyre from wood brought from Ida; they offer Trojan captives, horses, bulls, sheep, swine, mantles, gold, amber, oil, honey, wine, and incense; the Myrmidons cut their hair and Briseis lays her shorn tresses on the corpse; Zeus sends Hermes to Aeolus to summon the North Wind and West Wind; the pyre burns all day and night (FT03-14).
@@ -1085,7 +1091,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** Achilles is honoured as a god and taken from the pyre; the Achaeans turn next to prizes and games; the gods have not turned from them.
 - **Continuity & rule links:** T29.02–T29.03, T30.01; AET-09, AET-10; FT03-14–FT03-17, FT04-01; C-019; OD24-02; W-002, W-006, W-009; `achaean_camp`, `white_island`, `lycia`, `mount_ida`.
 - **Setups / payoffs:** Pays off SP-03 and Book 1 SP-14 (the golden urn shared with Patroclus); seeds SP-13.
-- **Divine mediation:** The winds, the White Island, and Apollo's carrying of Glaucus are mediated through what Hecuba sees from Troy (the pyre's flame and smoke) and through report.
+- **Divine action:** The winds, the White Island, and Apollo's carrying of Glaucus may be staged directly, not only through Hecuba's view of the pyre's flame and smoke from Troy or through report.
 - **Canon basis / invented:** T29.02–T29.03, T30.01; AET-09, AET-10; FT03-14–FT03-17, FT04-01; C-019. `Invented (Gap)`: Hecuba's vigil over the burning pyre, the palace's talk, and the way the news of the White Island reaches Troy.
 
 #### ACT II — THE ARMS AND THE HORSE (Chapters 10–21)
@@ -1094,7 +1100,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — the day after Achilles's burial (T30.02).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `troy` *(the games at `achaean_camp` are perceived in Cassandra's prophetic sight; not her movement)*
 - **Chapter objective:** Cassandra wants to understand what the Greeks honour and what their prizes mean for Troy.
 - **Core beats:**
@@ -1106,18 +1112,18 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   6. Cassandra's reading (`Invented (Gap)` frame): from the walls she watches the smoke and the games; her sight shows her the prizes; the Greeks divide the arms of the men they killed (Troilus, Memnon, Cycnus) and the cup of Eetion; Achilles's own arms wait their turn.
 - **Chapter turn / outcome:** The games end and the prizes are won; Thetis has one prize left to set out.
 - **Continuity & rule links:** T30.02; AET-10; FT04-03–FT04-08; C-021; W-011; `achaean_camp`, `troy`.
-- **Divine mediation:** Thetis's arrival and the gods' involvement in the foot-race are mediated through Cassandra's sight; no scene on Olympus.
+- **Divine action:** Thetis's arrival and the gods' involvement in the foot-race may be staged directly, including on Olympus, not only through Cassandra's sight.
 - **Canon basis / invented:** T30.02; AET-10; FT04-03–FT04-08. `Invented (Gap)`: the vision frame from the walls, and how Cassandra learns the winners and prizes.
 
 #### Chapter 11 — The Arms of Achilles
 
 - **Target words:** 3,100
 - **Timeline stamp:** Tenth year — after the games, that same day → dusk (T31.01).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `troy`
 - **Chapter objective:** Hecuba wants to know why the Achaean camp is in uproar after its games and whether the Greeks are falling out among themselves.
 - **Core beats:**
-  1. In the Achaean camp (reported to Hecuba only as uproar and later report): after the games Thetis laid Achilles's arms in the midst: the shield (heaven, clouds, moon, sun, stars, birds; Tethys and Ocean; rivers; lions, jackals, bears, panthers, boars and hunters; wars, Panic, Dread, Enyo, Strife, the Erinyes, the Fates, Gorgons; Peace, Justice, harvest, ploughing, banquet with pipe and harp, Aphrodite rising from the sea with Desire and the Graces, the Nereids leading Thetis to Peleus's wedding, ships in storm, Poseidon with dolphins, Ocean round the rim); the helmet (Zeus battling the Titans); the unpierceable corslet; the greaves; the sword with golden belt and ivory haft; and the Pelian spear, still breathing the reek of Hector's blood (FT05-01).
+  1. In the Achaean camp: after the games Thetis laid Achilles's arms in the midst: the shield (heaven, clouds, moon, sun, stars, birds; Tethys and Ocean; rivers; lions, jackals, bears, panthers, boars and hunters; wars, Panic, Dread, Enyo, Strife, the Erinyes, the Fates, Gorgons; Peace, Justice, harvest, ploughing, banquet with pipe and harp, Aphrodite rising from the sea with Desire and the Graces, the Nereids leading Thetis to Peleus's wedding, ships in storm, Poseidon with dolphins, Ocean round the rim); the helmet (Zeus battling the Titans); the unpierceable corslet; the greaves; the sword with golden belt and ivory haft; and the Pelian spear, still breathing the reek of Hector's blood (FT05-01).
   2. Thetis says whoever rescued Achilles's corpse may win the arms (FT05-02). Aias and Odysseus both claim them; Aias names Idomeneus, Nestor, and Agamemnon as judges; Odysseus agrees (FT05-02).
   3. Nestor privately warns Idomeneus and Agamemnon that whichever of the two loses will be wrathful, and advises that the Trojan captives judge which man the Trojans feared most and who saved Achilles's body; Agamemnon agrees; the three named judges refuse to judge; the Trojan captives are set to judge (FT05-03).
   4. Speeches: Aias says he defended and bore away Achilles's body while Odysseus cowered, and that Odysseus contrived Palamedes's death and left Philoctetes on Lemnos. Odysseus answers that wit excels brute strength, that he brought Achilles to Troy, and that he seamed his own body with cruel stripes and entered Troy to learn the Trojans' counsels (FT05-04).
@@ -1126,13 +1132,13 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Continuity & rule links:** T31.01; AET-11; LIL-02–LIL-04; FT05-01–FT05-05; W-011; `achaean_camp`, `troy`.
 - **Setups / payoffs:** Seeds SP-05 (the Trojan captives as judges).
 - **Canon basis / invented:** T31.01; AET-11; LIL-02–LIL-04; FT05-01–FT05-05. `Invented (Gap)`: Hecuba's vantage and what the sound of the Achaean camp carries to Troy; the presence of Polyxena.
-- **POV mediation:** The arms contest in the Achaean camp (beats 1–4) is not staged as Hecuba's direct observation; she hears the camp's uproar from Troy (beat 5) and learns the outcome by report.
+- **Staging note:** Under omniscient narration, the arms contest in the Achaean camp (beats 1–4), the award, and the Achaeans' return may be staged directly, as may Hecuba's side of the night in Troy (beat 5).
 
 #### Chapter 12 — The Madness of Aias
 
 - **Target words:** 2,900
 - **Timeline stamp:** Tenth year — night after the award → next day → burial (T32.01).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `troy`
 - **Chapter objective:** Cassandra wants to know what the gods have done to Aias and what it means that Athena has struck the Greeks' greatest defender.
 - **Core beats:**
@@ -1145,15 +1151,15 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** Aias is dead and buried in a coffin because of a king's anger; the Greeks have lost their champion, but Troy has not gained a defender.
 - **Continuity & rule links:** T32.01; AET-13; LIL-04, LIL-05; FT05-06–FT05-08; AJ-03–AJ-49; C-014, C-022, C-023; Q-012; W-001, W-011.
 - **Setups / payoffs:** Pays off SP-05 (the Trojan captives' award) and seeds SP-06 (the shield bequeathed to Eurysaces).
-- **Divine mediation:** Athena's madness is shown through the Achaean report and Cassandra's sight; no scene on Olympus.
+- **Divine action:** Athena's madness of Aias may be staged directly, including on Olympus, not only through the Achaean report and Cassandra's sight.
 - **Canon basis / invented:** T32.01; AET-13; LIL-04, LIL-05; FT05-06–FT05-08; AJ-03–AJ-49; C-014, C-022, C-023. `Invented (Gap)`: the vision frame and how the news reaches Troy.
 
 #### Chapter 13 — The Bow of Heracles
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — days after Aias's burial (T33.01–T33.03).
-- **POV character:** Cassandra
-- **Graph route:** `troy` *(Helenus is caught near `troy`; offstage to Cassandra: `achaean_camp` → [ship, time unstated] → `lemnos` → [ship, time unstated] → `troy`)*
+- **Narrative focus:** Cassandra
+- **Graph route:** `troy` *(Helenus is caught near `troy`; may be staged directly, not only through Cassandra: `achaean_camp` → [ship, time unstated] → `lemnos` → [ship, time unstated] → `troy`)*
 - **Chapter objective:** Cassandra wants to know what has become of her brother Helenus and what the Greeks will do next.
 - **Core beats:**
   1. Odysseus lies in wait and catches Helenus, who prophesies about the taking of Troy (LIL-06). In *Fall of Troy* X, Hera and her handmaids, the Seasons, foretell how Helenus would flee to the mountain in wrath, how the Achaeans would seize him and hale him to the ships, and how by his counsel Diomedes and Odysseus would scale the wall, slay Alcathous the temple-warder, and bear away Pallas the Gracious with her free consent (FT10-06).
@@ -1164,14 +1170,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** The Greeks now hold the bow that can take Troy and the seer who tells them how; Troy's own seer is their prisoner.
 - **Continuity & rule links:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; PH-30, PH-32, PH-44; C-024, C-025, C-026; Q-013, Q-014; `lemnos`, `troy`, `achaean_camp`.
 - **Setups / payoffs:** Seeds SP-07 (Helenus's prophecy) and SP-08 (Philoctetes's bow).
-- **Divine mediation:** Athena's calming of Philoctetes's anger is reported; Heracles's epiphany in Sophocles's play (Q-014) is a Tier 3 expansion not staged here.
-- **Canon basis / invented:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; C-024, C-025, C-026. `Invented (Gap)`: Cassandra's vision of Lemnos and her reaction to Helenus's capture; the staging of Machaon's healing as reported at Troy.
+- **Divine action:** Athena's calming of Philoctetes's anger may be staged directly; Heracles's epiphany in Sophocles's play (Q-014) is an accepted Tier 3 expansion that may be staged directly.
+- **Canon basis / invented:** T33.01–T33.03; LIL-06–LIL-08; FT09-06–FT09-08, FT10-06; C-024, C-025, C-026. `Invented (Gap)`: Cassandra's vision of Lemnos and her reaction to Helenus's capture; the staging of Machaon's healing, whether shown on Lemnos or reported at Troy.
 
 #### Chapter 14 — The Death of Alexandrus
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — days after Philoctetes's healing (T33.04, T34.01).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `troy`
 - **Chapter objective:** Hecuba wants her son Alexandrus to live and the city to endure; when he is brought home dead, she wants to bury him and hold what is left of her house.
 - **Core beats:**
@@ -1190,11 +1196,11 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,100
 - **Timeline stamp:** Tenth year — days after Deiphobus's marriage: the Achaean assembly → the departure from Scyros (T35.01–T35.02).
-- **POV character:** Neoptolemus
-- **Graph route:** `scyros` → [ship, time unstated] → `troy` *(offstage to Neoptolemus: `achaean_camp` → [ship, time unstated] → `scyros`, reported by Odysseus and Diomedes)*
+- **Narrative focus:** Neoptolemus
+- **Graph route:** `scyros` → [ship, time unstated] → `troy` *(may be staged directly, not only through Neoptolemus: `achaean_camp` → [ship, time unstated] → `scyros`, reported by Odysseus and Diomedes)*
 - **Chapter objective:** Neoptolemus wants to know who has come to Scyros and whether he can be what his father was.
 - **Core beats:**
-  1. At Troy (reported to Neoptolemus by Odysseus and Diomedes): Menelaus summons the assembly and proposes sailing home because Aias and Achilles are dead; Diomedes rebukes him; Calchas says he foretold they would lay waste Ilium in the tenth year, and advises sending Diomedes and Odysseus to Scyros to bring Achilles's son; Menelaus promises Neoptolemus his daughter Hermione in marriage with rich dower (T35.01; FT06-01–FT06-03).
+  1. At Troy: Menelaus summons the assembly and proposes sailing home because Aias and Achilles are dead; Diomedes rebukes him; Calchas says he foretold they would lay waste Ilium in the tenth year, and advises sending Diomedes and Odysseus to Scyros to bring Achilles's son; Menelaus promises Neoptolemus his daughter Hermione in marriage with rich dower (T35.01; FT06-01–FT06-03).
   2. On Scyros: Odysseus and Diomedes find Neoptolemus before Lycomedes's palace gate, hurling the dart and driving his chariot; his heart is sad for his slain sire, of whom tidings have already come (FT07-04). Odysseus tells Neoptolemus he is Achilles's son, promises him his father's arms and Hermione with rich dower (FT07-04). Neoptolemus says that if the Achaeans summon him by oracles he will sail at dawn; the gods shall see to his marriage-day (FT07-04).
   3. Inside: Deidameia, grief-wasted, learns the next dawn and pleads with her son to stay; she says no woman's lot is more woeful than a widow's left without a son; Neoptolemus answers that no man is slain beyond his destiny, and that if his weird is to die for his country, let him die after deeds worthy of his sire (FT07-05). Lycomedes warns him of sea perils and the seasons of the storms (the Pleiads, Orion, equal days and nights) but does not stop him (FT07-05).
   4. Neoptolemus leaves Scyros with twenty men chosen by Deidameia as trustiest; Poseidon grants fair voyage (FT07-06). The ship passes the peaks of Ida, Chrysa, Smintheus's shrine, the Sigean strand, Achilles's tomb (which Odysseus does not point out), the isles of Calydnae, Tenedos, and the fane of Eleus and Protesilaus's tomb with its towering elms, whose topmost boughs wither when they see Troy (FT07-06).
@@ -1207,25 +1213,25 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 2,900
 - **Timeline stamp:** Tenth year — arrival day → night (T35.03).
-- **POV character:** Neoptolemus
+- **Narrative focus:** Neoptolemus
 - **Graph route:** `troy` *(Neoptolemus: `scyros` → [ship, time unstated] → `troy`; landing at the Achaean ships, then battle on the plain)*
 - **Chapter objective:** Neoptolemus wants to receive his father's arms and prove himself in battle; he wants to know whether his father's ghost has anything to say to him.
 - **Core beats:**
   1. Arrival at the Achaean ships; the Argives are hard pressed; Diomedes urges arms; Odysseus outfits them; Neoptolemus puts on his father's arms, which lie light on him; Odysseus, Diomedes, Leonteus, and Neoptolemus drive the Trojans from the wall (FT07-07).
   2. Neoptolemus fights from the wall and kills Meges's sons Celtus and Eubius, and many others (FT07-08); Phoenix greets Neoptolemus as Achilles's image; night ends the battle (FT07-08).
-  3. Per LIL-10, the ghost of Achilles appears to Neoptolemus at his arrival; in *Fall of Troy* the appearance is a dream after the sack (FT14-05). Mediated: at night in Achilles's tent, Neoptolemus hears and senses his father's shade; the charge to be first in valour and to bow to elders in counsel uses the words Achilles speaks in FT14-05.
+  3. Per LIL-10, the ghost of Achilles appears to Neoptolemus at his arrival; in *Fall of Troy* the appearance is a dream after the sack (FT14-05). At night in Achilles's tent, the ghost of Achilles appears directly to Neoptolemus; the charge to be first in valour and to bow to elders in counsel uses the words Achilles speaks in FT14-05.
   4. The Achaeans honour Neoptolemus with gifts and a feast; Agamemnon praises him; Neoptolemus goes to Achilles's tent; Briseis is glad and sorrows at the sight of him; all sleep without sentinels (FT07-09).
 - **Chapter turn / outcome:** The son of Achilles has come and stood on the wall; Troy's reinforcements are now matched by Achilles's heir.
 - **Continuity & rule links:** T35.03; LIL-10; FT07-07–FT07-09; C-024; W-005, W-011; `scyros`, `troy`, `achaean_camp`. Under C-015 the arrival precedes Eurypylus's arrival, so the battle here is against Trojans only; Eurypylus is not yet on the field.
 - **Setups / payoffs:** Pays off SP-04 (the arms pass to Achilles's son).
-- **Divine mediation:** The ghost of Achilles is mediated through Neoptolemus's night-watch in his father's tent.
+- **Divine action:** The ghost of Achilles may be staged directly in Neoptolemus's night-watch in his father's tent.
 - **Canon basis / invented:** T35.03; LIL-10; FT07-07–FT07-09. `Invented (Gap)`: Neoptolemus's first night in Achilles's tent, his encounter with the household and with Briseis, and the Achaeans' feast.
 
 #### Chapter 17 — Eurypylus
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — days after Neoptolemus's arrival (T36.01–T36.02).
-- **POV character:** Neoptolemus
+- **Narrative focus:** Neoptolemus
 - **Graph route:** `troy` *(Eurypylus's host comes from the off-map Caicus; no map node)*
 - **Chapter objective:** Neoptolemus wants to prove himself against the new Trojan ally; then he wants to know whether the godlike strength he meets can be beaten.
 - **Core beats:**
@@ -1243,8 +1249,8 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — after the truce → the next dawn (T36.03).
-- **POV character:** Neoptolemus
-- **Graph route:** `troy` *(battle before `troy`; the divine movements of Ares and Athena are offstage and not staged as routes)*
+- **Narrative focus:** Neoptolemus
+- **Graph route:** `troy` *(battle before `troy`; the divine movements of Ares and Athena may be staged directly and need no separate route nodes)*
 - **Chapter objective:** Neoptolemus wants to kill Eurypylus and end the Trojan hope.
 - **Core beats:**
   1. Dawn: Neoptolemus arms in his father's flashing arms; Automedon brings Achilles's immortal horses; the Argives pour out from ships and wall; the Trojans also arm (FT08-01). Neoptolemus kills Melaneus, Alcidamas, Menes, Morys, Polybus, and Hippomedon; Aeneas kills Aristolochus; Diomedes kills Eumaeus; Agamemnon kills Stratus; Meriones kills Chlemus (FT08-02).
@@ -1255,34 +1261,34 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   6. At dawn Antenor prays to Zeus to end the war; Zeus grants Troy's destruction but not the turning back of Achilles's son; Priam's herald Menoetes obtains a truce to burn the dead; the Trojans bury Eurypylus apart before the Dardanian Gate (FT09-01); Neoptolemus goes to Achilles's tomb and weeps there (FT09-02).
 - **Chapter turn / outcome:** Eurypylus is dead and the Achaeans still cannot take Troy by force; Zeus himself veils the city.
 - **Continuity & rule links:** T36.03; LIL-11; FT08-01–FT08-10, FT09-01–FT09-02; C-024; W-001, W-003, W-005, W-006, W-009; `troy`, `achaean_camp`, `mount_ida`, `thrace`, `athens`.
-- **Divine mediation:** Ares's descent, Athena's swoop, and Zeus's thunder and cloud are seen by Neoptolemus as the sudden storm and the cloud that veils Troy; no scene on Olympus.
+- **Divine action:** Ares's descent, Athena's swoop, and Zeus's thunder and cloud may be staged directly, including on Olympus; on the field they appear as the sudden storm and the cloud that veils Troy.
 - **Canon basis / invented:** T36.03; LIL-11; FT08-01–FT08-10, FT09-01–FT09-02. `Invented (Gap)`: Neoptolemus's thoughts at his father's tomb and the staging of the Achaean retreat.
 
 #### Chapter 19 — The Wooden Horse
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — after Eurypylus's burial: the plan → three days of building → the night of entry (T37.01–T37.03).
-- **POV character:** Neoptolemus
-- **Graph route:** `troy` → [ship, time unstated] → `tenedos` *(Neoptolemus enters the Horse at `troy`; the main body sails to `tenedos`; timber brought from `mount_ida`, offstage)*
+- **Narrative focus:** Neoptolemus
+- **Graph route:** `troy` → [ship, time unstated] → `tenedos` *(Neoptolemus enters the Horse at `troy`; the main body sails to `tenedos`; timber brought from `mount_ida`, may be staged directly)*
 - **Chapter objective:** Neoptolemus wants to take Troy face to face; he opposes the stratagem and must decide whether to obey the seer and the thunder.
 - **Core beats:**
   1. Calchas assembles the chiefs and tells his falcon-and-dove omen (the falcon caught the dove when she left her rock cleft) and says they must not try to smite Troy by force but by cunning stratagem (T37.01; FT12-01).
   2. Odysseus proposes that they build a great Horse, hide their mightiest men in it, burn their tents and sail to Tenedos, and leave one brave unknown man to say that the Horse is an offering to Athena for her stolen image; the signal to the fleet would be a torch, and the cry to the ambush "Come forth the Horse!" (FT12-02).
   3. Calchas approves, citing Zeus's thunder and birds to the right. Neoptolemus objects that brave men fight face to face; Odysseus insists that Epeius build the Horse by Athena's teaching; all give ear except Neoptolemus and Philoctetes; Zeus thunders and they grudgingly obey (FT12-03).
   4. At night Athena comes in the shape of a tender maiden and stands over Epeius in his dream, telling him to build a Horse of wood and promising to help; next dawn Epeius tells the Argives; they cut timber on Ida and drag it to the Hellespont; Epeius fashions the feet, belly, back, loins, throat, neck, mane, head, tail, ears, and eyes; "In three days, by Pallas's decree, finished was all"; Epeius prays to Athena and she hears him (FT12-04).
-  5. While Zeus is gone to Ocean, the gods fall to fighting (Ares rushes on Athena, etc.); Zeus returns and thunders; Themis stops them, warning that Zeus would tear up the hills and bury them; they scatter, some to heaven, some to sea, some to earth (T37.02; FT12-05). The gods' quarrel reaches Neoptolemus only as the storm and the thunder; no scene on Olympus.
+  5. While Zeus is gone to Ocean, the gods fall to fighting (Ares rushes on Athena, etc.); Zeus returns and thunders; Themis stops them, warning that Zeus would tear up the hills and bury them; they scatter, some to heaven, some to sea, some to earth (T37.02; FT12-05). The gods' quarrel may be staged directly, including on Olympus; from the field it is the storm and thunder.
   6. Odysseus urges the chiefs to enter the Horse. Sinon volunteers to stay outside as the decoy; Nestor wishes to enter, but Neoptolemus tells him to go to Tenedos (FT12-06). The heroes enter: Neoptolemus first, then Menelaus, Odysseus, Sthenelus, Diomedes, Philoctetes, Menestheus, Anticlus, Thoas, Polypoetes, Aias, Eurypylus, Thrasymedes, Idomeneus, Meriones, Podaleirius, Eurymachus, Teucer, Ialmenus, Thalpius, Antimachus, Leonteus, Eumelus, Euryalus, Amphimachus, Demophoon, Agapenor, Acamas, Meges, and last Epeius, who draws up the ladders and sets himself beside the bolt (FT12-06). The rest set fire to their tents and sail to Tenedos under Nestor and Agamemnon (T37.03; LIL-15; FT12-06).
 - **Chapter turn / outcome:** The ambush is sealed in the Horse and the fleet lies at Tenedos; Troy is left alone with the gift. **Neoptolemus has bowed to the stratagem he despises and entered first.**
 - **Continuity & rule links:** T37.01–T37.03; LIL-12, LIL-15; FT12-01–FT12-06; W-001, W-003, W-006, W-011; `troy`, `tenedos`, `mount_ida`.
 - **Setups / payoffs:** Seeds SP-11 (Neoptolemus's objection; he enters first).
-- **Divine mediation:** Athena's dream to Epeius, Zeus's thunder, and the gods' battle are mediated through Neoptolemus's hearing and the storm; no scene on Olympus.
+- **Divine action:** Athena's dream to Epeius, Zeus's thunder, and the gods' battle may be staged directly, including on Olympus, not only through Neoptolemus's hearing and the storm.
 - **Canon basis / invented:** T37.01–T37.03; LIL-12, LIL-15; FT12-01–FT12-06. `Invented (Gap)`: Neoptolemus's thoughts inside the Horse, his exchange with Nestor, and the sensory detail of the building.
 
 #### Chapter 20 — The Spy and the Image
 
 - **Target words:** 2,900
 - **Timeline stamp:** Tenth year — the night after the fleet sails to Tenedos (T38.01, T39.01).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `troy` *(Odysseus's movement within `troy` and back to the fleet at `tenedos`; Diomedes with him; not Cassandra's movement)*
 - **Chapter objective:** Cassandra wants to keep the city from its last folly and to understand the presence of the beggar in the streets.
 - **Core beats:**
@@ -1299,7 +1305,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,100
 - **Timeline stamp:** Tenth year — dawn → midnight (T40.01, T41.01).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `troy` *(Aeneas's followers: `troy` → [foot, time unstated] → `mount_ida`)*
 - **Chapter objective:** Cassandra wants, one last time, to make the Trojans see the truth and to burn the Horse.
 - **Core beats:**
@@ -1320,7 +1326,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,100
 - **Timeline stamp:** Tenth year — midnight → the sack begins (T42.01).
-- **POV character:** Neoptolemus
+- **Narrative focus:** Neoptolemus
 - **Graph route:** `troy` *(the fleet: `tenedos` → [ship, time unstated] → `troy`)*
 - **Chapter objective:** Neoptolemus wants to get out of the Horse, take Troy, and prove himself the son of Achilles.
 - **Core beats:**
@@ -1332,13 +1338,13 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** The ambush is loosed; Troy burns; Neoptolemus is inside Priam's house. **Plot Point 2.**
 - **Continuity & rule links:** T42.01; SAC-04; LIL-22; FT13-01–FT13-04; W-010, W-011.
 - **Canon basis / invented:** T42.01; LIL-22; SAC-04; FT13-01–FT13-04. `Invented (Gap)`: Neoptolemus's experience inside the Horse and in the first minutes of the sack; the sequence of the first fires as he sees them.
-- **POV mediation:** Sinon's signal is seen from the Horse; the wider killing in the city (beat 4) is not staged outside Neoptolemus's perception—he knows it through the fires and the uproar and meets it as he goes, while his own kills (beat 5) are staged directly.
+- **Staging note:** Under omniscient narration, Sinon's signal, the wider killing in the city (beat 4), and Neoptolemus's own kills (beat 5) may all be staged directly, whether from the Horse, the streets, or another vantage.
 
 #### Chapter 23 — The Altar of the Hearth
 
 - **Target words:** 2,900
 - **Timeline stamp:** Tenth year — same night (T43.01).
-- **POV character:** Neoptolemus
+- **Narrative focus:** Neoptolemus
 - **Graph route:** `troy`
 - **Chapter objective:** Neoptolemus wants to finish the royal house and to take his father's vengeance on the sons of Priam.
 - **Core beats:**
@@ -1354,27 +1360,27 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — same night (T44.01, T45.01, T46.01).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `troy`
 - **Chapter objective:** Cassandra wants to reach Athena's shrine and to keep some hold on the city; when she is seized, she wants to bear witness to what is done.
 - **Core beats:**
   1. Cassandra at Athena's temple; the fires; the Trojans fleeing or armed; she hears that Priam is dead.
-  2. Aias son of Oileus drags Cassandra away by force and tears away with her the image of Athena; the image and the temple floor quake; Aias does not forbear (SAC-07; FT13-10). The Greeks are enraged and would stone Aias; he escapes by taking refuge at Athena's altar (SAC-07).
+  2. Aias son of Oileus drags Cassandra away from Athena's altar by force and sexually assaults her; he tears away with her the image of Athena, and the image and the temple floor quake; Aias does not forbear (SAC-07; FT13-10: Cassandra was "outraged by Oileus's son in her fane"). The assault is rendered directly and unflinchingly, not offstage or as aftermath. The Greeks are enraged and would stone Aias; he escapes by taking refuge at Athena's altar (SAC-07).
   3. Elsewhere in the palace: Menelaus kills Deiphobus in Helen's bower and finds Helen; Aphrodite turns his sword aside; Agamemnon restrains him, saying Helen's fault was less than the man who broke guest-friendship and the oath; Menelaus leads Helen toward the ships (T44.01; SAC-06; FT13-09; LIL-24). Cassandra sees Helen led out.
   4. Night-battle casualties around the city (T46.01; LIL-23): Meges is wounded in the arm by Admetus son of Augeias; Lycomedes is wounded in the wrist by Agenor; Astynous is struck by Neoptolemus with a sword; Helicaon is wounded, recognized by Odysseus, and led alive out of the fight; Eion is killed by Neoptolemus; Admetus is killed by Philoctetes; Axion son of Priam is slain by Eurypylus son of Euaemon; Agenor is butchered by Neoptolemus.
   5. Cassandra is taken by the Greeks as a captive; she is told she is Agamemnon's prize; she is led through the burning city toward the ships.
-- **Chapter turn / outcome:** The image of Athena has been torn away, and the Greeks who won by her aid have earned her wrath (TW-08–TW-10; SAC-12); Cassandra is a captive.
+- **Chapter turn / outcome:** The image of Athena has been torn away, and the Greeks who won by her aid have earned her wrath (TW-08–TW-10; SAC-12); Cassandra has been assaulted and is a captive.
 - **Continuity & rule links:** T44.01, T45.01, T46.01; SAC-06, SAC-07, SAC-12; LIL-23, LIL-24; FT13-09–FT13-10; TW-08–TW-10; W-010.
 - **Setups / payoffs:** Seeds SP-14 (Athena's storm, Book 3).
-- **Divine mediation:** Athena's quaking of the image and the temple floor (FT13-10; SAC-07) is perceived by Cassandra as the trembling of the statue and the floor.
+- **Divine action:** Athena's quaking of her image and the temple floor (FT13-10; SAC-07) may be staged directly, not only perceived by Cassandra as the trembling of the statue and the floor.
 - **Canon basis / invented:** T44.01, T45.01, T46.01; SAC-06, SAC-07; LIL-23, LIL-24; FT13-09–FT13-10. `Invented (Gap)`: Cassandra's movements, her thoughts, and the sequence of what she sees and hears in the burning city.
-- **POV mediation:** The killing of Deiphobus in Helen's bower (beat 3) and the night-battle casualty list (beat 4) are outside Cassandra's direct sight; she perceives the palace's uproar as Helen is led out and learns the rest by report.
+- **Staging note:** Under omniscient narration, the killing of Deiphobus in Helen's bower (beat 3), the night-battle casualties (beat 4), and Cassandra's seizure at the altar (beat 2) may all be staged directly, from any location.
 
 #### Chapter 25 — The Burning of Ilium
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — dawn after the sack (T48.01–T48.05).
-- **POV character:** Neoptolemus
+- **Narrative focus:** Neoptolemus
 - **Graph route:** `troy` *(Aeneas is put aboard Neoptolemus's ships; Aethra is taken to the ships; no map node change)*
 - **Chapter objective:** Neoptolemus wants to secure his prize and to understand what the victory has made of the city.
 - **Core beats:**
@@ -1385,14 +1391,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
   5. Troy burns; the fireglow is seen from Ida's mountain-crests, sea-girt Tenedos, and Thracian Samos; the Argives finish the sack (T48.05; FT13-10). The camp feasts and sings of Sinon (FT14-03).
 - **Chapter turn / outcome:** Troy is burning; the victors feast; Neoptolemus has Aeneas as a prize and has not yet slept when his father comes.
 - **Continuity & rule links:** T48.01–T48.05; LIL-25, LIL-26; SAC-11; FT13-06, FT13-10–FT13-11, FT14-03; C-020; Q-002; W-010.
-- **Divine mediation:** The fireglow seen by distant peoples and the gods' silence are rendered through what Neoptolemus sees and hears; no scene on Olympus.
+- **Divine action:** The fireglow seen by distant peoples and the gods' silence may be staged directly, including on Olympus; they are not restricted to what Neoptolemus sees and hears.
 - **Canon basis / invented:** T48.01–T48.05; LIL-25, LIL-26; SAC-11; FT13-06, FT13-10–FT13-11, FT14-03. `Invented (Gap)`: Neoptolemus's thoughts as he looks over the burning city and the staging of Aeneas's removal to the ships.
 
 #### Chapter 26 — Polyxena
 
 - **Target words:** 3,100
 - **Timeline stamp:** Tenth year — night after the sack → dawn (T49.01, T49.02).
-- **POV character:** Neoptolemus
+- **Narrative focus:** Neoptolemus
 - **Graph route:** `troy`
 - **Chapter objective:** Neoptolemus wants to rest with his prize, and then to obey the ghost of his father.
 - **Core beats:**
@@ -1405,14 +1411,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** Neoptolemus has killed a girl at his father's tomb to buy the fleet's wind; the sea calms; the price is paid.
 - **Continuity & rule links:** T49.01, T49.02; SAC-08; FT14-03–FT14-07; HE-16, HE-21–HE-22; C-028, C-031; W-010, W-011.
 - **Setups / payoffs:** Pays off SP-13 (the golden urn and the ghost); seeds the moral burden Neoptolemus carries into Book 3.
-- **Divine mediation:** Achilles's ghost appears to sleeping Neoptolemus; the storm and its calming are perceived by the host as the wind's rise and fall.
+- **Divine action:** Achilles's ghost appears directly to sleeping Neoptolemus; the storm and its calming may be staged directly and are experienced by the host as the wind's rise and fall.
 - **Canon basis / invented:** T49.01, T49.02; SAC-08; FT14-03–FT14-07; C-028, C-031. `Invented (Gap)`: Neoptolemus's thoughts as he goes to the tomb, the reconciliation of Menelaus and Helen as Neoptolemus learns of it, and the physical staging of the sacrifice.
 
 #### Chapter 27 — The Captives
 
 - **Target words:** 2,900
 - **Timeline stamp:** Tenth year — after Polyxena's burial → the fleet leaves Troy (T47.01, T48.06).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `troy` → [ship, time unstated] → `thrace` *(captives to the ships at `troy`; the fleet crosses to the Thracian Chersonesus, HE-06)*
 - **Chapter objective:** Hecuba wants to bury her dead and keep her last grandson; when he is killed, she wants at least to bury him and to know what becomes of the women of Troy.
 - **Core beats:**
@@ -1430,7 +1436,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — three dawns after leaving Troy (HE-06).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `thrace`
 - **Chapter objective:** Hecuba wants to bury Polydore and to see his murderer pay; when Agamemnon hesitates, she wants to find a way to do it herself.
 - **Core beats:**
@@ -1443,14 +1449,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** Hecuba has taken justice into her own hands and blinded the murderer of her son; the Achaeans gather at his shrieks.
 - **Continuity & rule links:** T48.06, T49.03; HE-02–HE-10, HE-25–HE-39; C-030, C-032, C-046 (Hecuba is daughter of Dymas, not Cisseus); Q-017, Q-019; `thrace`, `troy`.
 - **Setups / payoffs:** Pays off SP-02 (the treasure of the house becomes a lure) and SP-05 (the Trojan women's hands).
-- **Divine mediation:** Hecuba's dream of the wolf, the hind, and Achilles's spectre (HE-08) is rendered through her own sleep and senses; Polydore's death is discovered through his corpse (HE-25), not through a staged ghost. No scene on Olympus.
+- **Divine action:** Hecuba's dream of the wolf, the hind, and Achilles's spectre (HE-08) may be staged directly as well as through her sleep and senses; Polydore's death is discovered through his corpse (HE-25), not through a staged ghost. The gods and Olympus may be staged directly.
 - **Canon basis / invented:** T48.06, T49.03; HE-02–HE-10, HE-25–HE-39. `Invented (Gap)`: the staging of Hecuba's dream, her exchanges with Odysseus's household and with the captive women, and the crossing to Thrace.
 
 #### Chapter 29 — The Hound and the Stone
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — same day (HE-37–HE-45; T49.03).
-- **POV character:** Hecuba
+- **Narrative focus:** Hecuba
 - **Graph route:** `thrace` *(the stone: `thrace` → [ship, time unstated] → the far side of the Hellespont, FT14-08)*
 - **Chapter objective:** Hecuba wants Agamemnon to judge Polymestor justly and to bury her children; she does not know what the gods have left for her.
 - **Core beats:**
@@ -1462,14 +1468,14 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** The queen who lived by the law of guest-friendship has taken vengeance and become stone; the Achaeans prepare to sail.
 - **Continuity & rule links:** T49.03; HE-37–HE-45; FT14-08; C-030, C-032; Book 3 T58.01–T58.03 (Agamemnon's murder).
 - **Setups / payoffs:** Seeds SP-15 (Polymestor's prophecy → Book 3); demonstrates the canonical transformation (SP-14's moral consequence continues in Book 3).
-- **Divine mediation:** The transformation into a hound and then stone is rendered through Hecuba's own diminishing senses; the Achaeans' awe is shown through what she sees as she changes.
+- **Divine action:** The transformation into a hound and then stone may be staged directly as well as through Hecuba's own diminishing senses; the Achaeans' awe may be shown externally or through what she sees as she changes.
 - **Canon basis / invented:** T49.03; HE-37–HE-45; FT14-08; C-030. `Invented (Gap)`: Hecuba's inner experience of the transformation, the exact placing of Polymestor's judgment, and the Achaeans' reactions.
 
 #### Chapter 30 — The Bride of the Spear
 
 - **Target words:** 3,000
 - **Timeline stamp:** Tenth year — the days after the transformation; the fleet makes ready to sail (T50.01 boundary; Book 3 begins with the sailing).
-- **POV character:** Cassandra
+- **Narrative focus:** Cassandra
 - **Graph route:** `thrace` *(the fleet at the Thracian anchorage; departure is Book 3)*
 - **Chapter objective:** Cassandra wants to take leave of her city and her mother's house and to go to Agamemnon's ship with her eyes open.
 - **Core beats:**
@@ -1481,7 +1487,7 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 - **Chapter turn / outcome:** Troy is fallen, the captives are allotted, and the victors prepare to sail with a prophetess aboard who knows what waits at Mycenae; the Returns begin.
 - **Continuity & rule links:** T49.03, T50.01 (boundary); FT14-08–FT14-09; HE-45; TW-19, TW-21, TW-24–TW-26, TW-46, TW-51; AG01-18–AG01-23; W-003.
 - **Setups / payoffs:** Seeds Book 3 (Agamemnon's return and murder; the storm at Caphereus).
-- **Divine mediation:** Apollo's wreaths and Cassandra's prophetic trance are rendered through her own perception; no scene on Olympus.
+- **Divine action:** Apollo's wreaths and Cassandra's prophetic trance may be staged directly, including on Olympus, not only through her own perception.
 - **Canon basis / invented:** T49.03, T50.01 (boundary); FT14-08–FT14-09; HE-45; TW-19, TW-21, TW-24–TW-26. `Invented (Gap)`: the final scene at the anchorage, Cassandra's leave-taking, and her last look at the shore.
 
 ### Route, timeline, and continuity audit
@@ -1494,20 +1500,20 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 
 | Chapters | Route | Edge(s) on the graph | Mode / time |
 | :--- | :--- | :--- | :--- |
-| Ch. 4 (offstage to Cassandra) | `troy` → `lesbos` → `troy` | `troy -> lesbos`, `lesbos -> troy` (AET-04) | ship / unstated |
-| Ch. 9 (offstage to Hecuba) | `troy` → `white_island`; `troy` → `lycia` | `troy -> white_island` (divine, AET-09); `troy -> lycia` (divine, FT04-01) | divine / unstated |
-| Ch. 13 (offstage to Cassandra) | `achaean_camp` → `lemnos` → `troy` | `achaean_camp -> lemnos`, `lemnos -> troy` (LIL-07; FT09-06–FT09-07) | ship / unstated |
-| Ch. 15 | `achaean_camp` → `scyros` (offstage, the envoys), then `scyros` → `troy` (Neoptolemus) | `achaean_camp -> scyros`, `scyros -> troy` (LIL-10; FT07-04–FT07-06) | ship / unstated |
-| Ch. 18 (offstage divine) | Ares to `thrace`; Athena to `athens` | No route node for a god's withdrawal is staged; the divine departure is perceived only as the storm and the thunder (FT08-07) | divine / unstated |
+| Ch. 4 (may be staged directly) | `troy` → `lesbos` → `troy` | `troy -> lesbos`, `lesbos -> troy` (AET-04) | ship / unstated |
+| Ch. 9 (may be staged directly) | `troy` → `white_island`; `troy` → `lycia` | `troy -> white_island` (divine, AET-09); `troy -> lycia` (divine, FT04-01) | divine / unstated |
+| Ch. 13 (may be staged directly) | `achaean_camp` → `lemnos` → `troy` | `achaean_camp -> lemnos`, `lemnos -> troy` (LIL-07; FT09-06–FT09-07) | ship / unstated |
+| Ch. 15 | `achaean_camp` → `scyros` (the envoys; may be staged directly), then `scyros` → `troy` (Neoptolemus) | `achaean_camp -> scyros`, `scyros -> troy` (LIL-10; FT07-04–FT07-06) | ship / unstated |
+| Ch. 18 (divine; may be staged directly) | Ares to `thrace`; Athena to `athens` | No route node for a god's withdrawal is required; the divine departure may be staged directly or shown as the storm and the thunder (FT08-07) | divine / unstated |
 | Ch. 19 | `troy` → `tenedos` (the main body); the 30 heroes remain in the Horse at `troy` | `troy -> tenedos` (LIL-15; FT12-06) | ship / unstated |
-| Ch. 21 (offstage) | Aeneas's followers: `troy` → `mount_ida` | `troy -> mount_ida` (SAC-03) | foot / unstated |
+| Ch. 21 (may be staged directly) | Aeneas's followers: `troy` → `mount_ida` | `troy -> mount_ida` (SAC-03) | foot / unstated |
 | Ch. 22 | The fleet: `tenedos` → `troy` | `tenedos -> troy` (SAC-04; FT13-01) | ship / unstated |
 | Ch. 27 | Captives to the ships at `troy`; the fleet: `troy` → `thrace` | `troy -> achaean_camp` (captives to the ships); `troy -> thrace` (HE-06; FT14-08–FT14-09) | ship / unstated |
-| Ch. 29 (offstage) | The stone of Hecuba carried across the Hellespont | `thrace -> troy` (FT14-08; the far side of the Hellespont) | ship / unstated |
+| Ch. 29 (may be staged directly) | The stone of Hecuba carried across the Hellespont | `thrace -> troy` (FT14-08; the far side of the Hellespont) | ship / unstated |
 
 - **Single-node chapters:** Ch. 1–3, 5–8, 10–12, 14, 16–17, 20, and 23–26 are staged at `troy`; Ch. 28–30 are staged at `thrace`; no movement between nodes is staged in them.
 - **Stated durations:** every edge used is `time="unstated"`. The stated durations in the Book 2 span are the tenth year of the war (FT06-02; FT08-09), the three days of building the Horse (FT12-04), the two-day burial truce (FT07-03), the seventeen days of mourning before Achilles's pyre (OD24-02), and the three dawns at the Thracian Chersonesus (HE-06). No travel duration is invented.
-- **Offstage / non-POV movements** (cited but not part of the POV's own route): Achilles `troy -> lesbos -> troy` (Ch. 4); Odysseus and Diomedes `achaean_camp -> lemnos -> troy` (Ch. 13); Odysseus and Diomedes `achaean_camp -> scyros` and Neoptolemus `scyros -> troy` (Ch. 15–16); Thetis `troy -> white_island` and Apollo `troy -> lycia` (Ch. 9); Aeneas's followers `troy -> mount_ida` (Ch. 21); the main body `troy -> tenedos` (Ch. 19) and `tenedos -> troy` (Ch. 22); the fleet `troy -> thrace` (Ch. 27); the stone across the Hellespont (Ch. 29). Each is on an existing DOT edge or explicitly noted as a divine withdrawal with no route node.
+- **Additional cited movements** (not the chapter's main route; may be staged directly under omniscient narration): Achilles `troy -> lesbos -> troy` (Ch. 4); Odysseus and Diomedes `achaean_camp -> lemnos -> troy` (Ch. 13); Odysseus and Diomedes `achaean_camp -> scyros` and Neoptolemus `scyros -> troy` (Ch. 15–16); Thetis `troy -> white_island` and Apollo `troy -> lycia` (Ch. 9); Aeneas's followers `troy -> mount_ida` (Ch. 21); the main body `troy -> tenedos` (Ch. 19) and `tenedos -> troy` (Ch. 22); the fleet `troy -> thrace` (Ch. 27); the stone across the Hellespont (Ch. 29). Each is on an existing DOT edge or explicitly noted as a divine withdrawal with no route node.
 - **No superseded or invented route is used.** The dashed `sparta -> troy` edge (C-004) is not used. No travel duration is stated that the source does not state.
 
 #### 2. Timeline coverage (T24.01–T49.03)
@@ -1545,28 +1551,28 @@ The sources give no absolute dates, and almost no day counts. The stated time-ma
 | T48.06, T49.03 (HE-02–HE-39) | 28–29 | Polydore's corpse found; Polymestor's sons killed and he is blinded; Agamemnon judges him; Polymestor foretells; Hecuba turned to hound and then stone; the stone carried across the Hellespont |
 | T49.03 → T50.01 boundary | 30 | The fleet loads spoil and captives and makes ready to sail; Book 3 begins with the sailing |
 
-#### 3. Word budget and POV audit
+#### 3. Word budget and narrative focus audit
 
 - **Chapter word targets:** 30 chapters, sum **90,000**; minimum 2,900, maximum 3,100, average 3,000 (charter range 2,700–3,300).
 - **Act budgets:** Act I (ch. 1–9) **27,000**; Act II (ch. 10–21) **36,000**; Act III (ch. 22–30) **27,000**.
-- **POV counts:** Hecuba **10**; Cassandra **11**; Neoptolemus **9**. No non-anchor POV; one POV per chapter; no mid-chapter POV switch.
+- **Narrative focus counts:** Hecuba **10**; Cassandra **11**; Neoptolemus **9**. These are bookkeeping labels for the chapter cards, not exclusive POV assignments; every chapter uses third-person omniscient narration with unrestricted access to characters, places, and divine scenes.
 - **Consecutive runs** (charter permits consecutive chapters when the causal thread requires): Cassandra 12–13; Neoptolemus 15–19; Cassandra 20–21; Neoptolemus 22–23; Neoptolemus 25–26; Hecuba 27–29.
-- **Overview/card agreement:** the 30 rows of the Chapter Overview table match the 30 cards in POV, target words, and turn (checked by script: 30/30).
+- **Overview/card agreement:** the 30 rows of the Chapter Overview table match the 30 cards in narrative focus, target words, and turn (checked by script: 30/30).
 
 #### 4. Continuity guardrails for drafting
 
 - **Scope:** Book 2 uses the *Aethiopis*, *Little Iliad*, and *Sack of Ilium* fragments (Tier 1); *Fall of Troy* (Tier 2); Sophocles's *Ajax* and *Philoctetes*, Euripides's *Trojan Women* and *Hecuba* (Tier 3 accepted expansions). The *Aeneid* and Seneca's *Daughters of Troy* are reference only and never supply plot events. No Book 3 event is staged: Agamemnon's murder is foretold only (HE-44), and the storm at Caphereus is foreshadowed only (TW-08–TW-10; SAC-12).
-- **Divine mediation:** every divine action reaches the page through the chapter POV's perception, omen, ritual, or prophecy (charter; W-001). Examples: Athena's dream to Penthesileia is told by her (Ch. 1); Ares's aborted descent is heard as thunder (Ch. 3); Eos's taking of Memnon is seen by Cassandra (Ch. 6); Thetis and the Muses are seen in Cassandra's sight (Ch. 8); Athena's madness of Aias is reported and seen in Cassandra's sight (Ch. 12); Athena's dream to Epeius and Zeus's thunder are heard by Neoptolemus (Ch. 19); Ares and Athena's divine duel is seen as the storm and the thunder (Ch. 18); Athena's quaking of her image is felt by Cassandra (Ch. 24); Achilles's ghost appears to sleeping Neoptolemus (Ch. 16, 26); Hecuba's transformation is rendered through her own senses (Ch. 29). No chapter enters Olympus as a scene.
+- **Divine action:** Divine scenes may be staged directly, including on Olympus; no chapter is restricted to mortal perception (charter amended 2027-01-01; W-001). Examples: Athena's deceitful dream to Penthesileia; Ares's aborted descent and Zeus's thunder; Eos taking Memnon; Thetis and the Muses mourning Achilles; Athena driving Aias mad; the Achaean camp, the games, and the gods' involvement staged directly; Ares and Athena fighting on Ida (FT08-05–FT08-07); Athena's dream to Epeius and the gods' battle (FT12-05); Athena quaking her image; Achilles's ghost appearing to Neoptolemus; Hecuba's transformation into hound then stone.
 - **Live rulings to respect:** C-001 (Odysseus kills Astyanax, who is hurled from the city wall; Neoptolemus takes Andromache); C-002 (Neoptolemus kills Priam at the altar of Zeus Herceius); C-013 (Achilles killed by Paris and Apollo; Apollo's ankle wound allowed); C-014 (Aias buried simply in a coffin because of the king's anger); C-015 (Tier 1 order: Helenus → Philoctetes → Machaon heals → Philoctetes kills Alexandrus → Deiphobus marries Helen → Odysseus brings Neoptolemus → Eurypylus arrives → Neoptolemus kills Eurypylus; Machaon is the healer); C-016 (Philoctetes kills Alexandrus in single combat; Menelaus outrages the body; Trojans recover and bury it); C-017 (two serpents destroy Laocoon and one of his two sons; Aeneas's followers withdraw to Ida); C-018 (Eos obtains immortality for Memnon; the Aesopus burial is Tier 2 texture); C-019 (Thetis takes Achilles from the pyre to the White Island; the Hellespont barrow is a memorial; the Euxine island is the White Island); C-020 / Q-002 (Aeneas is Neoptolemus's prize; the Tiber escape is not canon); C-021 (Hector killed Protesilaus, not Cycnus); C-022 (*Iliad* VII gift exchange: Aias gave Hector the sword, Hector gave Aias the girdle); C-023 (Aias's wound is through the throat, per FT05-07); C-024 (Tier 1 order and Diomedes as bringer of Philoctetes; Q-015 keeps Odysseus and Diomedes on the Scyros mission); C-025 (Machaon heals Philoctetes); C-026 (Tenedos snakebite); C-027 (Thersites is already dead at Philoctetes's dramatic date); C-028 (Polyxena is sacrificed after the city is burned); C-029 (Tier 1 order after the burning: Polyxena → Astyanax → Andromache → spoils); C-030 (Hecuba turned to hound then stone, the stone carried across the Hellespont); C-031 (Antenor buries Polyxena at Troy); C-032 (Hecuba's captor is Odysseus; the Thracian anchorage and the Polymestor episode are Tier 3 expansion); C-046 (Hecuba's father is Dymas, not Cisseus); Q-003 (the true Palladium stays hidden; the Achaeans take a copy); Q-012 (Eurysaces is heir of Aias's shield; the rest of his arms are brought for burial); Q-016 (Menelaus's condemnation of Helen in *Trojan Women* is not followed on stage; FT14-04's reconciliation is canon); Q-017 (Trojan Women and Hecuba are competing dramatic versions); Q-018 (Aegisthus and Clytemnestra kill Agamemnon; Cassandra's words are prophecy and bridal imagery); Q-019 (Polydore, son of Hecuba, is distinct from the *Iliad*'s Polydorus son of Laothoë, IL20-06).
 - **Future-book guard:** Book 2 ends when the fleet is ready to sail. The quarrel between Agamemnon and Menelaus (T51), the sailing (T50.01), and the storm at Caphereus (T50.02–T50.05, including the destruction of the Achaean wall, the payoff of Book 1 SP-08) belong to Book 3.
-- **Forbidden material:** no *Aeneid*-only events (Aeneas's escape with Anchises, the Tiber prophecy) or Seneca's Roman additions; no Oenone's pyre as canon; no blind, surviving Laocoon; no Neoptolemus as Astyanax's killer; no modern idiom, psychology jargon, or modern medicine; no omniscient god POV; no softening of fixed deaths (Penthesileia, Memnon, Achilles, Priam, Polyxena, Astyanax).
+- **Forbidden material:** no *Aeneid*-only events (Aeneas's escape with Anchises, the Tiber prophecy) or Seneca's Roman additions; no Oenone's pyre as canon; no blind, surviving Laocoon; no Neoptolemus as Astyanax's killer; no modern idiom, psychology jargon, or modern medicine; no softening of fixed deaths (Penthesileia, Memnon, Achilles, Priam, Polyxena, Astyanax). Content follows the charter's source-matched level: hard-R graphic violence, non-explicit consensual sex, and direct non-eroticized sexual violence.
 
 #### 5. Outline Gate Checklist (Book 2)
 
 - [x] Total words, chapter count, and act budget add up and fit the genre. (90,000 words; 30 chapters; 27,000 / 36,000 / 27,000; 2,900–3,100 per chapter.)
 - [x] Causal spine names protagonist, want, need, opposition, stakes, clock, and dramatic question. (See Spine.)
 - [x] Each act has its job and its turning point. (Act I ends with Achilles dead and buried, Ch. 6–9; Act II turns on Neoptolemus's arrival and Eurypylus's death, Ch. 16–18, and bottoms at the Horse dragged in, Ch. 21; Act III turns on the sack and the outrage on Cassandra, Ch. 22–24, and resolves through Polyxena, Astyanax, and Hecuba, Ch. 26–29.)
-- [x] Every chapter card has POV, timeline, graph route, objective, beats, turn, and continuity links.
+- [x] Every chapter card has a narrative focus, timeline, graph route, objective, beats, turn, and continuity links.
 - [x] Every route traces on the story map; access, cost, limits, and travel time check out.
 - [x] Every subplot intersects the main plot and resolves.
 - [x] Each major character has a four-beat arc.
@@ -1588,14 +1594,14 @@ Book 3 — *The Returns* — follows below under its own heading, using this tem
 - **Chapter count:** 30 (chapters 1–30)
 - **Word targets:** average 3,000; range 2,900–3,100 (charter range 2,700–3,300)
 - **Act budgets:** Act I (ch. 1–9) 27,000 / Act II (ch. 10–21) 36,000 / Act III (ch. 22–30) 27,000
-- **POV plan:** rotating third-person limited, past tense, one POV per chapter, anchor POVs only (charter):
-  - **Odysseus** (15 chapters): 1, 2, 4, 5, 6, 7, 8, 9, 19, 21, 22, 24, 25, 27, 28
-  - **Penelope** (8 chapters): 3, 10, 18, 20, 23, 26, 29, 30
-  - **Orestes** (7 chapters): 11, 12, 13, 14, 15, 16, 17
+- **Narrative plan:** third-person omniscient, past tense; no POV rotation and no one-observer-per-chapter rule (charter amended 2027-01-01). Each chapter may move freely among characters, places, and divine scenes. Principal through-lines for bookkeeping only (not exclusive POVs):
+  - **Odysseus** (chapter focus in 15): 1, 2, 4, 5, 6, 7, 8, 9, 19, 21, 22, 24, 25, 27, 28
+  - **Penelope** (chapter focus in 8): 3, 10, 18, 20, 23, 26, 29, 30
+  - **Orestes** (chapter focus in 7): 11, 12, 13, 14, 15, 16, 17
 - **Thematic question (trilogy):** Can a person break the cycle of vengeance and war without betraying the dead—or does justice always demand another blood price?
 - **Book 3 dramatic question:** After ten years of war, can the survivors come home without bringing the war with them—and can a house be restored without another death?
 - **Ending contract:** Orestes is judged; Odysseus restores his house; Telegonus's arrival closes the cycle with a hard-won, costly peace for the next generation. (Charter, Book 3 ending turn.)
-- **Chronology rule:** strict in-world chronological order. The Mycenae/Argos strand (Agamemnon's return and murder; Orestes's eighth-year vengeance, trial, and Taurian voyage) is interleaved with the Ithaca/Phaeacia strand (Odysseus's ten-year return) by the synchronisms stated in the Story Bible: Agamemnon's murder in year 10 after departure; Orestes's vengeance in year 18 (the eighth year after the murder) while Odysseus is on Ogygia; Menelaus's return on the same day as the killings; the *Odyssey* frame in year 20; and the *Telegony* after. No whole-play block is presented out of order, and no flashback chapter is used; earlier events enter only as brief POV memory or report.
+- **Chronology rule:** strict in-world chronological order. The Mycenae/Argos strand (Agamemnon's return and murder; Orestes's eighth-year vengeance, trial, and Taurian voyage) is interleaved with the Ithaca/Phaeacia strand (Odysseus's ten-year return) by the synchronisms stated in the Story Bible: Agamemnon's murder in year 10 after departure; Orestes's vengeance in year 18 (the eighth year after the murder) while Odysseus is on Ogygia; Menelaus's return on the same day as the killings; the *Odyssey* frame in year 20; and the *Telegony* after. No whole-play block is presented out of order, and no flashback chapter is used; earlier events enter only as brief character memory or report.
 
 ### Chronology model (relative time)
 
@@ -1603,7 +1609,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 
 | Phase | Relative time | Canon events | Chapters |
 | :--- | :--- | :--- | :---: |
-| The Returns and the storm | Year 10 after departure (immediately after Troy's fall; Book 2 ends at the Thracian anchorage) | T51, T50.01, T55, T50.02–T50.05; T52–T54; T57; T58.01–T58.04 (reported); T60.01–T60.02 | 1–4, 8 |
+| The Returns and the storm | Year 10 after departure (immediately after Troy's fall; Book 2 ends at the Thracian anchorage) | T51, T50.01, T55, T50.02–T50.05; T52–T54; T57; T58.01–T58.04 (may be staged directly or told by Agamemnon's ghost); T60.01–T60.02 | 1–4, 8 |
 | The wanderings | Years 10–20 after departure (stated durations: one month at Aeolus, one year with Circe, one month at Thrinacia, seven years with Calypso) | T60.03–T60.08 | 5–9 |
 | The web and the House of Atreus | Before year 20 (the web: three years and close on four); year 18 after departure (the eighth year after Agamemnon's murder) | T58.05–T58.14; T59 | 10–17 |
 | The twentieth year | Year 20 after departure (Odysseus's release from Ogygia; Telemachus's voyage; Ithaca) | T60.10, T60.09, T60.11–T60.20 | 18–26 |
@@ -1632,7 +1638,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 | **A — The return of Odysseus (main plot)** | Can Odysseus get home and restore his house? | Poseidon, the sea, his own men's folly, Calypso, the suitors, Penelope's caution, Telegonus's ignorance | Storm at Caphereus (1–2); the wanderings (4–9); Ogygia and Scheria (19–21); the beggar and the bow (22–24); the killing (24–25); the bed (26); Thesprotis (27–28); Telegonus (29) | Drives the sea chapters and the Ithaca chapters; his refusal of immortality in Ch. 19 is paid in Ch. 30 | Odysseus restores his house, rules again, is killed unwittingly by Telegonus, and is buried on Aeaea; his family is made immortal |
 | **B — Penelope and the house of Ithaca** | Can Penelope keep the house and know the truth without destroying it? | The suitors and their families, time, her own fear of deception, the web's exposure | Web begun (10); web revealed (18); ambush (20); beggar and dream (23); bow contest (23–24); bed test (26); Thesprotian years (27–28); Odysseus's death (29); Circe's island (30) | Her choice to set the bow contest makes the slaughter possible; her bed test completes the return | She recognizes Odysseus, loses him to Telegonus, receives immortality, and marries Telegonus |
 | **C — Orestes and the House of Atreus** | Can Orestes avenge his father and be free of the blood guilt? | Clytemnestra and Aegisthus; the Furies; the gods' divided judgment; his own pity | Tomb and Electra (11); false death (12); killings (13); Furies and Delphi (14); Athenian trial (15); rejected verdict and second oracle (16); Tauris and image (17) | Agamemnon's ghost in Ch. 8 reports the murder; Orestes's trial runs while Odysseus is on Ogygia; Orestes returns to Mycenae before the year-20 Ithaca frame | Judged and acquitted at Athens; settled by Athena's court; recovers Iphigeneia and the image at Tauris; returns to his father's house |
-| **D — Divine justice and the gods' will** | Do the gods requite sacrilege, and can their anger be satisfied? | Athena's anger at Aias's sacrilege; Poseidon's anger at Odysseus; Ares in Thesprotis; Apollo's oracle | Storm at Caphereus (1–2); Poseidon's curse (5); Teiresias's prophecy (8); Apollo purifies Orestes (14); Athena's court and Furies' sanctuary (15); Athena stops Thoas (17); Calypso/Apollo/Athena (19–21); Athena's Ithacan covenant (26); Thesprotian war (28); Circe's immortality (30) | Every divine act reaches the page through a POV's perception, omen, ritual, or report | The gods are not one will: Athena and Apollo make courts and covenants, Poseidon's anger persists, Ares routs, Athena and Apollo separate them; the cycle ends with peace and an unpaid sea |
+| **D — Divine justice and the gods' will** | Do the gods requite sacrilege, and can their anger be satisfied? | Athena's anger at Aias's sacrilege; Poseidon's anger at Odysseus; Ares in Thesprotis; Apollo's oracle | Storm at Caphereus (1–2); Poseidon's curse (5); Teiresias's prophecy (8); Apollo purifies Orestes (14); Athena's court and Furies' sanctuary (15); Athena stops Thoas (17); Calypso/Apollo/Athena (19–21); Athena's Ithacan covenant (26); Thesprotian war (28); Circe's immortality (30) | Every divine act may be staged directly, including on Olympus, or through a mortal's perception, omen, ritual, or report | The gods are not one will: Athena and Apollo make courts and covenants, Poseidon's anger persists, Ares routs, Athena and Apollo separate them; the cycle ends with peace and an unpaid sea |
 | **E — The next generation** | What will the sons inherit? | Ignorance, war, the gods' unfinished quarrels | Telemachus's voyage and growth (18–22); Orestes as avenger and acquitted son (11–17); Telegonus's search (29–30); double marriage at Circe's island (30) | Telemachus is the link between the Ithaca house and the next generation; Telegonus is Odysseus's son by Circe | Telemachus marries Circe; Telegonus marries Penelope; all three living are immortal; Odysseus is buried; the cycle closes |
 
 ### Character arcs (four beats)
@@ -1651,10 +1657,11 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 
 ### Information plan
 
-- **Limited POVs, fair play.** Odysseus knows the sea, his crew, and the prophecies he has been given, but not what awaits in Ithaca. Penelope knows the house and suitors, not whether Odysseus lives, and does not know Telemachus's sailing until after he is gone. Orestes knows Apollo's oracle and the Furies who pursue him, not Athena's verdict until she gives it. The reader knows more than any one of them because the three strands disclose the whole.
-- **Cross-POV consistency.** Agamemnon's murder is reported by his ghost to Odysseus (Ch. 8) before Orestes returns (Ch. 11–13); Menelaus's return to Sparta (T59) is noted in Ch. 16; Penelope's web is planted in Ch. 10 and exposed in Ch. 18; Odysseus's scar is seen by Euryclea while Penelope's mind is distracted (Ch. 23) and shown to Eumaeus and Philoetius (Ch. 24); the killing of the suitors in Ch. 25 is discovered by Penelope only in Ch. 26.
-- **No knowledge leaks.** Penelope does not know Odysseus has returned until Euryclea tells her after the slaughter (OD23-01). Odysseus does not know Ithaca when he wakes because Athena veils it (OD13-05). Telemachus does not know the beggar is his father until Ch. 22. Orestes does not know that some Furies will reject the verdict until after the trial (IT01-35–36). Telegonus does not know Odysseus is his father until after he has killed him (TEL-07).
+- **Omniscient narration, fair play.** The narrator may disclose the whole: Ithaca, Sparta, Mycenae, Olympus, Hades, and every strand alike. Odysseus knows the sea, his crew, and the prophecies he has been given, but not what awaits in Ithaca. Penelope knows the house and suitors, not whether Odysseus lives, and does not know Telemachus's sailing until after he is gone. Orestes knows Apollo's oracle and the Furies who pursue him, not Athena's verdict until she gives it. Dramatic irony is deliberate.
+- **Cross-strand consistency.** Agamemnon's ghost tells Odysseus of the murder (Ch. 8), which may also be staged directly; Menelaus's return to Sparta (T59) is noted in Ch. 16; Penelope's web is planted in Ch. 10 and exposed in Ch. 18; Odysseus's scar is seen by Euryclea while Penelope's mind is distracted (Ch. 23) and shown to Eumaeus and Philoetius (Ch. 24); the killing of the suitors in Ch. 25 is discovered by Penelope in Ch. 26. Scenes may be staged from any character's side or directly.
+- **Character knowledge consistency.** Penelope does not know Odysseus has returned until Euryclea tells her after the slaughter (OD23-01). Odysseus does not know Ithaca when he wakes because Athena veils it (OD13-05). Telemachus does not know the beggar is his father until Ch. 22. Orestes does not know that some Furies will reject the verdict until after the trial (IT01-35–36). Telegonus does not know Odysseus is his father until after he has killed him (TEL-07). The narrator may tell the reader any of these facts directly.
 - **Dramatic irony.** The reader knows Odysseus is alive while Penelope weeps; knows the beggar is Odysseus while the suitors throw stools at him; knows Orestes is reporting his own death while Clytemnestra mourns; knows Telegonus is seeking his father while Odysseus arms to defend Ithaca.
+- **Content focus.** The slaughter of the suitors, the hanging of the twelve maids, Melanthius's mutilation, and the other killings are rendered directly and graphically at the *Odyssey*'s level; the sexual coercion and concubinage of the source (captive women taken as prizes, the suitors' forcing of the maids, Agamemnon's bed with Cassandra) are confronted honestly without eroticizing assault; consensual intimacy (Odysseus and Penelope, and the extended stays with Circe and Calypso) is grounded, physical, and non-explicit (charter § Content and Description Level).
 - **Seeded revelations.** Calypso's offer of immortality is refused in Ch. 19 and paid in Ch. 30 (Odysseus not made immortal; his family made immortal; Q-007). Circe's island in Ch. 7 becomes Telegonus's home in Ch. 29–30 (C-003). Teiresias's Thrinacia warning (Ch. 8) is paid in Ch. 9; his oar/sacrifice command is paid in Ch. 27; his death-from-the-sea prophecy shadows Ch. 29. Iphigeneia's Aulis substitution (CYP-28; C-045) is paid at Tauris (Ch. 17). Orestes's serpent dream is paid in the killings (Ch. 13).
 
 ### Setup / Payoff Ledger
@@ -1680,7 +1687,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 
 ### Chapter Overview
 
-| Ch. | POV | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
+| Ch. | Narrative focus | Timeline | Route (nodes) | Target words | Turn / reveal | Setup / payoff |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | 1 | Odysseus | Year 10 — the last night at the Thracian anchorage → sailing (T51, T50.01, T55) | `thrace` → `capherides` | 3,000 | The fleet sails; Agamemnon and Menelaus split; Calchas stays; Achilles's ghost warns them; the storm rises | Setup: Book 2 SP-14, SP-15; SP-04 |
 | 2 | Odysseus | Year 10 — the storm at Euboea → the Gyraean Rock (T50.02–T50.04) | `capherides` | 3,100 | The storm wrecks the fleet; Locrian Aias is crushed; Nauplius's false beacon; the fleet scatters | Payoff: Book 2 SP-14 |
@@ -1721,7 +1728,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 
 - **Target words:** 3,000
 - **Timeline stamp:** Year 10 after departure (immediately after Troy's fall; after T49.03) — the last night at the Thracian anchorage → the sailing (T51, T50.01, T54, T55, T50.02 begins).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `thrace` → [ship, time unstated] → `capherides` *(the fleet sails toward Euboea; the storm breaks at the chapter's end and continues in Ch. 2)*
 - **Chapter objective:** Odysseus wants to get the fleet to sea and hold it together for home, and to learn whether the quarrel of Agamemnon and Menelaus will split it.
 - **Core beats:**
@@ -1734,15 +1741,15 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** The fleet sails at last, divided by the Atreidae's quarrel and warned by Achilles's ghost; the storm rises before they can clear Euboea.
 - **Continuity & rule links:** T51, T50.01, T54, T55, T50.02; RET-02, RET-05, RET-06; FT14-08–FT14-10; HE-45; SAC-07; TW-08–TW-10; Q-011; W-001, W-003; `thrace`, `capherides`, `colophon`, `chryse`; new edge `thrace -> capherides` (see the Book 3 route audit).
 - **Setups / payoffs:** Pays off Book 2 SP-14 (Athena's wrath over Cassandra) and begins the payoff of Book 2 SP-15 (Polymestor's prophecy of Agamemnon's return); seeds SP-04 (Achilles's ghost's warning).
-- **Divine mediation:** Athena's anger enters through the timing of the quarrel and the storm; Achilles's ghost is seen and heard by Odysseus above the ships. No scene on Olympus.
+- **Divine action:** Athena's anger may be staged directly, including on Olympus, and enters the mortal action through the timing of the quarrel and the storm; Achilles's ghost may be staged directly above the ships.
 - **Canon basis / invented:** T51, T50.01, T54, T55; RET-02, RET-05, RET-06; FT14-08–FT14-10; HE-45; Q-011. `Invented (Gap)`: Odysseus's private exchanges with Nestor and Menelaus, his thoughts on the stone of Hecuba, the staging of Achilles's warning, and the sensory onset of the storm.
-- **POV mediation:** The land party's journey to Colophon (beat 3) is offstage and is not witnessed by Odysseus; it reaches him only as later report. He directly sees Calchas's refusal and the fleet's sailing.
+- **Staging note:** Under omniscient narration, both the land party's journey to Colophon (beat 3) and the fleet's departure may be staged directly; Odysseus's side of the anchorage remains one strand.
 
 #### Chapter 2 — The Rocks of Caphereus
 
 - **Target words:** 3,100
 - **Timeline stamp:** Year 10 after departure — the same day: the storm near Euboea through the wreck at the Capherides (T50.02–T50.04).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `capherides` *(the storm; no movement between nodes until the fleet scatters)*
 - **Chapter objective:** Odysseus wants to keep his ships afloat and his men alive through the storm.
 - **Core beats:**
@@ -1754,14 +1761,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** The victorious fleet is wrecked; Locrian Aias, who dragged Cassandra, dies on the rock; Odysseus's ships are driven away from home into the wandering.
 - **Continuity & rule links:** T50.02–T50.04; RET-07; SAC-07, SAC-12; CYP-41; FT14-10–FT14-12; TW-08–TW-10; OD04-07; W-001, W-005; `capherides`.
 - **Setups / payoffs:** Pays off Book 2 SP-14 (Athena's storm) and the outrage on Cassandra (Book 2 Ch. 24); pays off Palamedes's death (CYP-41) through Nauplius's revenge.
-- **Divine mediation:** Athena's demand for vengeance, Zeus's armoury, Iris's errand to Aeolus, and the released winds (FT14-10; TW-08–TW-10) are rendered only as wind, lightning, shattered ships, and the splitting rock, all perceived by Odysseus. No gods appear as a scene.
+- **Divine action:** Athena's demand for vengeance, Zeus's armoury, Iris's errand to Aeolus, and the released winds (FT14-10; TW-08–TW-10) may be staged directly, including on Olympus; on the sea they are wind, lightning, shattered ships, and the splitting rock.
 - **Canon basis / invented:** T50.02–T50.04; RET-07; SAC-12; CYP-41; FT14-10–FT14-12; TW-08–TW-10; OD04-07. `Invented (Gap)`: Odysseus's ships and crew as witnesses; his attempts to signal the fleet; his private memory of Aias in Athena's fane.
 
 #### Chapter 3 — The House Without a Master
 
 - **Target words:** 2,900
 - **Timeline stamp:** Year 10 after departure — days after the storm at Euboea; Ithaca (reports of T52–T54).
-- **POV character:** Penelope
+- **Narrative focus:** Penelope
 - **Graph route:** `ithaca`
 - **Chapter objective:** Penelope wants to know whether Odysseus's ship survived the storm and to keep the suitors from taking the house.
 - **Core beats:**
@@ -1779,7 +1786,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 
 - **Target words:** 3,000
 - **Timeline stamp:** Year 10 after departure — after the storm: Maronea → Ismarus → the Lotus-eaters (T57, T60.01–T60.02; T50.05 reported).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `capherides` → [ship, time unstated] → `maronea` → [ship, time unstated] → `ismarus` → [ship, 9 days] → `lotus_eaters`
 - **Chapter objective:** Odysseus wants to find land and food, do right by Neoptolemus on his overland road, and drive his men on toward home.
 - **Core beats:**
@@ -1792,14 +1799,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Odysseus learns that the Achaean wall and the war's boundary are gone; he loses men at Ismarus and has to drag three men from the wish to forget home.
 - **Continuity & rule links:** T50.05, T57, T60.01–T60.02; RET-08; OD09-02–OD09-06; OD11-08; IL12-01; FT14-13; SAC-12; `capherides`, `maronea`, `molossi`, `ismarus`, `lotus_eaters`; new edges `capherides -> maronea` and `maronea -> ismarus` (see the Book 3 route audit).
 - **Setups / payoffs:** Pays off Book 1 SP-08 (the Achaean wall); seeds SP-05 (Maron's wine, which will drug Polyphemus in Ch. 5).
-- **Divine mediation:** Thetis's warning is reported by Neoptolemus; Zeus's storm and the gods' destruction of the wall are heard as weather and reported as ruin. No gods appear as a scene.
+- **Divine action:** Thetis's warning may be staged directly rather than only reported by Neoptolemus; Zeus's storm and the gods' destruction of the wall may be staged directly as well as heard as weather and reported as ruin.
 - **Canon basis / invented:** T50.05, T57, T60.01–T60.02; RET-08; OD09-02–OD09-06; OD11-08; IL12-01; FT14-13; SAC-12. `Invented (Gap)`: the private meeting and parting with Neoptolemus at Maronea, the burial details of Phoenix beyond the source's notice of his death, and Odysseus's reactions at Ismarus.
 
 #### Chapter 5 — The Cave of the Cyclops
 
 - **Target words:** 3,100
 - **Timeline stamp:** The wandering years — land of the Cyclopes (T60.03).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `lotus_eaters` → [ship, time unstated] → `cyclopes` *(the goat island and Polyphemus's cave)*
 - **Chapter objective:** Odysseus wants provisions, then wants to see the cave's owner and get his men out alive.
 - **Core beats:**
@@ -1812,14 +1819,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Odysseus escapes the cave, but by naming himself he fixes himself as the object of Poseidon's curse.
 - **Continuity & rule links:** T60.03; OD09-05–OD09-10; W-001, W-003; `lotus_eaters`, `cyclopes`, `ithaca`.
 - **Setups / payoffs:** Pays off SP-05 (Maron's wine); seeds SP-06 (Poseidon's curse: late return, all men lost, another man's ship, trouble at home).
-- **Divine mediation:** Polyphemus's prayer to Poseidon is spoken to the sea; Odysseus perceives the wind's change and the silence of the gods. No scene on Olympus.
+- **Divine action:** Polyphemus's prayer to Poseidon and Poseidon's hearing may be staged directly, including on Olympus; on the sea they are perceived as the wind's change and the gods' silence.
 - **Canon basis / invented:** T60.03; OD09-05–OD09-10. `Invented (Gap)`: the named companions' reactions are not given in the source; the staging of the cave, the escape and the sea-taunt are built from the ledger's order and details.
 
 #### Chapter 6 — The Bag of Winds
 
 - **Target words:** 2,900
 - **Timeline stamp:** The wandering years — Aeolus for one month, the sight of Ithaca, and the Laestrygonians (T60.04–T60.05).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `cyclopes` → [ship, time unstated] → `aeolus` → [ship, 6 days] → `laestrygonians`
 - **Chapter objective:** Odysseus wants to reach home with Aeolus's gift; after that is lost, he wants to keep his surviving ships alive.
 - **Core beats:**
@@ -1831,14 +1838,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Ithaca is sighted and lost through the crew's folly; eleven of the twelve ships are destroyed; only one ship reaches Circe's island.
 - **Continuity & rule links:** T60.04–T60.05; OD10-01–OD10-04; `cyclopes`, `aeolus`, `ithaca` (sighted only), `laestrygonians`, `circe_island`; W-003.
 - **Setups / payoffs:** Demonstrates the cost of the crew's folly and Odysseus's dependence on them; narrows the company to one ship, which makes the later losses at Scylla and Thrinacia fatal.
-- **Divine mediation:** Aeolus's control of the winds is seen in the bag and the sudden storm; no god appears in the chapter.
+- **Divine action:** Aeolus's control of the winds may be staged directly, including Aeolus and the gods on Olympus; it is also visible in the bag and the sudden storm.
 - **Canon basis / invented:** T60.04–T60.05; OD10-01–OD10-04. `Invented (Gap)`: the men's conversation over the bag, Odysseus's reactions at the sight of Ithaca, and the sensory staging of the Laestrygonian harbour.
 
 #### Chapter 7 — The House of Circe
 
 - **Target words:** 3,000
 - **Timeline stamp:** The wandering years — Aeaea: two days, then a whole year (T60.06).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `laestrygonians` → [ship, time unstated] → `circe_island`
 - **Chapter objective:** Odysseus wants to rescue his men from Circe and make her release them.
 - **Core beats:**
@@ -1851,14 +1858,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** The men are restored, a year is gone, and Circe sends Odysseus to the dead for the way home.
 - **Continuity & rule links:** T60.06; OD10-04–OD10-11; W-001, W-007; `laestrygonians`, `circe_island`, `underworld`.
 - **Setups / payoffs:** Seeds SP-16 (Circe's island and her future part in the family's life); demonstrates that divine help comes with conditions and cost (Moly, Circe's oath).
-- **Divine mediation:** Hermes meets Odysseus in visible human form and gives him Moly; Circe's power is worked by her cup and wand. No scene on Olympus.
+- **Divine action:** Hermes meets Odysseus in visible human form and gives him Moly; Circe's power is worked by her cup and wand. Divine scenes, including on Olympus, may be staged directly.
 - **Canon basis / invented:** T60.06; OD10-04–OD10-11. `Invented (Gap)`: the interior texture of the year with Circe, Odysseus's exchange with her before leaving, and the burial of Elpenor's body being left for the return from Hades (the burial itself is OD12-01).
 
 #### Chapter 8 — The House of Hades
 
 - **Target words:** 3,000
-- **Timeline stamp:** The wandering years — Oceanus and the house of Hades, then back to Aeaea (T60.07; T58.01–T58.04 reported).
-- **POV character:** Odysseus
+- **Timeline stamp:** The wandering years — Oceanus and the house of Hades, then back to Aeaea (T60.07; T58.01–T58.04 may be staged directly or reported by Agamemnon's ghost).
+- **Narrative focus:** Odysseus
 - **Graph route:** `circe_island` → [ship, time unstated] → `underworld` → [ship, time unstated] → `circe_island`
 - **Chapter objective:** Odysseus wants to learn from Teiresias how to get home, and to see his mother again.
 - **Core beats:**
@@ -1869,16 +1876,16 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
   5. Agamemnon's ghost tells Odysseus that Aegisthus and Clytemnestra killed him between them. He describes his return to Mycenae, the robe in which Clytemnestra trapped him in the silver-sided laver, and the three blows she struck, while Aegisthus planned the murder (AG01-24–AG01-25; C-035; HE-44; OD11-07). He heard Cassandra scream as Clytemnestra killed her beside him; dying, Clytemnestra would not close his lips or eyes. He says Aegisthus and Clytemnestra now rule the palace. He warns Odysseus not to tell his wife everything, calls Penelope admirable, and asks whether Orestes is in Orchomenus, Pylos, or Sparta (OD11-07).
   6. Achilles's ghost asks news of his son and of Peleus; Odysseus tells how he brought Neoptolemus from Scyros, how Neoptolemus killed Eurypylus and took his prize, and how he sailed unwounded (OD11-08). Aias son of Telamon turns away in silence, still angry over the arms (OD11-09). Odysseus sees Minos, Orion, Tityus, Tantalus, Sisyphus, and Heracles's phantom; the ghosts crowd in their thousands; he fears the Gorgon and goes back to the ship (OD11-10–OD11-11).
 - **Chapter turn / outcome:** Odysseus learns that his return depends on restraint he and his men may not have, and learns from Agamemnon's ghost what waits in a king's house when he comes home.
-- **Continuity & rule links:** T60.07; T58.01–T58.04 (reported by Agamemnon's ghost); OD10-10–OD10-11, OD11-01–OD11-11, OD23-05; AG01-24–AG01-25; C-035; HE-44; W-001, W-003, W-004, W-007; `circe_island`, `underworld`, `ithaca`, `troy`, `delphi` (oar prophecy).
+- **Continuity & rule links:** T60.07; T58.01–T58.04 (may be staged directly or reported by Agamemnon's ghost); OD10-10–OD10-11, OD11-01–OD11-11, OD23-05; AG01-24–AG01-25; C-035; HE-44; W-001, W-003, W-004, W-007; `circe_island`, `underworld`, `ithaca`, `troy`, `delphi` (oar prophecy).
 - **Setups / payoffs:** Pays off Book 2 SP-15 (Polymestor's prophecy of the bath and murder); seeds SP-07 (Teiresias's prophecy) and SP-09 (Orestes's revenge and the question of where he is).
-- **Divine mediation:** The dead speak to Odysseus in the ritual he performs; Teiresias's prophecy is heard by him. No divine POV; Hades is shown only as Odysseus perceives it.
+- **Divine action:** The dead may be staged directly in Hades, including the house of Hades and the gods, not only as Odysseus perceives them; Teiresias's prophecy is heard by him.
 - **Canon basis / invented:** T60.07; OD10-10–OD10-11, OD11-01–OD11-11; OD23-05; AG01-24–AG01-25; C-035; HE-44. `Invented (Gap)`: Odysseus's private reactions to his mother and to Agamemnon's details; the sensory staging of the blood ritual and the crowding ghosts.
 
 #### Chapter 9 — The Cattle of the Sun
 
 - **Target words:** 3,000
 - **Timeline stamp:** The wandering years — Aeaea → the Sirens → Scylla and Charybdis → Thrinacia (one month) → Ogygia (T60.08).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `circe_island` → [ship, time unstated] → `sirens` → [ship, time unstated] → `scylla_charybdis` → [ship, time unstated] → `thrinacia` → [wreckage, 9 days] → `ogygia`
 - **Chapter objective:** Odysseus wants to get past the monsters and reach home; after the wreck at Thrinacia, he wants to survive alone.
 - **Core beats:**
@@ -1891,14 +1898,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Every companion is dead; Odysseus is alone on Calypso's island, and the return stops for seven years. **Plot Point 1.**
 - **Continuity & rule links:** T60.08, T60.09 (approach); OD12-01–OD12-11; OD07-06; `circe_island`, `sirens`, `scylla_charybdis`, `thrinacia`, `ogygia`; W-003.
 - **Setups / payoffs:** Pays off Teiresias's warning about the Sun's cattle (SP-07 part); seeds Calypso's offer and refusal (Ch. 19; SP-08).
-- **Divine mediation:** Circe's warning, Helios's complaint, and Zeus's thunderbolt reach the page through Odysseus's hearing and sight; no scene on Olympus.
+- **Divine action:** Circe's warning, Helios's complaint, and Zeus's thunderbolt may be staged directly, including on Olympus, as well as heard and seen by Odysseus.
 - **Canon basis / invented:** T60.08; OD12-01–OD12-11; OD07-06. `Invented (Gap)`: Odysseus's last thoughts of the dead crew, the precise sensory sequence of the shipwreck, and his first sight of Ogygia.
 
 #### Chapter 10 — The Loom
 
 - **Target words:** 3,000
 - **Timeline stamp:** Before the twentieth year — the web begun and woven (three years and close on four; OD02-03, OD19-03, OD24-04).
-- **POV character:** Penelope
+- **Narrative focus:** Penelope
 - **Graph route:** `ithaca`
 - **Chapter objective:** Penelope wants to hold the suitors off without breaking faith with the absent Odysseus, and chooses a device that will buy time.
 - **Core beats:**
@@ -1916,7 +1923,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 
 - **Target words:** 3,100
 - **Timeline stamp:** Year 18 after departure — the eighth year after Agamemnon's murder; dawn (T58.05–T58.06).
-- **POV character:** Orestes
+- **Narrative focus:** Orestes
 - **Graph route:** `mycenae`
 - **Chapter objective:** Orestes wants to see his father's tomb, learn his sister's condition, and resolve how to obey Apollo's oracle.
 - **Core beats:**
@@ -1929,14 +1936,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Brother and sister are reunited; the oracle and the dream turn Orestes from an exile into an avenger.
 - **Continuity & rule links:** T58.05–T58.06; LB01-02–LB01-13; OD03-07; Q-020, Q-022; C-035, C-037, C-038, C-039, C-040; `mycenae`, `athens` (the *Odyssey*'s last stated departure point on his return; the Phocis→Athens link is a canon-reconciliation bridge, Q-020).
 - **Setups / payoffs:** Pays off Ch. 8's question of Agamemnon's ghost about Orestes; seeds SP-09 (the oracle and robe) and SP-10 (the dream).
-- **Divine mediation:** Apollo's oracle is reported; the dream is interpreted; Apollo does not appear. No scene on Olympus.
+- **Divine action:** Apollo's oracle may be staged directly at Delphi as well as reported; the dream is interpreted; Apollo may appear directly if the oracle scene is shown.
 - **Canon basis / invented:** T58.05–T58.06; LB01-02–LB01-13; Q-020, Q-022; EL01-16, EL01-22 (Tier 3 variant only). `Invented (Gap)`: the private reunion between brother and sister beyond the ritual lines, Orestes's interior struggle with the oracle, and the physical staging of the tomb.
 
 #### Chapter 12 — The False Message
 
 - **Target words:** 3,000
 - **Timeline stamp:** Year 18 after departure — the same day: Orestes at the palace of Mycenae (T58.07).
-- **POV character:** Orestes
+- **Narrative focus:** Orestes
 - **Graph route:** `mycenae`
 - **Chapter objective:** Orestes wants to get inside the palace and bring Aegisthus and Clytemnestra within reach.
 - **Core beats:**
@@ -1949,14 +1956,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Clytemnestra and Aegisthus believe Orestes dead and have taken the disguised avenger into the palace.
 - **Continuity & rule links:** T58.07; LB01-15–LB01-19; C-036, C-037, C-039, C-042; `mycenae`.
 - **Setups / payoffs:** Pays off the tomb plan (SP-09); sets up the killings.
-- **Divine mediation:** None on the page; Apollo's oracle remains the command behind the act.
+- **Divine action:** Apollo's oracle remains the command behind the act; it may be staged directly at Delphi or remain remembered.
 - **Canon basis / invented:** T58.07; LB01-15–LB01-19. `Invented (Gap)`: Orestes's thoughts at the sound of his mother's grief, the physical staging of the palace threshold, and the silent exchange with Pylades.
 
 #### Chapter 13 — The Blood in the Palace
 
 - **Target words:** 3,000
 - **Timeline stamp:** Year 18 after departure — the same day: the killings at Mycenae (T58.08).
-- **POV character:** Orestes
+- **Narrative focus:** Orestes
 - **Graph route:** `mycenae`
 - **Chapter objective:** Orestes wants to kill Aegisthus and Clytemnestra and to survive the deed.
 - **Core beats:**
@@ -1969,14 +1976,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Orestes has avenged his father and killed his mother; the blood-debt now owns him. **He flees toward Delphi.**
 - **Continuity & rule links:** T58.08; LB01-19–LB01-26; FU01-03; C-035, C-036, C-038, C-039; `mycenae`, `delphi` (flight begins).
 - **Setups / payoffs:** Pays off SP-09 and SP-10 (the oracle, the robe, the serpent dream); seeds SP-11 (the Furies' pursuit).
-- **Divine mediation:** The Furies are visible only to Orestes; Apollo's oracle is remembered, not seen. No scene on Olympus.
+- **Divine action:** The Furies may be staged directly, whether or not other characters see them; Apollo's oracle may be remembered or shown directly. No scene is restricted to Orestes's perception.
 - **Canon basis / invented:** T58.08; LB01-19–LB01-26; FU01-03. `Invented (Gap)`: the inner succession of resolve and horror, the physical texture of the palace, and the moment the Furies become visible to him.
 
 #### Chapter 14 — The Furies at Delphi
 
 - **Target words:** 3,100
 - **Timeline stamp:** Year 18 after departure — after the killings: flight to Delphi and Apollo's purification (T58.09–T58.10).
-- **POV character:** Orestes
+- **Narrative focus:** Orestes
 - **Graph route:** `mycenae` → [foot, time unstated] → `delphi`
 - **Chapter objective:** Orestes wants to escape the Furies, take refuge with Apollo, and learn what the god requires of him.
 - **Core beats:**
@@ -1989,14 +1996,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Apollo's purification does not remove the Furies' pursuit; Orestes is sent to Athens to be tried.
 - **Continuity & rule links:** T58.09–T58.10; LB01-25–LB01-26; FU01-03–FU01-10; W-004, W-007; C-042 (the Oresteia's Delphi-to-Athens sequence is canonical); `mycenae`, `delphi`, `athens`.
 - **Setups / payoffs:** Seeds SP-11 (the trial at Athens and the Furies who will not be satisfied).
-- **Divine mediation:** Apollo, Hermes, and the Furies appear to Orestes; the Ghost of Clytemnestra is perceived by him in the sanctuary. No scene on Olympus.
+- **Divine action:** Apollo, Hermes, and the Furies may be staged directly, as may the Ghost of Clytemnestra in the sanctuary; the action may also move to Olympus.
 - **Canon basis / invented:** T58.09–T58.10; LB01-25–LB01-26; FU01-03–FU01-10. `Invented (Gap)`: the sensory experience of the Furies' sleep and waking, Orestes's reaction to his mother's ghost, and the flight to Delphi.
 
 #### Chapter 15 — The Hill of Ares
 
 - **Target words:** 3,000
 - **Timeline stamp:** Year 18 after departure — after Delphi: the trial at Athens (T58.11–T58.12).
-- **POV character:** Orestes
+- **Narrative focus:** Orestes
 - **Graph route:** `delphi` → [foot, time unstated] → `athens`
 - **Chapter objective:** Orestes wants Athena's judgment and to survive the Furies' charge.
 - **Core beats:**
@@ -2009,14 +2016,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Orestes is judged and acquitted, and Athens founds a court; but the Furies are given a place, not destroyed, and some will not accept the verdict. **Midpoint reversal.**
 - **Continuity & rule links:** T58.11–T58.12; FU01-09–FU01-24; W-004, W-007; C-040, C-042, C-043, C-044; `delphi`, `athens`, `mycenae`.
 - **Setups / payoffs:** Pays off Apollo's purification by trial; seeds SP-11 (the unconvinced Furies).
-- **Divine mediation:** Athena, Apollo, and the Furies are all perceived by Orestes in the court; the vote is public. No scene on Olympus.
+- **Divine action:** Athena, Apollo, and the Furies may all be staged directly in the court; the vote is public; divine scenes on Olympus are also permitted.
 - **Canon basis / invented:** T58.11–T58.12; FU01-09–FU01-24. `Invented (Gap)`: Orestes's thoughts while the judges vote, the faces of the citizens, and the sensory staging of the Acropolis and Areopagus.
 
 #### Chapter 16 — The Second Oracle
 
 - **Target words:** 2,900
 - **Timeline stamp:** Year 18 after departure — after the trial; timing unstated. Menelaus has come home to Sparta (T58.13 begins; T59).
-- **POV character:** Orestes
+- **Narrative focus:** Orestes
 - **Graph route:** `athens` → [foot, time unstated] → `delphi` → [ship, time unstated] → `tauris` *(Apollo speaks at Delphi; IT01-06 has Orestes say they sailed from Argolis, recorded in the `delphi -> tauris` edge note)*
 - **Chapter objective:** Orestes wants to escape the Furies who reject the verdict and obey Apollo's new oracle.
 - **Core beats:**
@@ -2028,14 +2035,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** The oracle sends Orestes to steal Artemis's image to end his madness; he lands as a sacrificial victim, not knowing that the priestess is his sister.
 - **Continuity & rule links:** T58.13, T59; IT01-06–IT01-14, IT01-34–IT01-36; OD03-07, OD04-01–OD04-02, OD04-10; RET-10; Q-021; C-043, C-044; `athens`, `delphi`, `tauris`, `sparta`.
 - **Setups / payoffs:** Seeds SP-12 (Iphigeneia at Tauris).
-- **Divine mediation:** The oracle is heard at Delphi; the madness is experienced by Orestes; the Furies are seen only by him.
+- **Divine action:** The oracle may be staged directly at Delphi; the madness may be staged directly and experienced by Orestes; the Furies may be staged directly, whether or not others see them.
 - **Canon basis / invented:** T58.13, T59; IT01-06–IT01-14, IT01-34–IT01-36; OD03-07, OD04-01–OD04-02, OD04-10. `Invented (Gap)`: the report of Menelaus's return as a road-hearing, the private exchange between Orestes and Pylades before sailing, and Orestes's experience of the madness.
 
 #### Chapter 17 — The Image of Artemis
 
 - **Target words:** 3,100
 - **Timeline stamp:** Year 18 after departure, after the trial — timing unstated; one day at Tauris and the escape (T58.13–T58.14).
-- **POV character:** Orestes
+- **Narrative focus:** Orestes
 - **Graph route:** `tauris` → [ship, time unstated] → `athens` → [foot, time unstated] → `mycenae` *(the image is established at Halae in Attica; Orestes afterward returns to his father's house, C-040)*
 - **Chapter objective:** Orestes wants to learn who the priestess is, take the image, and escape with his sister.
 - **Core beats:**
@@ -2048,15 +2055,15 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Orestes is judged and cleansed, recovers his sister and the image, and returns to Mycenae; the House of Atreus survives under a judgment it did not earn and cannot forget.
 - **Continuity & rule links:** T58.13–T58.14; IT01-01–IT01-04, IT01-17–IT01-61; Q-006, Q-021; C-040, C-045; OD03-07; `tauris`, `athens`, `mycenae`.
 - **Setups / payoffs:** Pays off SP-11 (the trial and the remaining Furies), SP-12 (Iphigeneia's Aulis substitution), and Book 1 SP-03 (the false marriage and substitution).
-- **Divine mediation:** Athena appears in thunder and light to Orestes and the Taurians; Artemis's image is carried by Iphigeneia; no divine POV.
+- **Divine action:** Athena appears directly in thunder and light to Orestes and the Taurians; Artemis's image is carried by Iphigeneia. Divine action may be staged directly, including on Olympus.
 - **Canon basis / invented:** T58.13–T58.14; IT01-01–IT01-04, IT01-17–IT01-61; Q-006, Q-021; C-040, C-045. `Invented (Gap)`: Orestes's private recognition of his sister, the reunion beyond the lines, and the final scene of his return to Mycenae.
 
 #### Chapter 18 — The Loom Is Cut
 
 - **Target words:** 2,900
 - **Timeline stamp:** Year 20 after departure — dawn, the assembly, and night (T60.10).
-- **POV character:** Penelope
-- **Graph route:** `ithaca` *(Telemachus's sailing `ithaca` → [ship, 1 night] → `pylos` is offstage to Penelope; she does not witness it here)*
+- **Narrative focus:** Penelope
+- **Graph route:** `ithaca` *(Telemachus's sailing `ithaca` → [ship, 1 night] → `pylos` may be staged directly; it is not restricted to Penelope's presence)*
 - **Chapter objective:** Penelope wants news of Odysseus and to preserve the house; she must face the exposure of her web and the end of her long delay.
 - **Core beats:**
   1. Year 20. A stranger is in the hall: Mentes son of Anchialus, chief of the Taphians, welcomed by Telemachus. Penelope hears of the visitor from the women of the house (OD01-05).
@@ -2066,16 +2073,16 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
   5. Telemachus refuses to drive his mother from his father's house; he asks the assembly for a ship and twenty men to go to Pylos and Sparta for news. Mentor rebukes the assembly for letting the suitors waste the estate; Leiocritus breaks it up (OD02-05).
   6. Penelope hears the assembly's words from the women of the house. Her web is known; her delay is over. That night Telemachus secretly has Euryclea draw off wine and barley meal and swears her to silence; Athena takes his shape to find a crew and a ship (OD02-06–OD02-07). Penelope, who does not know he will sail, sits by the finished web and understands that the house can no longer be protected by the loom.
 - **Chapter turn / outcome:** Penelope's web is exposed before the assembly, ending her three-year delay; Telemachus takes the house's cause into his own hands and prepares to sail without her knowledge.
-- **Continuity & rule links:** T60.10; OD01-04–OD01-08, OD02-01–OD02-07; `ithaca`, `pylos` (offstage); C-033 (Telemachus is her only son).
+- **Continuity & rule links:** T60.10; OD01-04–OD01-08, OD02-01–OD02-07; `ithaca`, `pylos` (may be staged directly); C-033 (Telemachus is her only son).
 - **Setups / payoffs:** Pays off SP-13 (the web is discovered); sets up the bow contest and the suitors' final pressure.
-- **Divine mediation:** Athena's visit as Mentes and the sleep she brings on Penelope (OD01-04–OD01-08) are perceived by Penelope only as a stranger in the hall and her own sudden sleep; Athena's council and Hermes's errand to Calypso are offstage and not staged. No scene on Olympus.
-- **Canon basis / invented:** T60.10; OD01-04–OD01-08, OD02-01–OD02-07. `Invented (Gap)`: Penelope's private reaction to the assembly report, the moment she sees the finished web, and her observation of Telemachus's changed demeanor; Telemachus's sailing itself is kept offstage from her until Ch. 20.
+- **Divine action:** Athena's visit as Mentes and the sleep she brings on Penelope (OD01-04–OD01-08) may be staged directly, including Athena's council on Olympus and Hermes's errand to Calypso. Penelope may also experience the visit as a stranger in the hall and her own sudden sleep.
+- **Canon basis / invented:** T60.10; OD01-04–OD01-08, OD02-01–OD02-07. `Invented (Gap)`: Penelope's private reaction to the assembly report, the moment she sees the finished web, and her observation of Telemachus's changed demeanor; Telemachus's sailing may be staged directly, while Penelope remains unaware of it until Ch. 20.
 
 #### Chapter 19 — Calypso's Release
 
 - **Target words:** 3,000
 - **Timeline stamp:** Year 20 after departure — Calypso's release; the twentieth day to Scheria (T60.09, T60.13).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `ogygia` → [raft, then swimming; 20 days] → `scheria`
 - **Chapter objective:** Odysseus wants to leave Ogygia despite Calypso's offer and survive the sea to land.
 - **Core beats:**
@@ -2087,14 +2094,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Having refused immortality for Penelope, Odysseus reaches Scheria with nothing and must depend on strangers.
 - **Continuity & rule links:** T60.09, T60.13; OD05-01–OD05-07; OD06-04; Q-007; W-001, W-002; `ogygia`, `scheria`.
 - **Setups / payoffs:** Pays off the seven years with Calypso; seeds SP-08 (the refusal of immortality, to be echoed in Ch. 30).
-- **Divine mediation:** Hermes's decree is reported by Calypso; Athena's north breeze and sleep are perceived by Odysseus as weather and weariness; Ino appears to him and gives the veil. No scene on Olympus.
+- **Divine action:** Hermes's errand and decree may be staged directly, including on Olympus, not only reported by Calypso; Athena's north breeze and sleep may be staged directly or perceived by Odysseus as weather and weariness; Ino appears to him and gives the veil.
 - **Canon basis / invented:** T60.09, T60.13; OD05-01–OD05-07; OD06-04. `Invented (Gap)`: Odysseus's thoughts on Penelope and on the seven lost years, and the sensory detail of the raft and the final swim.
 
 #### Chapter 20 — The Suitors' Ambush
 
 - **Target words:** 2,900
 - **Timeline stamp:** Year 20 after departure — while Telemachus sails to Pylos and Sparta (T60.11–T60.12; Penelope's strand).
-- **POV character:** Penelope
+- **Narrative focus:** Penelope
 - **Graph route:** `ithaca`
 - **Chapter objective:** Penelope wants to protect Telemachus and hold the house when she learns that he is gone.
 - **Core beats:**
@@ -2106,14 +2113,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Husband missing, son gone, the suitors sailing to kill Telemachus, and the gods refuse to tell Penelope whether Odysseus lives. **All Is Lost.**
 - **Continuity & rule links:** T60.11–T60.12 (Penelope's strand); OD04-11–OD04-12; `ithaca`, `pylos`, `sparta`.
 - **Setups / payoffs:** Raises the stakes of the Ithaca strand; sets up Telemachus's return in Ch. 22 and her relief in Ch. 23.
-- **Divine mediation:** Athena's phantom of Iphthime appears to Penelope in her sleep; no scene on Olympus.
+- **Divine action:** Athena's phantom of Iphthime appears directly to Penelope in her sleep; divine scenes, including on Olympus, may be staged directly.
 - **Canon basis / invented:** T60.11–T60.12; OD04-11–OD04-12. `Invented (Gap)`: Penelope's vigil, her exchanges with Euryclea beyond the lines, and her private fear that she has lost both husband and son.
 
 #### Chapter 21 — The Palace of Alcinous
 
 - **Target words:** 3,000
 - **Timeline stamp:** Year 20 after departure — Scheria: from Nausicaa to the sleeping voyage and waking on Ithaca (T60.13–T60.14).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `scheria` → [ship, overnight] → `ithaca`
 - **Chapter objective:** Odysseus wants to win the Phaeacians' help and get home.
 - **Core beats:**
@@ -2122,18 +2129,18 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
   3. At the games Odysseus throws the discus farther than all; Euryalus apologizes and gives him a bronze sword with a silver hilt and ivory scabbard. Twelve chiefs and Alcinous give cloaks, shirts, and gold; Arete packs the chest, and Odysseus seals it with the bond Circe taught him (OD08-03–OD08-06).
   4. Demodocus sings the quarrel of Odysseus and Achilles, then the net of Ares and Aphrodite, then the Wooden Horse and the sack. Odysseus weeps and hides his face. At last he tells Alcinous and the company that he is Odysseus son of Laertes, and tells them of his wanderings (OD08-01–OD08-08; OD09-01).
   5. Alcinous and the chiefs add more gifts. Odysseus bids farewell to Arete and Alcinous. The Phaeacians carry him asleep in their self-steering ship to Ithaca's harbour of Phorcys and lay him on the sand with his gifts beside an olive tree (OD13-01–OD13-03).
-  6. Odysseus wakes in fog and does not know Ithaca (OD13-05). Athena appears as a young shepherd and tells him where he is. She tells him Poseidon has turned the returning Phaeacian ship to stone and the Phaeacians will cease escorting strangers (OD13-04, reported). She hides his treasure in the cave of the Naiads, disguises him as an old beggar, says the suitors have lorded it in his house these three years, and sends him to the swineherd Eumaeus while she goes to Sparta to fetch Telemachus (OD13-06–OD13-08).
+  6. Odysseus wakes in fog and does not know Ithaca (OD13-05). Athena appears as a young shepherd and tells him where he is. She tells him Poseidon has turned the returning Phaeacian ship to stone and the Phaeacians will cease escorting strangers (OD13-04; may be staged directly or reported). She hides his treasure in the cave of the Naiads, disguises him as an old beggar, says the suitors have lorded it in his house these three years, and sends him to the swineherd Eumaeus while she goes to Sparta to fetch Telemachus (OD13-06–OD13-08).
 - **Chapter turn / outcome:** Odysseus is home at last, but disguised as a beggar and unknown, while his house is occupied.
 - **Continuity & rule links:** T60.13–T60.14; OD06-01–OD06-06, OD07-01–OD07-07, OD08-01–OD08-08, OD09-01, OD13-01–OD13-08; W-001, W-002; `scheria`, `ithaca`.
 - **Setups / payoffs:** Pays off the Phaeacian strand; seeds the beggar disguise, the bow contest, Eumaeus's loyalty, and Telemachus's return.
-- **Divine mediation:** Athena's mist, disguise, and report of Poseidon's ship-to-stone are perceived by Odysseus; no scene on Olympus.
+- **Divine action:** Athena's mist, disguise, and report of Poseidon's ship-to-stone may be staged directly, including on Olympus, not only perceived by Odysseus.
 - **Canon basis / invented:** T60.13–T60.14; OD06-01–OD06-06, OD07-01–OD07-07, OD08-01–OD08-08, OD09-01, OD13-01–OD13-08. `Invented (Gap)`: Odysseus's thoughts on first seeing Ithaca, the texture of the Phaeacian hospitality, and the private moment of his disguise.
 
 #### Chapter 22 — The Swineherd's Hut
 
 - **Target words:** 3,100
 - **Timeline stamp:** Year 20 after departure — the days at Eumaeus's hut; Telemachus's return from Pylos and Sparta (T60.15).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `ithaca` *(from the harbour of Phorcys to Eumaeus's hut in the country)*
 - **Chapter objective:** Odysseus wants to test Eumaeus, wait for Telemachus, reveal himself to his son, and plan the destruction of the suitors.
 - **Core beats:**
@@ -2146,14 +2153,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Father and son are reunited; the house is now a trap to be sprung from within.
 - **Continuity & rule links:** T60.15; OD14-01–OD14-07, OD15-01–OD15-10, OD16-01–OD16-06; `ithaca`, `pylos`, `sparta`; W-001; C-033 (Telemachus the only son).
 - **Setups / payoffs:** Pays off Athena's promise to fetch Telemachus (Ch. 21); seeds the hidden armour and the bow contest.
-- **Divine mediation:** Athena appears with the golden wand to restore Odysseus's appearance, seen by Odysseus, Telemachus, and the dogs; no scene on Olympus.
+- **Divine action:** Athena appears directly with the golden wand to restore Odysseus's appearance, seen by Odysseus, Telemachus, and the dogs; there is no bar to divine scenes on Olympus.
 - **Canon basis / invented:** T60.15; OD14-01–OD14-07, OD15-01–OD15-10, OD16-01–OD16-06. `Invented (Gap)`: the private father-son conversation, Odysseus's thoughts on seeing Telemachus grown, and the sensory texture of the hut.
 
 #### Chapter 23 — The Beggar in the Hall
 
 - **Target words:** 3,100
 - **Timeline stamp:** Year 20 after departure — the next day through evening (T60.16–T60.17).
-- **POV character:** Penelope
+- **Narrative focus:** Penelope
 - **Graph route:** `ithaca`
 - **Chapter objective:** Penelope wants to protect Telemachus and the house, and to find out whether the beggar brings any truth about Odysseus.
 - **Core beats:**
@@ -2166,14 +2173,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Penelope chooses the bow contest as a test and an end to waiting, not knowing that the beggar is Odysseus.
 - **Continuity & rule links:** T60.16–T60.17; OD16-07–OD16-08, OD17-01–OD17-08, OD18-01–OD18-05, OD19-01–OD19-08; C-033; `ithaca`.
 - **Setups / payoffs:** Seeds SP-14 (the bow contest); demonstrates the information gap: Euryclea knows Odysseus is home, but Penelope does not.
-- **Divine mediation:** Athena's touch on Penelope's mind (so she does not see the recognition) is rendered as Penelope's sudden distraction; no scene on Olympus.
+- **Divine action:** Athena's touch on Penelope's mind (so she does not see the recognition) may be staged directly, including on Olympus, and is experienced as Penelope's sudden distraction.
 - **Canon basis / invented:** T60.16–T60.17; OD16-07–OD16-08, OD17-01–OD17-08, OD18-01–OD18-05, OD19-01–OD19-08. `Invented (Gap)`: Penelope's interior responses to the beggar's description and dream, and the domestic texture of the interview.
 
 #### Chapter 24 — The Bow
 
 - **Target words:** 3,100
 - **Timeline stamp:** Year 20 after departure — dawn through the stringing of the bow (T60.18).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `ithaca`
 - **Chapter objective:** Odysseus wants to get the bow into his hands and test himself before the suitors.
 - **Core beats:**
@@ -2186,14 +2193,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Odysseus wins the contest and reveals himself to his loyal servants; the suitors are shut in, and the slaughter can begin.
 - **Continuity & rule links:** T60.18; OD20-01–OD20-07, OD21-01–OD21-10; W-005; `ithaca`.
 - **Setups / payoffs:** Pays off SP-14 (the bow contest); pays off the scar (Ch. 23) and Eumaeus's and Philoetius's loyalty.
-- **Divine mediation:** Athena's sleep and the thunder of Zeus are perceived by Odysseus and the company; no scene on Olympus.
+- **Divine action:** Athena's sleep and the thunder of Zeus may be staged directly, including on Olympus, and are perceived by Odysseus and the company.
 - **Canon basis / invented:** T60.18; OD20-01–OD20-07, OD21-01–OD21-10. `Invented (Gap)`: Odysseus's private thoughts in the sleepless dawn and the physical sequence of stringing the bow.
 
 #### Chapter 25 — The Killing of the Suitors
 
 - **Target words:** 3,000
 - **Timeline stamp:** Year 20 after departure — the same day (T60.19).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `ithaca`
 - **Chapter objective:** Odysseus wants to kill the suitors, spare the innocent, and cleanse his house.
 - **Core beats:**
@@ -2201,19 +2208,19 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
   2. Eurymachus says that if he is Odysseus their guilt is just, blames Antinous, and offers restitution. Odysseus refuses. Eurymachus draws his sword and rushes; Odysseus shoots him in the breast; Telemachus kills Amphinomus with his spear (OD22-02). Telemachus fetches four shields, eight spears, and four helmets, and arms Eumaeus and Philoetius (OD22-03).
   3. Melanthius slips through the storeroom and brings out armour for the suitors. Eumaeus and Philoetius catch him, bind him, and hang him by a rope from a pillar (OD22-04). Athena comes as Mentor, scolds Odysseus for holding back, then perches as a swallow and does not give him full victory until he and his son have proved themselves (OD22-05).
   4. The suitors' first volleys miss by Athena's will. Odysseus, Telemachus, Eumaeus, and Philoetius kill them in the hall (OD22-06). Leiodes the sacrificing priest pleads and is killed. Phemius the minstrel supplicates Odysseus; Medon emerges from hiding under a newly flayed heifer's hide; Telemachus asks that they be spared, and Odysseus sends them out into the courtyard alive (OD22-07).
-  5. Euryclea says there are fifty women servants, twelve of whom have been disloyal. Odysseus makes the twelve carry out the dead and clean the cloisters; Telemachus hangs them with a ship's cable. Melanthius is brought out and killed; his body is given to the dogs (OD22-08; kept off the page in its detail and rendered through consequence).
+  5. Euryclea says there are fifty women servants, twelve of whom have been disloyal. Odysseus makes the twelve carry out the dead and clean the cloisters; Telemachus hangs them with a ship's cable in the courtyard, their feet twitching in the air for a while, not for long (OD22-08). Melanthius is brought to the inner court and mutilated: his nose and ears, hands and feet are cut off, and his vitals are torn out and thrown raw to the dogs (OD22-08). The killing and mutilation are rendered directly and graphically on the page, not moved offstage or reduced to aftermath.
   6. Odysseus purifies the cloisters and courts with sulphur and fire (OD22-08; W-007). Euryclea is sent to Penelope. The hall is clean; the house has no suitors left.
 - **Chapter turn / outcome:** The suitors are dead and the house is cleansed; Odysseus must now face Penelope.
 - **Continuity & rule links:** T60.19; OD22-01–OD22-08; W-005, W-007; `ithaca`.
 - **Setups / payoffs:** Pays off SP-06 (the suitors in his house) and the bow contest; demonstrates that Athena helps but requires his own effort.
-- **Divine mediation:** Athena as Mentor is seen by Odysseus; her aegis-like protection is perceived as the suitors' missed volleys; no scene on Olympus.
-- **Canon basis / invented:** T60.19; OD22-01–OD22-08. `Invented (Gap)`: Odysseus's interior state during the killing, the brief exchange with Telemachus, and the sensory aftermath; violence is rendered through consequence and aftermath, not graphic detail.
+- **Divine action:** Athena as Mentor may be staged directly, including on Olympus; her aegis-like protection is experienced on the floor as the suitors' missed volleys.
+- **Canon basis / invented:** T60.19; OD22-01–OD22-08. `Invented (Gap)`: Odysseus's interior state during the killing, the brief exchange with Telemachus, and the sensory texture of the hall. The violence is direct and graphic on the page, matching the *Odyssey*: the suitors shot and hacked down in the hall, the twelve maids hanged with their feet twitching, and Melanthius mutilated as OD22-08 states.
 
 #### Chapter 26 — The Bed and the Peace
 
 - **Target words:** 2,900
 - **Timeline stamp:** Year 20 after departure — the evening after the slaughter and the following day (T60.20).
-- **POV character:** Penelope
+- **Narrative focus:** Penelope
 - **Graph route:** `ithaca`
 - **Chapter objective:** Penelope wants to know whether the stranger is truly Odysseus; once she knows, she wants to survive the suitors' kinsmen and the aftermath.
 - **Core beats:**
@@ -2226,14 +2233,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Penelope recognizes Odysseus; the house is restored by a covenant that depends on Athena and on the suitors' kin keeping it.
 - **Continuity & rule links:** T60.20; OD23-01–OD23-06, OD24-06–OD24-10; `ithaca`.
 - **Setups / payoffs:** Pays off SP-15 (the olive-wood bed); pays off Penelope's faithfulness.
-- **Divine mediation:** Athena's strengthening of Odysseus, her concealment of the party, and her covenant-making at the farm are reported to Penelope by a messenger; no scene on Olympus.
-- **Canon basis / invented:** T60.20; OD23-01–OD23-06, OD24-06–OD24-10. `Invented (Gap)`: Penelope's wait during the visit to Laertes's farm, the messenger report, and her first conversation with Odysseus after the test; the *Odyssey*'s offstage Hades scene with the suitors' ghosts (OD24-01–OD24-05) is not staged, since it lies outside her POV.
+- **Divine action:** Athena's strengthening of Odysseus, her concealment of the party, and her covenant-making at the farm may be staged directly, including on Olympus; they are also reported to Penelope by a messenger.
+- **Canon basis / invented:** T60.20; OD23-01–OD23-06, OD24-06–OD24-10. `Invented (Gap)`: Penelope's wait during the visit to Laertes's farm, the messenger report, and her first conversation with Odysseus after the test; the *Odyssey*'s Hades scene with the suitors' ghosts (OD24-01–OD24-05) may also be staged directly under omniscient narration. Content note: Odysseus and Penelope's reunion and lovemaking are rendered with raw, grounded physical and emotional intimacy in the source's non-explicit manner (charter § Content and Description Level).
 
 #### Chapter 27 — The Herds in Elis
 
 - **Target words:** 3,000
 - **Timeline stamp:** After the twentieth year — the suitors buried; Odysseus sails to Elis, returns, and goes to Thesprotis (T61–T63).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `ithaca` → [ship, time unstated] → `elis` → [ship, time unstated] → `ithaca` → [ship, time unstated] → `thesprotis`
 - **Chapter objective:** Odysseus wants to inspect his herds in Elis, perform the sacrifices Teiresias ordered, and then go to Thesprotis.
 - **Core beats:**
@@ -2245,14 +2252,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** The king who refused Calypso's immortality to regain Penelope takes another queen; the restored house must survive a second kingdom and a second family.
 - **Continuity & rule links:** T61–T63; TEL-02–TEL-04; OD24-09; OD11-03; OD23-05; `ithaca`, `elis`, `thesprotis`.
 - **Setups / payoffs:** Seeds the Thesprotian war and Polypoetes; contrasts Odysseus's restlessness with Penelope's waiting.
-- **Divine mediation:** The sacrifices are performed, not answered on the page; no god appears.
+- **Divine action:** The sacrifices are performed; any divine response or scene may be staged directly if the narrative chooses, though no god is required to appear.
 - **Canon basis / invented:** T61–T63; TEL-02–TEL-04; OD24-09. `Invented (Gap)`: Odysseus's reasons for going and for the marriage, the telling of the Trophonius/Agamedes/Augeias tale, and his leave-taking from Penelope and Telemachus; the *Telegony* fragment states only the sequence.
 
 #### Chapter 28 — The War in Thesprotis
 
 - **Target words:** 2,900
 - **Timeline stamp:** After the twentieth year — the war with the Brygi, Callidice's death, and Odysseus's return to Ithaca (T64–T65).
-- **POV character:** Odysseus
+- **Narrative focus:** Odysseus
 - **Graph route:** `thesprotis` → [ship, time unstated] → `ithaca`
 - **Chapter objective:** Odysseus wants to defend Thesprotis, see Callidice's son established, and return to Ithaca.
 - **Core beats:**
@@ -2263,15 +2270,15 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Odysseus gives up his second crown and returns to Ithaca, unaware that a third son is seeking him.
 - **Continuity & rule links:** T64–T65; TEL-05–TEL-06; W-001; `thesprotis`, `ithaca`.
 - **Setups / payoffs:** Pays off Odysseus's second marriage; seeds Telegonus's arrival (Ch. 29).
-- **Divine mediation:** Ares's rout of the army and Athena's opposition to him are rendered through the battle's terror and turn, as Odysseus experiences them; Apollo's separation is perceived only as the fighting breaking off. No scene on Olympus.
+- **Divine action:** Ares's rout of the army and Athena's opposition to him may be staged directly, including on Olympus, as well as experienced in the battle's terror and turn; Apollo's separation may be staged directly, not only perceived as the fighting breaking off.
 - **Canon basis / invented:** T64–T65; TEL-05–TEL-06. `Invented (Gap)`: Callidice's deathbed, Odysseus's grief, the farewell to Polypoetes, and his thoughts on returning to Penelope.
 
 #### Chapter 29 — The Son from the Sea
 
 - **Target words:** 2,900
 - **Timeline stamp:** After the twentieth year — after Odysseus's return from Thesprotis; duration unstated (T66).
-- **POV character:** Penelope
-- **Graph route:** `ithaca` *(Telegonus comes from `circe_island` → `ithaca`, offstage to Penelope; she remains at `ithaca`)*
+- **Narrative focus:** Penelope
+- **Graph route:** `ithaca` *(Telegonus comes from `circe_island` → `ithaca`, may be staged directly; Penelope remains at `ithaca`)*
 - **Chapter objective:** Penelope wants to understand the ship and the raid on Ithaca, and to keep her household safe.
 - **Core beats:**
   1. Odysseus has been home from Thesprotis for some time. Penelope has lived with the knowledge of his marriage to Callidice and her death (an invented gap built on T63–T65). A ship lands on Ithaca; armed strangers raid the island. Odysseus takes arms and goes out to defend his country (T66; TEL-07).
@@ -2281,14 +2288,14 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** The restored house is broken by the son who did not know his father; Odysseus is dead by Telegonus's hand.
 - **Continuity & rule links:** T66; TEL-07; C-003; Q-007; `ithaca`, `circe_island`.
 - **Setups / payoffs:** Pays off Poseidon's curse and the wandering; pays off C-003 (Telegonus's mother is Circe); sets up Ch. 30.
-- **Divine mediation:** None onstage; Circe is named by Telegonus.
+- **Divine action:** Circe is named by Telegonus; divine action may be staged directly, including on Olympus or Circe's island, if the narrative moves there.
 - **Canon basis / invented:** T66; TEL-07; C-003; Q-007. `Invented (Gap)`: Penelope's witnessing of the raid from the palace, the bringing home of the body, and Telegonus's immediate confession; the *Telegony* fragment states only the landing, the ravaging, the killing, and Telegonus's later discovery of his mistake.
 
 #### Chapter 30 — Circe's Island
 
 - **Target words:** 3,000
 - **Timeline stamp:** After Odysseus's death — the voyage to Circe's island; duration unstated (T67).
-- **POV character:** Penelope
+- **Narrative focus:** Penelope
 - **Graph route:** `ithaca` → [ship, time unstated] → `circe_island`
 - **Chapter objective:** Penelope wants to bury Odysseus, protect Telemachus, and face what Circe offers.
 - **Core beats:**
@@ -2299,7 +2306,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - **Chapter turn / outcome:** Penelope, who waited twenty years and regained Odysseus, loses him to his son and is made immortal; the house of Odysseus continues through Telemachus and Circe, and through her marriage to Telegonus.
 - **Continuity & rule links:** T67; TEL-08; RET-11; C-003; Q-007; `ithaca`, `circe_island`.
 - **Setups / payoffs:** Pays off SP-08 (Odysseus's refusal of immortality and his family's immortality), SP-16 (Circe's island), and the trilogy's ending promise.
-- **Divine mediation:** Circe acts visibly, making the three immortal and laying Odysseus in his grave; no divine POV.
+- **Divine action:** Circe may be staged directly, making the three immortal and laying Odysseus in his grave; the gods and Olympus may also be staged directly.
 - **Canon basis / invented:** T67; TEL-08; RET-11; C-003; Q-007. `Invented (Gap)`: Penelope's acceptance of Circe's gift, her grief at the grave, and the quiet staging of the two marriages; the sources state the marriages and the immortality but not the private feeling.
 
 ### Route, timeline, and continuity audit
@@ -2332,17 +2339,17 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 | Ch. 15 | `delphi` → `athens` | `delphi -> athens` | foot / unstated |
 | Ch. 16 | `athens` → `delphi` → `tauris` | `athens -> delphi`, `delphi -> tauris` | foot / unstated; ship / unstated |
 | Ch. 17 | `tauris` → `athens` → `mycenae` | `tauris -> athens`, `athens -> mycenae` | ship / unstated; foot / unstated |
-| Ch. 18 (offstage to Penelope) | `ithaca` → `pylos` | `ithaca -> pylos` | ship / 1 night |
+| Ch. 18 (may be staged directly) | `ithaca` → `pylos` | `ithaca -> pylos` | ship / 1 night |
 | Ch. 19 | `ogygia` → `scheria` | `ogygia -> scheria` | raft, then swimming / 20 days |
 | Ch. 21 | `scheria` → `ithaca` | `scheria -> ithaca` | ship / overnight |
 | Ch. 27 | `ithaca` → `elis` → `ithaca` → `thesprotis` | `ithaca -> elis`, `elis -> ithaca`, `ithaca -> thesprotis` | ship / unstated |
 | Ch. 28 | `thesprotis` → `ithaca` | `thesprotis -> ithaca` | ship / unstated |
-| Ch. 29 (offstage to Penelope) | `circe_island` → `ithaca` | `circe_island -> ithaca` (new) | ship / unstated |
+| Ch. 29 (may be staged directly) | `circe_island` → `ithaca` | `circe_island -> ithaca` (new) | ship / unstated |
 | Ch. 30 | `ithaca` → `circe_island` | `ithaca -> circe_island` | ship / unstated |
 
 - **Single-node chapters:** Ch. 2 (`capherides`); Ch. 3, 10, 18, 20, 22–26 (`ithaca`); Ch. 11–13 (`mycenae`); no movement between nodes is staged in them.
-- **Stated durations:** Edges used with stated times: `ismarus -> lotus_eaters` (9 days), `aeolus -> laestrygonians` (6 days), `thrinacia -> ogygia` (9 days), `ogygia -> scheria` (20 days), `scheria -> ithaca` (overnight), `ithaca -> pylos` (1 night, offstage), `pylos -> sparta` (2 days, offstage), `sparta -> pylos` (2 days, offstage). The non-travel durations are also from the source: one month with Aeolus, one year with Circe, one month on Thrinacia, seven years on Ogygia, and three years and close on four for Penelope's web (OD24-13). No travel duration is invented.
-- **Offstage / non-POV movements:** Neoptolemus `maronea -> molossi` (T57; RET-08); Telemachus `ithaca -> pylos -> sparta -> pylos -> ithaca` (T60.11–T60.15; OD03, OD15); Menelaus `troy -> egypt -> sparta` (RET-04, RET-10; T53, T59); Poseidon's turning of the Phaeacian ship to stone is not a route and is reported by Athena (OD13-04). Each is on an existing DOT edge.
+- **Stated durations:** Edges used with stated times: `ismarus -> lotus_eaters` (9 days), `aeolus -> laestrygonians` (6 days), `thrinacia -> ogygia` (9 days), `ogygia -> scheria` (20 days), `scheria -> ithaca` (overnight), `ithaca -> pylos` (1 night), `pylos -> sparta` (2 days), `sparta -> pylos` (2 days). The non-travel durations are also from the source: one month with Aeolus, one year with Circe, one month on Thrinacia, seven years on Ogygia, and three years and close on four for Penelope's web (OD24-13). No travel duration is invented.
+- **Additional cited movements** (not the chapter's main route; may be staged directly under omniscient narration): Neoptolemus `maronea -> molossi` (T57; RET-08); Telemachus `ithaca -> pylos -> sparta -> pylos -> ithaca` (T60.11–T60.15; OD03, OD15); Menelaus `troy -> egypt -> sparta` (RET-04, RET-10; T53, T59); Poseidon's turning of the Phaeacian ship to stone is not a route and may be staged directly or reported by Athena (OD13-04). Each is on an existing DOT edge.
 - **No superseded or invented shortcut is used.** The dashed `sparta -> troy` edge (C-004) is not used.
 
 #### 2. Timeline coverage (T50.01–T67)
@@ -2355,7 +2362,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 | T60.03 | 5 | The Cyclopes and Polyphemus; the blinding; Poseidon's curse heard |
 | T60.04–T60.05 | 6 | Aeolus's bag; Ithaca sighted and lost; the Laestrygonians destroy eleven ships |
 | T60.06 | 7 | Circe; Moly; the men restored; the year; Elpenor's death |
-| T60.07; T58.01–T58.04 (reported) | 8 | Hades; Teiresias; Anticlea; Agamemnon's ghost reports his murder (C-035; HE-44) |
+| T60.07; T58.01–T58.04 | 8 | Hades; Teiresias; Anticlea; Agamemnon's ghost reports his murder (may be staged directly; C-035; HE-44) |
 | T60.08 | 9 | Sirens; Scylla and Charybdis; Thrinacia; all companions drown; Ogygia and seven years begin |
 | OD02-03, OD19-03, OD24-04 (the web; no T row) | 10 | Penelope's web begun; three years and close on four |
 | T58.05–T58.06 | 11 | Orestes at the tomb; Electra; the serpent dream (Q-022: Sophocles's sceptre vision is a Tier 3 variant of one ambiguous dream); the plan |
@@ -2365,7 +2372,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 | T58.11–T58.12 | 15 | Athenian trial; Athena's vote; acquittal; Furies' sanctuary; Orestes leaves for home |
 | T59; T58.13 (start) | 16 | Some Furies reject the verdict; Apollo's Tauris oracle; Menelaus's return to Sparta reported |
 | T58.13–T58.14 | 17 | Tauris; Iphigeneia; the image; Thoas; Athena; Orestes restored at Mycenae |
-| T60.10 | 18 | Year 20: Athena as Mentes; assembly; the web exposed; Telemachus prepares to sail. Athena's council and Hermes's errand to Calypso are offstage; Calypso reports the decree in Ch. 19 |
+| T60.10 | 18 | Year 20: Athena as Mentes; assembly; the web exposed; Telemachus prepares to sail. Athena's council and Hermes's errand to Calypso may be staged directly; Calypso also reports the decree in Ch. 19 |
 | T60.09, T60.13 | 19 | Calypso releases Odysseus; he refuses immortality; the 20-day voyage to Scheria |
 | T60.11–T60.12 (Penelope's strand) | 20 | Telemachus's voyage; suitors' ambush; Iphthime's phantom |
 | T60.13–T60.14 | 21 | Nausicaa; palace; games; Demodocus; gifts; the sleeping voyage; Athena's disguise |
@@ -2373,26 +2380,26 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 | T60.16–T60.17 | 23 | Telemachus back; the beggar in the hall; Irus; the interview; Euryclea's scar; the eagle dream; the bow contest announced |
 | T60.18 | 24 | Dawn omens; the bow; the suitors fail; Odysseus strings it and shoots through the axes |
 | T60.19 | 25 | The slaughter of the suitors; Phemius and Medon spared; the twelve maids; Melanthius; the house purified |
-| T60.20 | 26 | The bed test; recognition; Teiresias's remaining prophecy; Laertes and the Ithacan covenant (reported to Penelope) |
+| T60.20 | 26 | The bed test; recognition; Teiresias's remaining prophecy; Laertes and the Ithacan covenant (may be staged directly; also reported to Penelope) |
 | T61–T63 | 27 | Suitors buried; Elis; Polyxenus's bowl; Teiresias's sacrifices; Thesprotis and Callidice |
 | T64–T65 | 28 | War with the Brygi; Ares routs the army; Callidice dies; Polypoetes succeeds; Odysseus returns |
 | T66 | 29 | Telegonus lands on Ithaca, raids it, and kills Odysseus unknowingly |
 | T67 | 30 | Telegonus takes the body, Penelope, and Telemachus to Circe's island; the living three made immortal; Odysseus buried; the double marriage |
 
-#### 3. Word budget and POV audit
+#### 3. Word budget and narrative focus audit
 
 - **Chapter word targets:** 30 chapters, sum **90,000**; minimum 2,900, maximum 3,100, average 3,000 (charter range 2,700–3,300).
 - **Act budgets:** Act I (ch. 1–9) **27,000**; Act II (ch. 10–21) **36,000**; Act III (ch. 22–30) **27,000**.
-- **POV counts:** Odysseus **15**; Penelope **8**; Orestes **7**. No non-anchor POV; one POV per chapter; no mid-chapter POV switch.
+- **Narrative focus counts:** Odysseus **15**; Penelope **8**; Orestes **7**. These are bookkeeping labels for the chapter cards, not exclusive POV assignments; every chapter uses third-person omniscient narration with unrestricted access to characters, places, and divine scenes.
 - **Consecutive runs** (charter permits consecutive chapters when the causal thread requires): Odysseus 1–2, 4–9, 21–22, 24–25, 27–28; Orestes 11–17; Penelope 29–30.
-- **Overview/card agreement:** the 30 rows of the Chapter Overview table match the 30 cards in POV, target words, and turn (checked by script: 30/30).
+- **Overview/card agreement:** the 30 rows of the Chapter Overview table match the 30 cards in narrative focus, target words, and turn (checked by script: 30/30).
 
 #### 4. Continuity guardrails for drafting
 
 - **Scope:** Book 3 uses the *Returns* and *Telegony* fragments (Tier 1), the *Odyssey* (Tier 1 core), the *Oresteia* (Tier 2 designated Argos narrative), and the Sophoclean and Euripidean *Electra*, *Orestes*, and *Iphigenia in Tauris* only as Tier 3 expansions where ruled. *Trojan Women* and *Hecuba* are used only as the bridge from Book 2 (the storm and Cassandra's prophecy). The *Aeneid* and Seneca's *Daughters of Troy* are reference only and supply no plot event.
 - **Live rulings to respect:** C-003 (Telegonus is the son of Circe); C-033 (Telemachus is the only son of Penelope and Odysseus; Acusilaus is a variant); C-034 (Hermione is the only child of Helen and Menelaus); C-035 (Agamemnon's murder: Clytemnestra's bath/robe blows, Aegisthus's plot); C-036 (Oresteia order: Aegisthus first, then Clytemnestra); C-037 (Oresteia tomb recognition is canonical, not Sophocles's urn/signet first recognition); C-038 (Electra is unmarried in the palace, not Euripides's peasant-wife hut); C-039 (both killings at the palace of Mycenae); C-040 (Orestes returns to his father's house, not the Arcadian "Orestes Town"); C-041 (the real Helen was at Troy); C-042 (Oresteia's Delphi purification and Athens trial are canonical over *Orestes*'s Argos assembly/death vote and Parrhasian year); C-043 (Helen returns mortal to Sparta); C-044 (Hermione is betrothed to Neoptolemus, not Orestes); C-045 (Iphigeneia is immortal from Aulis; the Brauron death/burial of *Iphigenia in Tauris* is a Tier 3 variant and is not staged); Q-006 (Iphigeneia is distinct from Iphianassa); Q-007 (Odysseus is not made immortal and is buried on Aeaea; Telegonus, Penelope, and Telemachus are made immortal); Q-020 (Orestes's exact route, durations, and age are source-silent; sequence Phocis → return via/from Athens (a canon-reconciliation bridge) → Mycenae/Argos → Delphi → Athens trial → home; author ruling 2026-12-29: P12's Phanoteus/Strophius report and P13's Apollo's-mysteries reference corrected; Castor's Arcadia is a Tier 3 variant under C-040); Q-021 (*Oresteia* purification and trial retained; *Iphigenia in Tauris* follows as Tier 3 expansion); Q-022 (only the Tier 2 *Oresteia* serpent dream is canonical; Sophocles's "two-fold apparition" is one ambiguous Tier 3 dream, not two; author ruling 2026-12-29).
-- **Divine mediation:** every divine action reaches the page through the chapter POV's perception, omen, ritual, or report (charter; W-001). Examples: the storm and Aias's death (Ch. 1–2); Polyphemus's prayer heard by Poseidon (Ch. 5); Hermes giving Moly (Ch. 7); the ghosts and Teiresias (Ch. 8); Apollo, Hermes, and the Furies seen by Orestes (Ch. 14); Athena and the court seen by Orestes (Ch. 15); Athena's appearance to Odysseus at Eumaeus's hut (Ch. 22); Athena and Zeus's thunder in the bow contest (Ch. 24); Athena's covenant reported to Penelope (Ch. 26); Ares's rout in Thesprotis experienced by Odysseus (Ch. 28); Circe's transformation of the living three seen by Penelope (Ch. 30). No chapter enters Olympus as a scene.
-- **Forbidden material:** no *Aeneid*-only or Senecan plot; no Orestes–Hermione marriage; no immortal Helen; no Iphigeneia's mortal death at Brauron; no peasant-hut *Electra* or Argos death-vote *Orestes* as canon; no modern idiom, psychology jargon, or modern medicine; no graphic violence; no softening of fixed deaths (Agamemnon, Cassandra, Clytemnestra, Aegisthus, the suitors, Odysseus); no resurrection of the dead; no omniscient god POV.
+- **Divine action:** Divine scenes may be staged directly, including on Olympus; no chapter is restricted to mortal perception (charter amended 2027-01-01; W-001). Examples: the storm and Aias's death; Poseidon hearing Polyphemus's curse; Hermes giving Moly; the dead and Teiresias in Hades; Apollo, Hermes, and the Furies at Delphi; Athena's court on the Areopagus; Athena's council and Hermes's errand to Calypso; Athena appearing to Odysseus; Zeus's thunder in the bow contest; Athena's covenant at Laertes's farm; Ares and Athena in Thesprotis; Circe making the three immortal.
+- **Forbidden material:** no *Aeneid*-only or Senecan plot; no Orestes–Hermione marriage; no immortal Helen; no Iphigeneia's mortal death at Brauron; no peasant-hut *Electra* or Argos death-vote *Orestes* as canon; no modern idiom, psychology jargon, or modern medicine; no softening of fixed deaths (Agamemnon, Cassandra, Clytemnestra, Aegisthus, the suitors, Odysseus); no resurrection of the dead. Content follows the charter's source-matched level: hard-R graphic violence, non-explicit consensual sex, and direct non-eroticized sexual violence.
 - **Future-book guard:** none; this is the final book and ends at T67, the close of the *Telegony*.
 - **Invented (Gap) record (plan §6 R5):** the anchor Want/Need/Voice entries for Odysseus, Penelope, and Orestes are recorded in the Story Bible Character table and profiles; the Book 3 outline inventions are recorded in the Story Bible Drift Log under `(Step 3 outline, Book 3)`: Penelope's year-10 waiting chapter and the exact year her web is begun, the private conversations and sensory staging in each chapter, Penelope's knowledge of Odysseus's Thesprotian marriage, and her witnessing of Telegonus's raid. All invented elements are marked `Invented (Gap)` in the chapter cards.
 
@@ -2401,7 +2408,7 @@ The sources give no absolute dates. The *Odyssey* places its action in the twent
 - [x] Total words, chapter count, and act budget add up and fit the genre. (90,000 words; 30 chapters; 27,000 / 36,000 / 27,000; 2,900–3,100 per chapter.)
 - [x] Causal spine names protagonist, want, need, opposition, stakes, clock, and dramatic question. (See Spine.)
 - [x] Each act has its job and its turning point. (Act I: the fleet breaks and Odysseus is cast on Ogygia, Ch. 9; Act II: the web is exposed and Orestes's trial and Tauris are completed, Ch. 11–21; Act III: father and son are reunited, the bow contest and slaughter occur, and the Telegony closes, Ch. 22–30.)
-- [x] Every chapter card has POV, timeline, graph route, objective, beats, turn, and continuity links.
+- [x] Every chapter card has a narrative focus, timeline, graph route, objective, beats, turn, and continuity links.
 - [x] Every route traces on the story map; access, cost, limits, and travel time check out.
 - [x] Every subplot intersects the main plot and resolves.
 - [x] Each major character has a four-beat arc.

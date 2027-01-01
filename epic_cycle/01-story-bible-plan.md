@@ -24,7 +24,7 @@ When sources disagree, the higher tier wins. Reference material never settles a 
 
 | Tier | Sources | Authority |
 | :--- | :--- | :--- |
-| **0. Charter** | `00-project-charter.md` | Fixed sequence, outcomes, POV anchors, ending promise, and forbidden elements outrank all plot detail. |
+| **0. Charter** | `00-project-charter.md` | Fixed sequence, outcomes, narrative anchors, ending promise, content level, and forbidden elements outrank all plot detail. |
 | **1. Cycle spine and Homeric core** | Epic Cycle fragments (*Cypria*, *Aethiopis*, *Little Iliad*, *Sack of Ilium*, *Returns*, *Telegony*); *Iliad*; *Odyssey* | Fix the cycle's sequence, outcomes, major deaths, and divine actions. Where the *Iliad* or *Odyssey* directly narrates an event, that epic is the primary witness for its span; elsewhere the fragments govern. |
 | **2. Designated core narratives** | *Fall of Troy* for Book 2; *Oresteia* for the Book 3 Argos strand | Primary continuous narrative where the cycle spine is silent, provided they do not contradict Tier 0 or Tier 1. |
 | **3. Accepted dramatic expansions** | *Iphigenia in Aulis*, *Rhesus*, *Ajax*, *Philoctetes*, *Trojan Women*, *Hecuba*, Sophocles' *Electra*, Euripides' *Electra*, *Orestes*, *Iphigenia in Tauris* | Canon only where they do not contradict Tiers 0–2. They expand scenes, motives, and aftermath; they do not override the spine. |
@@ -47,7 +47,7 @@ Sophocles' *Electra*, Euripides' *Electra*, and Aeschylus's *Oresteia* are disti
 1. Prefer the source the charter assigns most directly to that phase or episode.
 2. Prefer the source that actually stages the episode over one that mentions it in passing.
 3. Where both are equally direct, prefer the ruling that preserves charter outcomes with the fewest changes to already locked entries and the least downstream ripple.
-4. If still tied, or if the choice affects a charter-level element (a fixed death, an anchor POV, or the ending promise), stop and get an author ruling. Record the interim ruling as provisional rather than silently choosing.
+4. If still tied, or if the choice affects a charter-level element (a fixed death, a principal narrative anchor, or the ending promise), stop and get an author ruling. Record the interim ruling as provisional rather than silently choosing.
 
 ---
 
@@ -186,7 +186,7 @@ Rule only when two statements cannot both be true in the story's single factual 
 3. Check the charter first, then the precedence tiers and tie-breakers in Section 1.
 4. If a higher-tier source decides it, rule and record the rationale.
 5. If no tier decides it, choose the ruling that best protects the charter outcomes and causes the least downstream change. Mark it provisional if a later pass must confirm it.
-6. If it affects a fixed outcome, anchor POV, ending promise, or another charter-level element, stop for an author ruling. Enter the conservative interim ruling as provisional rather than leaving the issue blank.
+6. If it affects a fixed outcome, a principal narrative anchor, ending promise, or another charter-level element, stop for an author ruling. Enter the conservative interim ruling as provisional rather than leaving the issue blank.
 7. Record the ruling, update every affected entry, and verify by search that the superseded version no longer appears as canon.
 
 ### Contradiction register template
@@ -211,7 +211,7 @@ Rule only when two statements cannot both be true in the story's single factual 
 ### Q-### — question
 - **Status:** Resolved / Open / Deferred to P##
 - **Raised in:** P##
-- **Why it matters:** timeline / custody / identity / POV knowledge
+- **Why it matters:** timeline / custody / identity / character knowledge
 - **Resolution or interim default:**
 ```
 
@@ -241,7 +241,8 @@ Run a gate after Pass 4 (Book 1), Pass 9 (Book 2), and Pass 15 (Book 3).
 - [ ] Every wave event has a timeline row with cause, impact, and `node_id`.
 - [ ] Every named place has a gazetteer entry and appears in `02-story-map.dot`.
 - [ ] Object custody, relationships, and faction control are consistent with the timeline.
-- [ ] Anchor POVs have canonical profiles, knowledge limits, and hard boundaries.
+- [ ] Narrative anchor characters have canonical profiles, knowledge limits, and hard boundaries; the omniscient narrator's access is not limited by them.
+- [ ] Drafted prose follows the charter's Content and Description Level (source-matched graphic violence, non-explicit consensual sex, non-eroticized direct sexual violence).
 - [ ] Later-wave facts already encountered do not silently alter the lock; changes go through the drift log.
 - [ ] Read the wave's entries in chronological order once, not source order.
 - [ ] Tag the checkpoint (`book1-lock`, `book2-lock`, `book3-lock`) with any provisional rulings listed.

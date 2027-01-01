@@ -22,7 +22,7 @@ All 24 entries in the Clarification Register remain **Resolved**; none is Open. 
 **Defaults confirmed by tier or sequencing rules (no author action required unless overridden):**
 
 - **Q-011** — Calchas's route: *Returns* Fr. 1 (`RET-05`, Colophon) and *Fall of Troy* XIV (`FT14-09`, later Pamphylia/Cilicia) can be sequential; no travel duration is stated.
-- **Q-014** — Heracles's epiphany in Sophocles's *Philoctetes*: accepted as a Tier 3 dramatic expansion (source has it; Tiers 0–2 are silent), subject to the Tier 0 rule that it be presented through a POV.
+- **Q-014** — Heracles's epiphany in Sophocles's *Philoctetes*: accepted as a Tier 3 dramatic expansion (source has it; Tiers 0–2 are silent); under the 2027-01-01 omniscient-narration amendment it may be staged directly (see `notes/R5-omniscient-pov-and-content-level.md`).
 - **Q-015** — Who fetched Neoptolemus from Scyros: Tier 2 *Fall of Troy* VII (`FT07-04`) names Odysseus and Diomedes; *Philoctetes*'s Phoenix is a Tier 3 variant.
 - **Q-023** — Parentage of the Erinyes: Tier 2 *Oresteia* says they are "children of eternal Night" (`FU01-11`, `FU01-13`); Sophocles's "Daughters of Heaven" (`EL01-07`) is a poetic address, not a competing parentage.
 

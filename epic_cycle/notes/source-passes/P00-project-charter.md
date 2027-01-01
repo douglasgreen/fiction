@@ -8,6 +8,7 @@
 - **Base text:** `epic_cycle/00-project-charter.md` (original English project charter; no translation)
 - **Excluded material:** All 14 converted source works in `epic_cycle/markdown/` — no plot extraction in P00; Passes 1–18 are unopened. Reference-only works (Seneca's *Daughters of Troy*, the *Aeneid*) and out-of-cycle plays remain outside canon.
 - **Expected live entries touched:** Story Bible shell (`epic_cycle/01-story-bible.md`), source inventory, contradiction/clarification/gap registers, continuity watchlist, story-map shell (`epic_cycle/02-story-map.dot`). No characters, places, objects, events, or timeline entries.
+- **Later charter amendment (2027-01-01):** narration is now third-person omniscient with no one-observer-per-chapter rule; the named anchor characters are principal through-lines, not exclusive POVs. The Form and Voice entry below records the 2026-12-19 lock as written; the live rule is in `00-project-charter.md` and `01-story-bible.md`, with the amendment recorded in `notes/R5-omniscient-pov-and-content-level.md`.
 
 ## Step 1 — Open the pass
 
